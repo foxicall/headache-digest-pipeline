@@ -5,7 +5,7 @@ importScripts("./assets/guidelines.js?v=14");
 
 // Scope-specific cache names keep different GitHub Pages project sites isolated.
 const PREFIX = `headache-digest:${self.registration.scope}:`;
-const CACHE = `${PREFIX}v15`;
+const CACHE = `${PREFIX}v16`;
 const SHELL = [
   "./",
   "./index.html",

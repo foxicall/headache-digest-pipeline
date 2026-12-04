@@ -1,4 +1,4 @@
-"""Offline tests: pytest. Network and real OpenAI clients are blocked by default."""
+"""Offline tests: pytest. Network and real Gemini clients are blocked by default."""
 
 from datetime import date
 import json
@@ -9,6 +9,8 @@ from unittest.mock import Mock, call, patch
 
 import pytest
 import requests
+from google.genai import types
+from google.genai.errors import APIError
 from pydantic import ValidationError
 
 from src.crawler import (
@@ -36,10 +38,10 @@ PUBMED_XML = b'''<PubmedArticleSet><PubmedArticle><MedlineCitation><PMID>12345</
 
 @pytest.fixture(autouse=True)
 def no_network_or_keys(monkeypatch):
-    for name in ("OPENAI_API_KEY", "OPENAI_MODEL", "SUMMARY_LANGUAGE"):
+    for name in ("GEMINI_API_KEY", "GEMINI_MODEL", "SUMMARY_LANGUAGE"):
         monkeypatch.delenv(name, raising=False)
     monkeypatch.setattr(requests.Session, "request", Mock(side_effect=AssertionError("Tests must not use network")))
-    monkeypatch.setattr("src.summarizer.OpenAI", Mock(side_effect=AssertionError("Use a mocked OpenAI client")))
+    monkeypatch.setattr("google.genai.Client", Mock(side_effect=AssertionError("Use a mocked Gemini client")))
     monkeypatch.setattr("src.main.utc_today", lambda: date(2026, 10, 17))
     monkeypatch.setattr("src.crawler.utc_today", lambda: date(2026, 10, 17))
 
@@ -72,11 +74,13 @@ def mock_crawler(articles=None, *, successful=1, errors=None):
     return crawler
 
 
-def mock_ai(*, parsed=None, refusal=None, finish_reason="stop"):
+def mock_ai(*, parsed=None, refusal=None, finish_reason=types.FinishReason.STOP):
     client = Mock()
-    client.beta.chat.completions.parse.return_value = SimpleNamespace(choices=[
-        SimpleNamespace(message=SimpleNamespace(parsed=parsed, refusal=refusal), finish_reason=finish_reason)
-    ])
+    payload = PaperRecord(article_metadata=article().metadata, structured_summary=parsed) if parsed else None
+    client.models.generate_content.return_value = SimpleNamespace(
+        candidates=[] if refusal else [SimpleNamespace(finish_reason=finish_reason)],
+        text=payload.model_dump_json() if payload else None,
+    )
     return client
 
 
@@ -255,8 +259,8 @@ def test_network_retries_bounded_and_permanent_denial_not_retried(sleep):
 @pytest.mark.parametrize("key", [None, "", " ", "\n\t"])
 def test_missing_or_empty_key_returns_fallback_record_without_client(key, monkeypatch, caplog):
     if key is not None:
-        monkeypatch.setenv("OPENAI_API_KEY", key)
-    with patch("src.summarizer.OpenAI") as constructor:
+        monkeypatch.setenv("GEMINI_API_KEY", key)
+    with patch("google.genai.Client") as constructor:
         summarizer = Summarizer()
         paper = summarizer.summarize(article())
         constructor.assert_not_called()
@@ -274,34 +278,37 @@ def test_fallback_retains_full_abstract_and_handles_absent_abstract():
     assert summarizer.summarize(article(abstract="")).structured_summary.methods.startswith("Not reported")
 
 
-def test_key_present_uses_mini_and_strict_structured_outputs(monkeypatch):
-    monkeypatch.setenv("OPENAI_API_KEY", "test-placeholder-not-a-real-key")
+def test_key_present_uses_gemini_and_strict_structured_output(monkeypatch):
+    monkeypatch.setenv("GEMINI_API_KEY", "test-placeholder-not-a-real-key")
     client = mock_ai(parsed=summary())
-    with patch("src.summarizer.OpenAI", return_value=client) as constructor:
+    with patch("google.genai.Client", return_value=client) as constructor:
         paper = Summarizer().summarize(article())
-    constructor.assert_called_once()
+    constructor.assert_called_once_with(api_key="test-placeholder-not-a-real-key")
     assert not is_fallback(paper)
-    kwargs = client.beta.chat.completions.parse.call_args.kwargs
-    assert kwargs["response_format"] is StructuredSummary
-    assert kwargs["model"] == "gpt-4o-mini"
-    prompt = kwargs["messages"][0]["content"]
+    kwargs = client.models.generate_content.call_args.kwargs
+    config = kwargs["config"]
+    assert config.response_schema is PaperRecord
+    assert config.response_mime_type == "application/json"
+    assert config.temperature == 0.1
+    assert kwargs["model"] == "gemini-2.5-flash"
+    prompt = config.system_instruction
     assert "Not reported" in prompt and "Not applicable" in prompt
     assert "Never add arm counts" in prompt
-    assert json.loads(kwargs["messages"][1]["content"])["source_text"] == article().abstract
+    assert json.loads(kwargs["contents"])["source_text"] == article().abstract
 
 
 def test_mocked_ai_extracts_participant_features_and_preserves_missing_information_rules():
-    source = article(abstract="Adults with episodic migraine had a mean age of 42 years; 80% were women.")
+    source = article("67890", abstract="Adults with episodic migraine had a mean age of 42 years; 80% were women.")
     features = "成人陣發性偏頭痛患者；平均年齡 42 歲，女性占 80%。"
     client = mock_ai(parsed=summary(participants_feature=features))
     result = Summarizer(client=client).summarize(source)
     assert result.structured_summary.participants_feature == features
     assert result.article_metadata == source.metadata
-    call_args = client.beta.chat.completions.parse.call_args.kwargs
-    schema = call_args['response_format'].model_json_schema()
+    call_args = client.models.generate_content.call_args.kwargs
+    schema = call_args['config'].response_schema.model_json_schema()['$defs']['StructuredSummary']
     assert 'participants_feature' in schema['required']
     assert 'mechanism_of_action_moa' not in schema['properties']
-    prompt = call_args['messages'][0]['content']
+    prompt = call_args['config'].system_instruction
     assert 'eligibility-only age ranges' in prompt
     assert 'Do not infer ethnicity' in prompt
     assert 'post-treatment outcomes as baseline features' in prompt
@@ -309,17 +316,45 @@ def test_mocked_ai_extracts_participant_features_and_preserves_missing_informati
 
 
 @pytest.mark.parametrize("kwargs", [
-    {"refusal": "No"}, {"parsed": summary(), "finish_reason": "length"}, {},
+    {"refusal": "No"}, {"parsed": summary(), "finish_reason": types.FinishReason.MAX_TOKENS}, {},
 ])
 def test_refused_or_incomplete_ai_output_is_not_silently_fallback(kwargs):
     with pytest.raises(SummaryError):
         Summarizer(client=mock_ai(**kwargs)).summarize(article())
 
 
+def test_invalid_gemini_output_fails_local_schema_validation():
+    client = mock_ai()
+    client.models.generate_content.return_value.text = '{"structured_summary": {}}'
+    with pytest.raises(ValidationError):
+        Summarizer(client=client).summarize(article())
+
+
+def test_gemini_api_failure_is_counted_and_leaves_record_retryable(tmp_path):
+    path = tmp_path / "papers.json"
+    client = mock_ai()
+    client.models.generate_content.side_effect = APIError(429, {"error": {"message": "Rate limited"}})
+    stats = run_pipeline(path, crawler=mock_crawler([article()]), summarizer=Summarizer(client=client))
+    assert stats.summary_failures == 1
+    assert not load_records(path)
+
+
+def test_existing_openai_fallback_can_be_upgraded_by_gemini(tmp_path):
+    path = tmp_path / "papers.json"
+    fallback = Summarizer().summarize(article())
+    fallback.structured_summary.number_of_inclusion = "Requires OPENAI_API_KEY for AI extraction"
+    save_records(path, [fallback])
+    assert is_fallback(fallback)
+    stats = run_pipeline(path, crawler=mock_crawler(), summarizer=ai_summarizer())
+    assert stats.summary_failures == 0
+    updated, = load_records(path)
+    assert not is_fallback(updated)
+
+
 def test_source_truncation_disclosed_for_ai_only():
     client = mock_ai(parsed=summary())
     paper = Summarizer(client=client).summarize(article(abstract="x" * 25000))
-    evidence = json.loads(client.beta.chat.completions.parse.call_args.kwargs["messages"][1]["content"])
+    evidence = json.loads(client.models.generate_content.call_args.kwargs["contents"])
     assert evidence["text_truncated"] is True
     assert len(evidence["source_text"]) == 24000
     assert paper.article_metadata == article().metadata
@@ -717,7 +752,7 @@ def test_pipeline_removes_nonqualifying_archive_seeds_and_never_calls_ai(tmp_pat
     stats = run_pipeline(path, crawler=mock_crawler([low]), summarizer=ai)
     assert (stats.removed_jif, stats.skipped_jif, stats.upgraded) == (1, 1, 1)
     assert [p.article_metadata.pmid_or_id for p in load_records(path)] == ['allowed']
-    assert ai.client.beta.chat.completions.parse.call_count == 1
+    assert ai.client.models.generate_content.call_count == 1
 
 
 def test_jif_pruning_persists_even_without_new_papers_or_api_key(tmp_path):
@@ -867,7 +902,7 @@ def test_pipeline_saves_and_upgrades_low_jif_trials_without_accepting_title_clai
     ai = ai_summarizer()
     stats = run_pipeline(path, crawler=mock_crawler([trial, nontrial]), summarizer=ai)
     assert (stats.upgraded, stats.duplicates, stats.skipped_jif, stats.removed_jif) == (1, 1, 1, 0)
-    ai.client.beta.chat.completions.parse.assert_called_once()
+    ai.client.models.generate_content.assert_called_once()
     assert not is_fallback(load_records(path)[0])
 
 
@@ -879,7 +914,7 @@ def test_low_jif_trial_must_still_pass_topic_gate_before_ai(tmp_path):
     ai = ai_summarizer()
     stats = run_pipeline(tmp_path / 'papers.json', crawler=mock_crawler([trial]), summarizer=ai)
     assert (stats.skipped_off_topic, stats.saved) == (1, 0)
-    ai.client.beta.chat.completions.parse.assert_not_called()
+    ai.client.models.generate_content.assert_not_called()
 
 
 # Scope fixtures describe research topics, not patient diagnosis criteria.
@@ -971,7 +1006,7 @@ def test_expanded_scope_still_obeys_jif_and_trial_policy(tmp_path, journal, desi
     ai = ai_summarizer()
     stats = run_pipeline(tmp_path/'papers.json', crawler=mock_crawler([source]), summarizer=ai)
     assert stats.saved == int(accepted)
-    assert ai.client.beta.chat.completions.parse.call_count == int(accepted)
+    assert ai.client.models.generate_content.call_count == int(accepted)
 
 
 @patch('src.crawler.time.sleep')
@@ -1098,7 +1133,7 @@ def test_old_trials_are_pruned_and_rejected_before_ai_but_other_archive_remains(
     stats=run_pipeline(path,crawler=mock_crawler([old]),summarizer=ai)
     assert (stats.removed_trial_age,stats.skipped_trial_age)==(1,1)
     assert [r.article_metadata.pmid_or_id for r in load_records(path)]==['other']
-    ai.client.beta.chat.completions.parse.assert_not_called()
+    ai.client.models.generate_content.assert_not_called()
 
 
 def test_trial_date_pruning_respects_fetch_only(tmp_path):

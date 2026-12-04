@@ -55,9 +55,9 @@ jobs:
         id: pipeline
         continue-on-error: true
         env:
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SUMMARY_LANGUAGE: ${{ vars.SUMMARY_LANGUAGE || 'Traditional Chinese' }}
-          OPENAI_MODEL: ${{ vars.OPENAI_MODEL || 'gpt-4o-mini' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
         run: python src/main.py
       - name: Commit completed summaries, including partial successes
         if: ${{ !cancelled() }}

@@ -40,7 +40,10 @@ const FILTERS = [
   ["jhs", "JHS · 日本頭痛學會"],
   ["ths", "THS · 台灣頭痛學會"],
 ];
-const FALLBACK_NOTICE = "Requires OPENAI_API_KEY for AI extraction";
+const FALLBACK_NOTICES = new Set([
+  "Requires GEMINI_API_KEY for AI extraction",
+  "Requires OPENAI_API_KEY for AI extraction",
+]);
 // Exact PubMed trial types also mirror src/journal_metrics.py's admission policy.
 const { CLINICAL_TRIAL_TYPES, NON_TRIAL_TYPES, isClinicalTrial } = DigestFilters;
 const MODES = {
@@ -49,7 +52,7 @@ const MODES = {
 };
 
 function recordMode(paper) {
-  if (paper.structured_summary.number_of_inclusion === FALLBACK_NOTICE) return "fallback";
+  if (FALLBACK_NOTICES.has(paper.structured_summary.number_of_inclusion)) return "fallback";
   return "structured";
 }
 const byId = (id) => document.getElementById(id);

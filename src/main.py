@@ -12,7 +12,7 @@ import tempfile
 if __package__ in {None, ""}:
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from openai import OpenAIError
+from google.genai.errors import APIError
 from pydantic import TypeAdapter, ValidationError
 
 from src.crawler import Crawler, DEFAULT_LOOKBACK_DAYS, DEFAULT_TRIAL_LOOKBACK_YEARS, DEFAULT_QUERY, is_headache_topic
@@ -150,7 +150,7 @@ def run_pipeline(path=DEFAULT_DATA, *, crawler=None, summarizer=None, lookback_d
             record = PaperRecord.model_validate(summarizer.summarize(article))
             if record.article_metadata != article.metadata:
                 raise SummaryError("Summarization must preserve source metadata")
-        except (OpenAIError, SummaryError, ValidationError) as exc:
+        except (APIError, SummaryError, ValidationError) as exc:
             LOGGER.error("Summary failed for %s (%s); retryable next run", article.metadata.pmid_or_id, type(exc).__name__)
             stats.summary_failures += 1
             continue
@@ -182,7 +182,7 @@ def main(argv=None):
                         help="Optional candidate cap per window; omitted means all paginated matches")
     parser.add_argument("--max-new", type=positive_int, default=None, help="Optional cap on new-record/upgrade attempts per run")
     parser.add_argument("--query", default=DEFAULT_QUERY)
-    parser.add_argument("--model", default=os.environ.get("OPENAI_MODEL") or DEFAULT_MODEL)
+    parser.add_argument("--model", default=os.environ.get("GEMINI_MODEL") or DEFAULT_MODEL)
     parser.add_argument("--language", default=os.environ.get("SUMMARY_LANGUAGE") or "Traditional Chinese")
     parser.add_argument("--fetch-only", action="store_true", help="Validate live sources without model calls or file writes")
     args = parser.parse_args(argv)
@@ -192,7 +192,7 @@ def main(argv=None):
                              trial_lookback_years=args.trial_lookback_years,
                              max_new=args.max_new, query=args.query, fetch_only=args.fetch_only,
                              model=args.model, language=args.language)
-    except (OSError, ValueError, RuntimeError, OpenAIError) as exc:
+    except (OSError, ValueError, RuntimeError, APIError) as exc:
         LOGGER.error("%s", str(exc) if isinstance(exc, RuntimeError) else
                      f"Pipeline stopped ({type(exc).__name__}); inspect configuration and the existing JSON")
         return 1

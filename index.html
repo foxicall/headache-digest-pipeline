@@ -1,137 +1,87 @@
 <!doctype html>
 <html lang="zh-Hant">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#123e35" />
-    <meta
-      name="description"
-      content="頭痛與神經醫學文獻：七欄臨床摘要、原始摘要與可追溯的期刊來源。"
-    />
-    <title>Headache Digest · 頭痛文獻摘要</title>
-    <link rel="icon" type="image/svg+xml" href="./assets/icon.svg" />
-    <link rel="apple-touch-icon" href="./assets/icon-192.png" />
-    <link rel="manifest" href="./manifest.webmanifest" />
-    <link rel="stylesheet" href="./assets/tailwind.css" />
-    <link rel="stylesheet" href="./assets/styles.css" />
-    <link rel="stylesheet" href="./assets/guidelines.css?v=14" />
-    <script src="./assets/paper-filters.js" defer></script>
-    <script src="./assets/reading-library.js?v=15" defer></script>
-    <script src="./assets/guidelines.js?v=14" defer></script>
-    <script src="./assets/app.js?v=15" defer></script>
-  </head>
-  <body class="antialiased">
-    <a class="skip-link" href="#papers">跳至文獻列表</a>
-    <header class="site-header">
-      <a class="brand" href="./" aria-label="Headache Digest 首頁">
-        <img src="./assets/icon.svg" width="38" height="38" alt="" />
-        <span>Headache<span class="brand-light">Digest</span></span>
-      </a>
-      <div class="header-actions">
-        <span class="edition">THE CLINICAL READING ROOM</span
-        ><button id="install" class="subtle-button" hidden>
-          安裝 App <span aria-hidden="true">↗</span>
-        </button>
-      </div>
-    </header>
-
-    <main>
-      <nav class="section-nav" aria-label="內容導覽">
-        <a href="#papers">文獻書架</a>
-        <a href="#guidelines">各國指引比較 <span aria-hidden="true">↗</span></a>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fbfbfd">
+  <meta name="description" content="頭痛文獻、臨床指引與關鍵試驗，附原始來源。">
+  <title>即時文獻 · Headache Digest</title>
+  <link rel="icon" href="./assets/icon.svg">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script src="./assets/evidence.js" defer></script>
+  <script src="./assets/paper-filters.js" defer></script>
+  <script src="./assets/reading-library.js?v=15" defer></script>
+  <script src="./assets/app.js?v=17" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="site-header">
+    <div class="frame masthead">
+      <a class="brand" href="./index.html"><img src="./assets/icon.svg" width="24" height="24" alt="">Headache Digest</a>
+      <nav aria-label="主要導覽">
+        <a href="./index.html" aria-current="page">即時文獻</a>
+        <a href="./guidelines.html">指引與關鍵試驗</a>
       </nav>
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow">
-            <span class="status-dot" aria-hidden="true"></span> HEADACHE &
-            NEUROLOGY
-          </p>
-          <h1 id="hero-title">頭痛研究，<br /><span>掌握臨床重點。</span></h1>
-          <p class="hero-description">
-            從 PubMed 追蹤頭痛期刊與學會相關研究。<br
-              class="desktop-break"
-            />讓閱讀更有方向，讓證據回到來源。
-          </p>
-          <a class="browse-link" href="#papers"
-            >開始閱讀 <span aria-hidden="true">↓</span></a
-          >
+    </div>
+  </header>
+  <main id="main" class="frame">
+    <section class="page-intro" aria-labelledby="hero-title">
+      <div>
+        <h1 id="hero-title">即時文獻</h1>
+        <p>追蹤近 30 天的 PubMed 頭痛研究與學會期刊。</p>
+      </div>
+      <dl class="issue-meta">
+        <div><dt>最新發表</dt><dd id="last-updated">—</dd></div>
+        <div><dt>全庫文獻</dt><dd id="total-count">—</dd></div>
+      </dl>
+    </section>
+    <section id="papers" aria-labelledby="hero-title">
+      <div class="tools">
+        <label class="search-wrap">
+          <span class="search-icon" aria-hidden="true"></span>
+          <span class="sr-only">搜尋標題、摘要或期刊</span>
+          <input id="search" data-search type="search" placeholder="搜尋標題、摘要或期刊" autocomplete="off">
+          <kbd aria-hidden="true">⌘ K</kbd>
+        </label>
+        <label class="compact-select"><span class="sr-only">文獻時間範圍</span>
+          <select id="feed-window">
+            <option value="recent">近 30 天</option>
+            <option value="archive">完整文獻庫</option>
+          </select>
+        </label>
+      </div>
+      <details class="filter-panel">
+        <summary>文獻篩選與收錄範圍</summary>
+        <label class="compact-select"><span class="sr-only">排序方式</span>
+          <select id="sort">
+            <option value="unread">未閱讀優先</option>
+            <option value="newest">發表日期：新到舊</option>
+            <option value="oldest">發表日期：舊到新</option>
+            <option value="added">最近加入</option>
+          </select>
+        </label>
+        <div class="literature-selects" role="group" aria-label="依症候群及研究類型篩選">
+          <label for="syndrome-filter">症候群 · Syndrome
+            <select id="syndrome-filter" aria-describedby="facet-note" disabled>
+              <option value="all">全部症候群 · 讀取中…</option>
+            </select>
+          </label>
+          <label for="study-filter">研究類型 · Study design
+            <select id="study-filter" aria-describedby="facet-note" disabled>
+              <option value="all">全部研究類型 · 讀取中…</option>
+            </select>
+          </label>
+          <button id="reset-filters" class="subtle-button" type="button" disabled>清除全部篩選</button>
         </div>
-        <aside class="overview" aria-label="文獻庫概況">
-          <div class="overview-top">
-            <span>YOUR EVIDENCE BRIEF</span><span aria-hidden="true">↗</span>
-          </div>
-          <div class="count-line">
-            <strong id="total-count">—</strong><span>篇文獻<br />持續累積</span>
-          </div>
-          <div class="overview-rule"></div>
-          <dl>
-            <div>
-              <dt>摘要結構</dt>
-              <dd>7 個臨床欄位</dd>
-            </div>
-            <div>
-              <dt>最新文獻發表日</dt>
-              <dd id="last-updated">—</dd>
-            </div>
-            <div>
-              <dt>資料來源</dt>
-              <dd>PubMed / 期刊與學會</dd>
-            </div>
-          </dl>
-          <p class="overview-note">來源可追溯 · 原文與摘要並讀</p>
-        </aside>
-      </section>
-
-      <section id="guidelines" class="guidelines" aria-labelledby="guidelines-title">
-        <div class="section-heading">
-          <div><p class="eyebrow">GUIDELINES ACROSS BORDERS</p><h2 id="guidelines-title">各國指引比較</h2></div>
-          <span id="guidelines-reviewed" class="section-aside">正在查閱版本…</span>
-        </div>
-        <p class="guidelines-intro">依藥物、適用族群與療程，對照各國指引的 Class of Recommendation（推薦強度）及 Level of Evidence（證據等級）。給付條件另外判讀。</p>
-        <p id="guidelines-coverage" class="overview-note"></p>
-        <p id="guidelines-freshness" class="guidelines-notice" role="status" hidden></p>
-        <div class="guidelines-controls">
-          <label for="guideline-format">顯示方式<select id="guideline-format" disabled><option value="grades">藥物推薦 · COR／LOE 表格</option><option value="overview">治療重點概覽</option></select></label>
-          <label for="guideline-syndrome">比較症候群<select id="guideline-syndrome" disabled><option value="migraine">偏頭痛 · 讀取中…</option></select></label>
-          <label for="guideline-domain">比較重點<select id="guideline-domain" disabled>
-            <option value="all">所有重點</option><option value="acute">急性／發作期治療</option>
-            <option value="prevention">預防／長期治療</option><option value="escalation">進階／專科治療</option><option value="access">給付與使用條件</option>
-          </select></label>
-        </div>
-        <p id="guidelines-grading-note" class="guidelines-notice"></p>
-        <details class="guidelines-picker" open>
-          <summary>選擇比較地區 <span id="guidelines-selection"></span></summary>
-          <div class="guidelines-presets" role="group" aria-label="快速選擇地區">
-            <button type="button" data-guideline-preset="all" disabled>全部地區</button>
-            <button type="button" data-guideline-preset="asia" disabled>台灣＋日本</button>
-            <button type="button" data-guideline-preset="europe" disabled>歐洲</button>
-            <button type="button" data-guideline-preset="none" disabled>清除選擇</button>
-          </div>
-          <fieldset id="guideline-countries" disabled><legend class="sr-only">可複選國家與指引組織</legend></fieldset>
-        </details>
-        <p id="guidelines-status" class="overview-note" role="status" aria-live="polite">正在讀取指引比較…</p>
-        <button id="guidelines-retry" class="subtle-button" type="button" hidden>重新載入指引</button>
-        <p id="guidelines-gaps" class="guidelines-notice" hidden></p>
-        <div id="guidelines-results" aria-busy="true"></div>
-        <details class="guidelines-method"><summary>版本、來源與比較方式</summary>
-          <p id="guidelines-update-note"></p>
-          <p>這是獨立的官方指引資料庫，不套用文獻書架的 JIF／發表年限條件。各國推薦分級方法不同，不能直接比較證據等級；強推薦也不必然代表第一線。</p>
-          <p>每個重點附來源與章節。僅讀到摘要的文件會標示「原始摘要」；「未涵蓋」與「未核實」分開顯示。未列出不代表沒有建議，且舊版的給付條件不代表現行政策。</p>
-          <p>EM＝陣發性偏頭痛；CM＝慢性偏頭痛。比較聚焦成人，兒童、孕期及其他特殊族群需另讀完整指引。</p>
-          <div id="guidelines-grading-systems"></div>
-        </details>
-      </section>
-
-      <section id="papers" class="library" aria-labelledby="library-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">THE LITERATURE COLLECTION</p>
-            <h2 id="library-title">文獻書架</h2>
-          </div>
-          <span class="section-aside">Clinical trial 近 10 年 · 其他研究近 30 天</span>
-        </div>
-        <p id="jif-notice" class="overview-note">已核實 JIF > 10 可收錄；JIF < 10 必須為 PubMed 已標註的 clinical trial。</p>
-        <p class="overview-note">收錄原發性與次發性頭痛、疼痛性顱神經病變、顏面痛及所列附錄症候群。皆須通過 JIF／clinical trial 條件；THS 為台灣頭痛學會。</p>
+        <p id="facet-note" class="facet-note">可搭配關鍵字與期刊篩選；篇數為全庫統計，同篇可屬多類。症候群依標題與摘要用語配對，研究類型依 PubMed 標籤及方法描述分類；未明確記載者列為未分類。</p>
+          <div
+            id="journal-filters"
+            class="flex flex-wrap gap-2"
+            role="group"
+            aria-label="依期刊或學會篩選"
+          ></div>
         <details id="syndrome-catalog" class="syndrome-catalog">
           <summary>收錄症候群目錄 <span>ICHD-3 beta · 含附錄</span></summary>
           <p class="overview-note">依提供的 ICHD-3 beta（2013）清單列出收錄範圍，保留原編碼；與 2018 正式版編碼不同。目錄項目不代表已有符合條件的近期文獻，也不代表文章已完成診斷分類。</p>
@@ -151,40 +101,8 @@
           <div id="syndrome-groups"></div>
           <p class="overview-note">參考：<a href="https://ichd-3.org/classification-outline/" target="_blank" rel="noopener noreferrer">ICHD-3 正式版分類 ↗</a></p>
         </details>
-        <div class="toolbar">
-          <label class="search-wrap"
-            ><span aria-hidden="true">⌕</span
-            ><span class="sr-only">搜尋標題、摘要或期刊</span
-            ><input
-              id="search"
-              type="search"
-              placeholder="搜尋關鍵字、研究或期刊…"
-              autocomplete="off"
-          /></label>
-          <label class="sort-wrap"
-            ><span class="sr-only">排序方式</span
-            ><select id="sort">
-              <option value="unread" selected>未閱讀優先 · 同組新到舊</option>
-              <option value="newest">發表日期：新到舊</option>
-              <option value="oldest">發表日期：舊到新</option>
-              <option value="added">最近加入</option>
-            </select></label
-          >
-        </div>
-        <div class="literature-selects" role="group" aria-label="依症候群及研究類型篩選">
-          <label for="syndrome-filter">症候群 · Syndrome
-            <select id="syndrome-filter" aria-describedby="facet-note" disabled>
-              <option value="all">全部症候群 · 讀取中…</option>
-            </select>
-          </label>
-          <label for="study-filter">研究類型 · Study design
-            <select id="study-filter" aria-describedby="facet-note" disabled>
-              <option value="all">全部研究類型 · 讀取中…</option>
-            </select>
-          </label>
-          <button id="reset-filters" class="subtle-button" type="button" disabled>清除全部篩選</button>
-        </div>
-        <p id="facet-note" class="facet-note">可搭配關鍵字與期刊篩選；篇數為全庫統計，同篇可屬多類。症候群依標題與摘要用語配對，研究類型依 PubMed 標籤及方法描述分類；未明確記載者列為未分類。</p>
+        <p id="jif-notice" class="overview-note"></p>
+      </details>
         <div class="reading-library" aria-label="個人閱讀清單">
           <div id="reading-filters" class="reading-filters" role="group" aria-label="依閱讀與收藏狀態篩選">
             <button type="button" data-reading="all" aria-pressed="true">全部文獻</button>
@@ -192,29 +110,11 @@
             <button type="button" data-reading="read" aria-pressed="false">已閱讀</button>
             <button type="button" data-reading="saved" aria-pressed="false">★ 我的收藏</button>
           </div>
-          <p class="reading-storage-note">預設未閱讀優先，標記已閱讀後移到後排；選「未閱讀」可完全隱藏已讀文獻。點選 ☆ 收藏重要 trials 或其他文獻。標記與收藏摘要保存在此瀏覽器，不會跨裝置同步；清除網站資料會移除收藏。</p>
           <p id="saved-notice" class="reading-storage-note" hidden>我的收藏保留文章離開更新清單前儲存的摘要。可再選「Clinical trial」只看已收藏的臨床試驗；期刊與下拉選單篇數以收藏清單計算。</p>
           <p id="library-warning" class="library-warning" role="alert" hidden></p>
           <p id="library-feedback" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></p>
         </div>
-        <div class="filter-row">
-          <div
-            id="journal-filters"
-            class="flex flex-wrap gap-2"
-            role="group"
-            aria-label="依期刊或學會篩選"
-          ></div>
-          <span
-            id="result-count"
-            class="result-count"
-            aria-live="polite"
-          ></span>
-        </div>
-        <p
-          id="mode-notice"
-          class="rounded border border-emerald-100 bg-emerald-50 px-4 py-3 text-xs leading-relaxed text-emerald-900 mb-5"
-          hidden
-        ></p>
+      <p id="result-count" class="result-count" aria-live="polite"></p>
         <p
           id="connection-status"
           class="connection-status"
@@ -230,7 +130,6 @@
           <button id="retry" class="primary-button">重新載入</button>
         </div>
         <div id="empty" class="state-panel" hidden>
-          <div class="empty-symbol" aria-hidden="true">⌁</div>
           <h3 id="empty-title">文獻書架準備好了</h3>
           <p id="empty-message">
             第一批摘要發佈後，會在這裡顯示。你可以稍後回來閱讀。
@@ -243,36 +142,13 @@
         <button id="load-more" class="load-more" hidden>
           載入更多文獻 <span aria-hidden="true">↓</span>
         </button>
-      </section>
-
-      <section class="reading-note">
-        <span class="note-marker" aria-hidden="true">i</span>
-        <div>
-          <h2>摘要是閱讀起點，原文是判讀依據。</h2>
-          <p>
-            範例文獻會標示發表年份，原始摘要模式不代表已完成臨床擷取。AI
-            摘要仍需核對原文；未報告與不適用的資訊會分別標示。本網站不提供個別診療建議。
-          </p>
-        </div>
-      </section>
-    </main>
-    <footer>
-      <a class="footer-brand" href="./">Headache Digest</a
-      ><span>OPEN LITERATURE. CLEARER PERSPECTIVES.</span
-      ><a
-        href="https://pubmed.ncbi.nlm.nih.gov/"
-        target="_blank"
-        rel="noopener noreferrer"
-        >探索 PubMed ↗</a
-      >
-    </footer>
-    <noscript
-      ><p class="state-panel">
-        請開啟 JavaScript 以瀏覽文獻，或直接<a
-          href="./data/headache_papers.json"
-          >下載文獻 JSON</a
-        >。
-      </p></noscript
-    >
-  </body>
+    </section>
+  </main>
+  <footer class="frame site-footer">
+    <span>Headache Digest</span>
+    <p>摘要供文獻查閱。臨床判斷請查閱原文、當地指引及藥品仿單。</p>
+    <button id="install" class="subtle-button" hidden>安裝 App</button>
+  </footer>
+  <noscript><p class="frame">請啟用 JavaScript 以瀏覽資料。</p></noscript>
+</body>
 </html>

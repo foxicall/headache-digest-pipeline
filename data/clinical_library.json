@@ -1,0 +1,761 @@
+{
+  "schema_version": 1,
+  "reviewed_on": "2026-12-04",
+  "guidelines": [
+    {
+      "id": "ahs-cgrp",
+      "society": "AHS",
+      "domain": "prevention",
+      "year": 2024,
+      "title": "CGRP 靶向療法可列偏頭痛第一線預防",
+      "conclusion": "AHS 支持 CGRP 抗體和特定 Gepant 與傳統預防藥並列第一線，無需先證明其他類別治療失敗。",
+      "first_line": "Erenumab、Fremanezumab、Galcanezumab、Eptinezumab、Rimegepant 或 Atogepant 可與既有藥物並列考量。",
+      "second_line": "聲明未指定統一第二線順序；依共病、耐受性及患者偏好選擇。",
+      "evidence": "學會立場聲明，引用隨機對照試驗及觀察研究等，未給此定位單一 LOE。",
+      "precautions": "給付條件應另查。妊娠、哺乳及各產品禁忌請查個別仿單與相關指引。",
+      "citation": "Calcitonin gene-related peptide-targeting therapies are a first-line option for the prevention of migraine: An American Headache Society position statement update. Headache. 2024. PMID:38466028.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38466028/",
+      "locator": "摘要：Conclusion"
+    },
+    {
+      "id": "ehf-cgrp",
+      "society": "EHF",
+      "domain": "prevention",
+      "year": 2022,
+      "title": "CGRP 抗體可作偏頭痛第一線預防",
+      "conclusion": "EHF 將 CGRP 抗體納入需預防治療患者的第一線選項，並建議至少治療三個月後評估。",
+      "first_line": "依病史、共病、負擔及患者偏好，在預防選項中考慮 CGRP 抗體。",
+      "second_line": "此定位無統一第二線序列；療效不足時可考慮換另一抗體，直接證據不足。",
+      "evidence": "第一線屬專家共識；各藥安慰劑比較另有 GRADE，如陣發性偏頭痛 Erenumab 為 Strong／High。",
+      "precautions": "建議避免用於妊娠或哺乳；血管疾病／風險或 Raynaud 現象須個別評估；嚴重便秘病史慎用 Erenumab。",
+      "citation": "European Headache Federation guideline on CGRP pathway monoclonal antibodies for migraine prevention. J Headache Pain. 2022. PMID:35690723.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9188162/",
+      "locator": "表 2、9"
+    },
+    {
+      "id": "ihs-acute",
+      "society": "IHS",
+      "domain": "acute",
+      "year": 2024,
+      "title": "急性偏頭痛階梯治療",
+      "conclusion": "依發作反應與可近性選擇急性藥物；Triptan 不適用或療效不足時，可考慮 Gepant 或 Lasmiditan。",
+      "first_line": "依情境選用止痛藥或 NSAID；反應不足時使用適當途徑的 Triptan。",
+      "second_line": "Triptan 部分有效可合併 NSAID；優化後仍無效、不耐受或禁忌可考慮 Gepant 或 Lasmiditan。",
+      "evidence": "可近性分為 Optimal 和 Essential，兩欄為可用性分層；建議以指引回顧及共識形成。",
+      "precautions": "使用 Triptan 前查核心腦血管禁忌。Lasmiditan 用藥後至少 8 小時不得駕駛。",
+      "citation": "International Headache Society global practice recommendations for the acute pharmacological treatment of migraine. Cephalalgia. 2024. doi:10.1177/03331024241252666.",
+      "url": "https://ora.ox.ac.uk/objects/uuid:36692702-9c13-40f6-a450-0d6fe602d406",
+      "locator": "表 2，Q2–Q6、Q15–Q16"
+    },
+    {
+      "id": "ihs-prevention",
+      "society": "IHS",
+      "domain": "prevention",
+      "year": 2024,
+      "title": "依治療可近性選擇慢性偏頭痛預防方案",
+      "conclusion": "IHS 將 Atogepant、CGRP 抗體、OnabotulinumtoxinA 與 Topiramate 列入慢性偏頭痛的 Optimal 選項。",
+      "first_line": "Optimal：上述特異或傳統預防方案；Essential：建議 Topiramate。",
+      "second_line": "Essential：若 Topiramate 無效、不耐受或不適用，考慮 Amitriptyline、β 阻斷劑或 Valproate。",
+      "evidence": "Optimal／Essential 為可近性分層；此處沿用原文件建議，未換算 LOE。",
+      "precautions": "妊娠應避免 Topiramate 與 Valproate；具生育可能患者使用時須依當地規範評估。",
+      "citation": "International Headache Society Global Practice Recommendations for Preventive Pharmacological Treatment of Migraine. Cephalalgia. 2024. doi:10.1177/03331024241269735.",
+      "url": "https://ora.ox.ac.uk/objects/uuid:84c54d96-cede-4929-a5b1-5d3e3d1590bc",
+      "locator": "表 2，Q8–Q9、Q14"
+    },
+    {
+      "id": "ths-acute",
+      "society": "THS",
+      "domain": "acute",
+      "year": 2026,
+      "title": "台灣成人急性偏頭痛分層治療",
+      "conclusion": "輕度失能可用 NSAID，中重度宜及早用 Triptan；Rimegepant 亦可作有適應情境的第一線選項。",
+      "first_line": "依失能程度分層；Triptan 無效、不耐受或具心血管禁忌時尤其可考慮 Rimegepant。",
+      "second_line": "Ergotamine／caffeine 為第二線；Tramadol 保留至其他藥物皆失敗後。",
+      "evidence": "依證據與專家共識更新；此列源自摘要，未擷取逐藥分級。",
+      "precautions": "Triptan 心血管禁忌須依仿單；高劑量 Aspirin 有胃腸道風險。",
+      "citation": "2026 Taiwan guidelines for the acute pharmacologic treatment of migraine in adults. J Chin Med Assoc. 2026. PMID:42723131.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42723131/",
+      "locator": "摘要：stratified care"
+    },
+    {
+      "id": "ths-prevention",
+      "society": "THS",
+      "domain": "prevention",
+      "year": 2022,
+      "title": "台灣偏頭痛預防依陣發性與慢性分流",
+      "conclusion": "台灣 2022 預防指引將 CGRP 抗體列為慢性第一線、陣發性第二線。",
+      "first_line": "陣發性：Propranolol、Flunarizine、Topiramate；慢性：Topiramate、Flunarizine、OnabotulinumtoxinA、CGRP 抗體。",
+      "second_line": "陣發性：Valproic acid、Amitriptyline、CGRP 抗體；慢性可考慮其他陣發性預防藥。",
+      "evidence": "原表以 THS Group 與 Grade 分開表示；陣發性 Propranolol、Topiramate 為 Group I／Grade A。",
+      "precautions": "具生育可能者須查核 Topiramate 與 Valproate 妊娠相關限制。排序不代表台灣健保給付條件。",
+      "citation": "2022 Taiwan Guidelines for Preventive Treatment of Migraine. Acta Neurol Taiwan. 2022. PMID:36089629.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36089629/",
+      "locator": "摘要 first-line／second-line；原文表 1（印刷頁 198）"
+    },
+    {
+      "id": "jhs-cgrp",
+      "society": "JHS",
+      "domain": "prevention",
+      "year": 2025,
+      "title": "日本將 CGRP 抗體納入第一線預防",
+      "conclusion": "JHS 建議成人 CGRP 抗體可與其他核准預防藥並列第一線，透過醫病共同決策選用。",
+      "first_line": "可與國內核准的其他預防藥並列選擇（聲明亦提及 CGRP 受體拮抗劑）。",
+      "second_line": "聲明未建立統一第二線序列；當地最適使用條件需另查。",
+      "evidence": "JHS 2025 立場聲明；第一線定位不換算為獨立 LOE。",
+      "precautions": "支付與最適使用條件須確認；定期評估效果與適合度。",
+      "citation": "Japanese Headache Society. CGRP-targeting antibodies as a first-line option for the prevention of migraine in adults. 27 October 2025.",
+      "url": "https://www.jhsnet.net/pdf/guideline_cgrp.pdf",
+      "locator": "頁 2–5"
+    },
+    {
+      "id": "jhs-acute",
+      "society": "JHS",
+      "domain": "acute",
+      "year": 2021,
+      "title": "日本成人偏頭痛急性藥物",
+      "conclusion": "可依嚴重程度選擇 NSAID 或 Triptan，並在發作早期治療。",
+      "first_line": "依疼痛與失能選擇 NSAID 或 Triptan，視需要合併止吐藥。",
+      "second_line": "依個別反應選擇其他劑型、藥物或合併方案。",
+      "evidence": "「影響日常活動的發作」中，Triptan 相較 NSAID 為弱推薦／B（CQ II-2-3）。",
+      "precautions": "有心腦血管禁忌時避免 Triptan；詳查產品仿單。",
+      "citation": "Japanese Headache Society and collaborators. 頭痛の診療ガイドライン 2021.",
+      "url": "https://www.jhsnet.net/pdf/guideline_2021.pdf",
+      "locator": "CQ II-2-1、II-2-3"
+    },
+    {
+      "id": "ihs-moh",
+      "society": "IHS",
+      "domain": "moh",
+      "year": 2024,
+      "title": "限制急性用藥日數以降低過度使用風險",
+      "conclusion": "先確認每月急性用藥日數，並依藥物類別與合併方式設定上限。",
+      "first_line": "先評估並記錄頭痛日與用藥日；依原文表格分別討論簡單止痛藥、Triptan 與合併使用的限制。",
+      "second_line": "難以減量或頭痛頻繁時，重新評估預防方案及是否需要過度用藥專門處置。",
+      "evidence": "IHS 實務共識，Q12 為風險管理建議。",
+      "precautions": "建議用藥頻率限制與 ICHD-3 診斷門檻用途不同。",
+      "citation": "International Headache Society global practice recommendations for the acute pharmacological treatment of migraine. Cephalalgia. 2024. doi:10.1177/03331024241252666.",
+      "url": "https://ora.ox.ac.uk/objects/uuid:36692702-9c13-40f6-a450-0d6fe602d406",
+      "locator": "表 2，Q12"
+    },
+    {
+      "id": "ean-moh",
+      "society": "EAN",
+      "domain": "moh",
+      "year": 2020,
+      "title": "藥物過度使用性頭痛的撤藥策略",
+      "conclusion": "先進行教育與諮詢，無效時規劃撤除過度使用藥物並採用具療效證據的預防治療。",
+      "first_line": "教育與諮詢、團隊支援，並依個別病況規劃。",
+      "second_line": "教育不足時安排撤藥與預防治療；撤藥可在門診、日間照護或住院進行。",
+      "evidence": "EAN 指引；此列為摘要層級，未擷取逐項 LOE。",
+      "precautions": "長期過度使用 Opioid、Barbiturate 或鎮靜劑應漸減；慢性使用不宜突然停藥。",
+      "citation": "European Academy of Neurology guideline on the management of medication-overuse headache. Eur J Neurol. 2020. PMID:32430926.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32430926/",
+      "locator": "摘要：Results"
+    },
+    {
+      "id": "ean-cluster",
+      "society": "EAN",
+      "domain": "cluster",
+      "year": 2023,
+      "title": "叢集性頭痛的急性與預防治療",
+      "conclusion": "急性首選高流量 100% 氧氣或皮下 Sumatriptan；Verapamil 為預防選項。",
+      "first_line": "氧氣或皮下 Sumatriptan 急性處置；Verapamil 預防，類固醇可作短期過渡。",
+      "second_line": "可考慮 Lithium 或 Topiramate；Galcanezumab 的此項推薦限陣發性叢集性頭痛。",
+      "evidence": "急性氧氣 Strong／Very low，皮下 Sumatriptan Strong／Low。Verapamil 預防為共識。",
+      "precautions": "Verapamil 須評估心傳導並監測心電圖；氧氣須注意防火，Triptan 須查心血管禁忌。",
+      "citation": "European Academy of Neurology guidelines on the treatment of cluster headache. Eur J Neurol. 2023. PMID:37515405.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37515405/",
+      "locator": "表 4、5、16、17；摘要"
+    },
+    {
+      "id": "ihs-pregnancy",
+      "society": "IHS",
+      "domain": "special",
+      "year": 2024,
+      "title": "妊娠與哺乳期偏頭痛預防",
+      "conclusion": "優先考慮非藥物方式或周邊神經阻斷；妊娠時應避免具致畸風險的預防藥。",
+      "first_line": "妊娠與哺乳：先考慮非藥物處置或周邊神經阻斷。",
+      "second_line": "若上述不可行或無效，與患者討論 Propranolol 或 Amitriptyline 利弊；依孕期與個別風險調整。",
+      "evidence": "原文 Q14 實務共識；避免 Valproate 與 Topiramate 的措辭為強烈建議。",
+      "precautions": "妊娠避免 Valproate、Topiramate、Candesartan 與 Lisinopril。EHF 對妊娠／哺乳另建議避免 CGRP 抗體。",
+      "citation": "International Headache Society Global Practice Recommendations for Preventive Pharmacological Treatment of Migraine. Cephalalgia. 2024. doi:10.1177/03331024241269735.",
+      "url": "https://ora.ox.ac.uk/objects/uuid:84c54d96-cede-4929-a5b1-5d3e3d1590bc",
+      "locator": "表 2，Q14；CGRP 抗體見 EHF 2022 表 9"
+    },
+    {
+      "id": "ths-moh",
+      "society": "THS",
+      "domain": "moh",
+      "year": 2026,
+      "title": "台灣急性治療的使用頻率提醒",
+      "conclusion": "台灣急性版建議多類急性藥每週使用不超過兩天，以降低過度使用性頭痛風險。",
+      "first_line": "針對 NSAID、Acetaminophen、Triptan、麥角衍生物與複方止痛藥提供每週頻率教育。",
+      "second_line": "如頻繁用藥，檢視預防方案。Rimegepant 可能例外，原文採保留措辭。",
+      "evidence": "源自 2026 指引摘要；此條未擷取獨立證據分級。",
+      "precautions": "避免把原文的「可能例外」解讀為可無限制使用。",
+      "citation": "2026 Taiwan guidelines for the acute pharmacologic treatment of migraine in adults. J Chin Med Assoc. 2026. PMID:42723131.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42723131/",
+      "locator": "摘要：medication-overuse headache"
+    }
+  ],
+  "trials": [
+    {
+      "pmid": "29171821",
+      "name": "STRIVE",
+      "title": "A Controlled Trial of Erenumab for Episodic Migraine",
+      "year": 2017,
+      "journal": "N Engl J Med",
+      "phase": "Phase 3",
+      "study_design": "隨機雙盲對照試驗",
+      "intervention": "Erenumab",
+      "category": "CGRP mAb",
+      "primary_endpoint_result": "第 4–6 個月每月偏頭痛日變化：70 mg −3.2 天，140 mg −3.7 天，安慰劑 −1.8 天；兩劑量對安慰劑皆 P < 0.001。",
+      "source_depth": "PubMed 原始研究摘要與 ClinicalTrials.gov 試驗登錄",
+      "doi": "10.1056/NEJMoa1705848",
+      "citation": "Goadsby PJ, et al. A Controlled Trial of Erenumab for Episodic Migraine. N Engl J Med. 2017. doi:10.1056/NEJMoa1705848. PMID:29171821.",
+      "structured_summary": {
+        "methods": "每月皮下注射 70 mg、140 mg 或安慰劑，治療 6 個月。",
+        "inclusion_criteria": [
+          "陣發性偏頭痛。"
+        ],
+        "exclusion_criteria": [
+          "發病時 >50 歲、叢集性或偏癱型偏頭痛病史，以及超過兩類預防藥充分試用後無治療反應。（節錄，完整條件見試驗登錄。）"
+        ],
+        "number_of_inclusion": "955 隨機分派",
+        "moa": "CGRP 受體 · mAb",
+        "conclusion": "Erenumab 每月注射可減少陣發性偏頭痛日。",
+        "pitfalls_and_limitations": [
+          "6 個月安慰劑對照，無法直接比較其他預防藥。"
+        ]
+      },
+      "registry_id": "NCT02456740"
+    },
+    {
+      "pmid": "29800211",
+      "name": "HALO EM",
+      "title": "Effect of Fremanezumab Compared With Placebo for Prevention of Episodic Migraine: A Randomized Clinical Trial",
+      "year": 2018,
+      "journal": "JAMA",
+      "phase": "Phase 3",
+      "study_design": "隨機雙盲對照試驗",
+      "intervention": "Fremanezumab",
+      "category": "CGRP mAb",
+      "primary_endpoint_result": "12 週每月偏頭痛日相較安慰劑：月用組 −1.5 天（95% CI −2.01 至 −0.93），單次高劑量組 −1.3 天（−1.79 至 −0.72）。",
+      "source_depth": "PubMed 原始研究摘要與 ClinicalTrials.gov 試驗登錄",
+      "doi": "10.1001/jama.2018.4853",
+      "citation": "Dodick DW, et al. Effect of Fremanezumab Compared With Placebo for Prevention of Episodic Migraine: A Randomized Clinical Trial. JAMA. 2018. doi:10.1001/jama.2018.4853. PMID:29800211.",
+      "structured_summary": {
+        "methods": "皮下注射 225 mg 每月、基線單次 675 mg，或安慰劑，追蹤 12 週。",
+        "inclusion_criteria": [
+          "18–70 歲；28 天基線有 6–14 個頭痛日，其中至少 4 個偏頭痛日。"
+        ],
+        "exclusion_criteria": [
+          "既往兩類預防藥治療失敗；具臨床顯著的心血管疾病或血管缺血病史。（節錄，完整條件見試驗登錄。）"
+        ],
+        "number_of_inclusion": "875 隨機分派",
+        "moa": "CGRP 配體 · mAb",
+        "conclusion": "Fremanezumab 月用或單次高劑量皆可減少陣發性偏頭痛日。",
+        "pitfalls_and_limitations": [
+          "試驗排除兩類預防藥治療失敗者，外推至難治患者有限。"
+        ]
+      },
+      "registry_id": "NCT02629861"
+    },
+    {
+      "pmid": "29171818",
+      "name": "HALO CM",
+      "title": "Fremanezumab for the Preventive Treatment of Chronic Migraine",
+      "year": 2017,
+      "journal": "N Engl J Med",
+      "phase": "Phase 3",
+      "study_design": "隨機雙盲對照試驗",
+      "intervention": "Fremanezumab",
+      "category": "CGRP mAb",
+      "primary_endpoint_result": "12 週平均每月符合定義的頭痛日變化：季度組 −4.3 天、月用組 −4.6 天、安慰劑 −2.5 天；兩比較皆 P < 0.001。",
+      "source_depth": "PubMed 原始研究摘要與 ClinicalTrials.gov 試驗登錄",
+      "doi": "10.1056/NEJMoa1709038",
+      "citation": "Silberstein SD, et al. Fremanezumab for the Preventive Treatment of Chronic Migraine. N Engl J Med. 2017. doi:10.1056/NEJMoa1709038. PMID:29171818.",
+      "structured_summary": {
+        "methods": "皮下注射，季度組基線 675 mg；月用組基線 675 mg，第 4、8 週各 225 mg；安慰劑對照。",
+        "inclusion_criteria": [
+          "每月頭痛 ≥15 天，偏頭痛 ≥8 天。"
+        ],
+        "exclusion_criteria": [
+          "具臨床顯著的心血管疾病、血管缺血或血栓栓塞病史。（節錄，完整條件見試驗登錄。）"
+        ],
+        "number_of_inclusion": "1,130 隨機分派",
+        "moa": "CGRP 配體 · mAb",
+        "conclusion": "Fremanezumab 月用與季度方案皆減少慢性偏頭痛患者的中重度或需特異急性用藥頭痛日。",
+        "pitfalls_and_limitations": [
+          "主要終點的頭痛日依疼痛強度、持續時間或特異用藥界定。"
+        ]
+      },
+      "registry_id": "NCT02621931"
+    },
+    {
+      "pmid": "29813147",
+      "name": "EVOLVE-1",
+      "title": "Evaluation of Galcanezumab for the Prevention of Episodic Migraine: The EVOLVE-1 Randomized Clinical Trial",
+      "year": 2018,
+      "journal": "JAMA Neurol",
+      "phase": "Phase 3",
+      "study_design": "隨機雙盲對照試驗",
+      "intervention": "Galcanezumab",
+      "category": "CGRP mAb",
+      "primary_endpoint_result": "6 個月每月偏頭痛頭痛日變化：120 mg −4.7 天，240 mg −4.6 天，安慰劑 −2.8 天；兩比較皆 P < 0.001。",
+      "source_depth": "PubMed 原始研究摘要與 ClinicalTrials.gov 試驗登錄",
+      "doi": "10.1001/jamaneurol.2018.1212",
+      "citation": "Stauffer VL, et al. Evaluation of Galcanezumab for the Prevention of Episodic Migraine: The EVOLVE-1 Randomized Clinical Trial. JAMA Neurol. 2018. doi:10.1001/jamaneurol.2018.1212. PMID:29813147.",
+      "structured_summary": {
+        "methods": "北美多中心；每月皮下注射 120 mg、240 mg 或安慰劑，治療 6 個月。",
+        "inclusion_criteria": [
+          "18–65 歲；每月 4–14 個偏頭痛頭痛日、近 3 個月平均每月至少 2 次發作，病史至少 1 年，50 歲前確診。"
+        ],
+        "exclusion_criteria": [
+          "曾用 Galcanezumab 或其他 CGRP 抗體；叢集性頭痛或特定偏頭痛亞型病史。（節錄，完整條件見試驗登錄。）"
+        ],
+        "number_of_inclusion": "858 意向治療分析",
+        "moa": "CGRP 配體 · mAb",
+        "conclusion": "Galcanezumab 兩劑量均可減少陣發性偏頭痛頭痛日。",
+        "pitfalls_and_limitations": [
+          "研究期間不允許使用其他預防藥，合併療法無法由此試驗評估。"
+        ]
+      },
+      "registry_id": "NCT02614183"
+    },
+    {
+      "pmid": "29848108",
+      "name": "EVOLVE-2",
+      "title": "Efficacy and safety of galcanezumab for the prevention of episodic migraine: Results of the EVOLVE-2 Phase 3 randomized controlled clinical trial",
+      "year": 2018,
+      "journal": "Cephalalgia",
+      "phase": "Phase 3",
+      "study_design": "隨機雙盲對照試驗",
+      "intervention": "Galcanezumab",
+      "category": "CGRP mAb",
+      "primary_endpoint_result": "6 個月每月偏頭痛頭痛日變化：120 mg −4.3 天，240 mg −4.2 天，安慰劑 −2.3 天。",
+      "source_depth": "PubMed 原始研究摘要與 ClinicalTrials.gov 試驗登錄",
+      "doi": "10.1177/0333102418779543",
+      "citation": "Skljarevski V, et al. Efficacy and safety of galcanezumab for the prevention of episodic migraine: Results of the EVOLVE-2 Phase 3 randomized controlled clinical trial. Cephalalgia. 2018. doi:10.1177/0333102418779543. PMID:29848108.",
+      "structured_summary": {
+        "methods": "國際多中心；每月皮下注射 120 mg、240 mg 或安慰劑，治療 6 個月。",
+        "inclusion_criteria": [
+          "陣發性偏頭痛。"
+        ],
+        "exclusion_criteria": [
+          "曾用 Galcanezumab 或其他 CGRP 抗體；已知對 Galcanezumab 過敏。（節錄，完整條件見試驗登錄。）"
+        ],
+        "number_of_inclusion": "915 意向治療分析",
+        "moa": "CGRP 配體 · mAb",
+        "conclusion": "EVOLVE-2 再次顯示 Galcanezumab 可減少陣發性偏頭痛頭痛日。",
+        "pitfalls_and_limitations": [
+          "兩劑量組的注射部位反應與搔癢較安慰劑常見。"
+        ]
+      },
+      "registry_id": "NCT02614196"
+    },
+    {
+      "pmid": "30446596",
+      "name": "REGAIN",
+      "title": "Galcanezumab in chronic migraine: The randomized, double-blind, placebo-controlled REGAIN study",
+      "year": 2018,
+      "journal": "Neurology",
+      "phase": "Phase 3",
+      "study_design": "隨機雙盲對照試驗",
+      "intervention": "Galcanezumab",
+      "category": "CGRP mAb",
+      "primary_endpoint_result": "每月偏頭痛頭痛日變化：120 mg −4.8 天，240 mg −4.6 天，安慰劑 −2.7 天；兩比較皆 P < 0.001。",
+      "source_depth": "PubMed 原始研究摘要與 ClinicalTrials.gov 試驗登錄",
+      "doi": "10.1212/WNL.0000000000006640",
+      "citation": "Detke HC, et al. Galcanezumab in chronic migraine: The randomized, double-blind, placebo-controlled REGAIN study. Neurology. 2018. doi:10.1212/WNL.0000000000006640. PMID:30446596.",
+      "structured_summary": {
+        "methods": "每月皮下注射 120 mg（240 mg 負荷）、240 mg 或安慰劑，雙盲 3 個月，另有開放標籤延伸。",
+        "inclusion_criteria": [
+          "18–65 歲慢性偏頭痛。"
+        ],
+        "exclusion_criteria": [
+          "曾用 Galcanezumab 或其他 CGRP 抗體；持續性每日頭痛或叢集性頭痛病史。（節錄，完整條件見試驗登錄。）"
+        ],
+        "number_of_inclusion": "1,113 隨機分派",
+        "moa": "CGRP 配體 · mAb",
+        "conclusion": "Galcanezumab 可在 3 個月內減少慢性偏頭痛頭痛日。",
+        "pitfalls_and_limitations": [
+          "對照期僅 3 個月；後續 9 個月為開放標籤。"
+        ]
+      },
+      "registry_id": "NCT02614261"
+    },
+    {
+      "pmid": "32075406",
+      "name": "PROMISE-1",
+      "title": "Eptinezumab in episodic migraine: A randomized, double-blind, placebo-controlled study (PROMISE-1)",
+      "year": 2020,
+      "journal": "Cephalalgia",
+      "phase": "Phase 3",
+      "study_design": "隨機雙盲對照試驗",
+      "intervention": "Eptinezumab",
+      "category": "CGRP mAb",
+      "primary_endpoint_result": "第 1–12 週每月偏頭痛日變化：100 mg −3.9 天（P = 0.0182），300 mg −4.3 天（P = 0.0001），安慰劑 −3.2 天。",
+      "source_depth": "PubMed 原始研究摘要與 ClinicalTrials.gov 試驗登錄",
+      "doi": "10.1177/0333102420905132",
+      "citation": "Ashina M, et al. Eptinezumab in episodic migraine: A randomized, double-blind, placebo-controlled study (PROMISE-1). Cephalalgia. 2020. doi:10.1177/0333102420905132. PMID:32075406.",
+      "structured_summary": {
+        "methods": "靜脈輸注 30、100、300 mg 或安慰劑，每 12 週一次，最多 4 次。",
+        "inclusion_criteria": [
+          "成人陣發性偏頭痛。"
+        ],
+        "exclusion_criteria": [
+          "可能混淆結果的疼痛症候群，例如纖維肌痛；無法區分偏頭痛與其他頭痛。（節錄，完整條件見試驗登錄。）"
+        ],
+        "number_of_inclusion": "888 接受治療",
+        "moa": "CGRP 配體 · mAb",
+        "conclusion": "Eptinezumab 100 與 300 mg 可減少陣發性偏頭痛日。",
+        "pitfalls_and_limitations": [
+          "主要終點為第 1–12 週，摘要報告達主要終點的劑量為 100 與 300 mg。"
+        ]
+      },
+      "registry_id": "NCT02559895"
+    },
+    {
+      "pmid": "32209650",
+      "name": "PROMISE-2",
+      "title": "Efficacy and safety of eptinezumab in patients with chronic migraine: PROMISE-2",
+      "year": 2020,
+      "journal": "Neurology",
+      "phase": "Phase 3",
+      "study_design": "隨機雙盲對照試驗",
+      "intervention": "Eptinezumab",
+      "category": "CGRP mAb",
+      "primary_endpoint_result": "第 1–12 週每月偏頭痛日變化：100 mg −7.7 天、300 mg −8.2 天、安慰劑 −5.6 天；兩比較皆 P < 0.0001。",
+      "source_depth": "PubMed 原始研究摘要與 ClinicalTrials.gov 試驗登錄",
+      "doi": "10.1212/WNL.0000000000009169",
+      "citation": "Lipton RB, et al. Efficacy and safety of eptinezumab in patients with chronic migraine: PROMISE-2. Neurology. 2020. doi:10.1212/WNL.0000000000009169. PMID:32209650.",
+      "structured_summary": {
+        "methods": "第 0 天及第 12 週輸注 100 mg、300 mg 或安慰劑。",
+        "inclusion_criteria": [
+          "成人慢性偏頭痛。"
+        ],
+        "exclusion_criteria": [
+          "具臨床顯著且可能混淆的疼痛症候群；篩選前 4 個月內或篩選期曾注射肉毒桿菌毒素。（節錄，完整條件見試驗登錄。）"
+        ],
+        "number_of_inclusion": "1,072 接受治療",
+        "moa": "CGRP 配體 · mAb",
+        "conclusion": "Eptinezumab 100 與 300 mg 可減少慢性偏頭痛日。",
+        "pitfalls_and_limitations": [
+          "主要終點評估初次輸注後 12 週；無其他預防藥主動對照。"
+        ]
+      },
+      "registry_id": "NCT02974153"
+    },
+    {
+      "pmid": "35716692",
+      "name": "DELIVER",
+      "title": "Safety and efficacy of eptinezumab for migraine prevention in patients with two-to-four previous preventive treatment failures (DELIVER): a multi-arm, randomised, double-blind, placebo-controlled, phase 3b trial",
+      "year": 2022,
+      "journal": "Lancet Neurol",
+      "phase": "Phase 3b",
+      "study_design": "隨機雙盲對照試驗",
+      "intervention": "Eptinezumab",
+      "category": "CGRP mAb",
+      "primary_endpoint_result": "第 1–12 週每月偏頭痛日相較安慰劑：100 mg −2.7 天（95% CI −3.4 至 −2.0），300 mg −3.2 天（−3.9 至 −2.5）。",
+      "source_depth": "PubMed 原始研究摘要與 ClinicalTrials.gov 試驗登錄",
+      "doi": "10.1016/S1474-4422(22)00185-5",
+      "citation": "Ashina M, et al. Safety and efficacy of eptinezumab for migraine prevention in patients with two-to-four previous preventive treatment failures (DELIVER): a multi-arm, randomised, double-blind, placebo-controlled, phase 3b trial. Lancet Neurol. 2022. doi:10.1016/S1474-4422(22)00185-5. PMID:35716692.",
+      "structured_summary": {
+        "methods": "100 mg、300 mg 或安慰劑靜脈輸注；雙盲對照 24 週，主要終點第 1–12 週。",
+        "inclusion_criteria": [
+          "成人陣發或慢性偏頭痛、每月至少 4 個偏頭痛日，過去 10 年記錄有 2–4 種預防治療失敗。"
+        ],
+        "exclusion_criteria": [
+          "曾有 CGRP 路徑靶向治療失敗；可能混淆的臨床顯著疼痛症候群。（節錄，完整條件見試驗登錄。）"
+        ],
+        "number_of_inclusion": "891 隨機分派並給藥",
+        "moa": "CGRP 配體 · mAb",
+        "conclusion": "既往 2–4 種預防治療失敗者，使用 Eptinezumab 可減少偏頭痛日。",
+        "pitfalls_and_limitations": [
+          "300 mg 組報告兩例過敏性休克；摘要的主要療效比較限於前 12 週。"
+        ]
+      },
+      "registry_id": "NCT04418765"
+    },
+    {
+      "pmid": "31800988",
+      "name": "ACHIEVE I",
+      "title": "Ubrogepant for the Treatment of Migraine",
+      "year": 2019,
+      "journal": "N Engl J Med",
+      "phase": "Phase 3",
+      "study_design": "隨機雙盲對照試驗",
+      "intervention": "Ubrogepant",
+      "category": "Gepant",
+      "primary_endpoint_result": "2 小時無痛率：50 mg 19.2%，100 mg 21.2%，安慰劑 11.8%；最困擾症狀消失率分別為 38.6%、37.7%、27.8%。",
+      "source_depth": "PubMed 原始研究摘要與 ClinicalTrials.gov 試驗登錄",
+      "doi": "10.1056/NEJMoa1813049",
+      "citation": "Dodick DW, et al. Ubrogepant for the Treatment of Migraine. N Engl J Med. 2019. doi:10.1056/NEJMoa1813049. PMID:31800988.",
+      "structured_summary": {
+        "methods": "口服 50 mg、100 mg 或安慰劑，治療單次發作，允許第二劑。",
+        "inclusion_criteria": [
+          "成人偏頭痛，可有或無先兆。"
+        ],
+        "exclusion_criteria": [
+          "前三個月急性頭痛用藥每月 ≥10 天；偏癱型或視網膜型偏頭痛病史。（節錄，完整條件見試驗登錄。）"
+        ],
+        "number_of_inclusion": "1,672 分派",
+        "moa": "CGRP 受體拮抗劑 · Gepant",
+        "conclusion": "Ubrogepant 50 與 100 mg 可提升單次偏頭痛發作的 2 小時無痛率與最困擾症狀消失率。",
+        "pitfalls_and_limitations": [
+          "單次發作設計，不能據此確立重複用藥的長期效果。"
+        ]
+      },
+      "registry_id": "NCT02828020"
+    },
+    {
+      "pmid": "31742631",
+      "name": "ACHIEVE II",
+      "title": "Effect of Ubrogepant vs Placebo on Pain and the Most Bothersome Associated Symptom in the Acute Treatment of Migraine: The ACHIEVE II Randomized Clinical Trial",
+      "year": 2019,
+      "journal": "JAMA",
+      "phase": "Phase 3",
+      "study_design": "隨機雙盲對照試驗",
+      "intervention": "Ubrogepant",
+      "category": "Gepant",
+      "primary_endpoint_result": "50 mg／25 mg／安慰劑的 2 小時無痛率為 21.8%／20.7%／14.3%；最困擾症狀消失率為 38.9%／34.1%／27.4%（25 mg vs 安慰劑 P = 0.07）。",
+      "source_depth": "PubMed 原始研究摘要與 ClinicalTrials.gov 試驗登錄",
+      "doi": "10.1001/jama.2019.16711",
+      "citation": "Lipton RB, et al. Effect of Ubrogepant vs Placebo on Pain and the Most Bothersome Associated Symptom in the Acute Treatment of Migraine: The ACHIEVE II Randomized Clinical Trial. JAMA. 2019. doi:10.1001/jama.2019.16711. PMID:31742631.",
+      "structured_summary": {
+        "methods": "口服 50 mg、25 mg 或安慰劑，治療單次中重度發作。",
+        "inclusion_criteria": [
+          "成人偏頭痛有或無先兆，每月 2–8 次發作。"
+        ],
+        "exclusion_criteria": [
+          "前三個月急性頭痛用藥每月 ≥10 天；現有三叉自律神經性頭痛或疼痛性顱神經病變。（節錄，完整條件見試驗登錄。）"
+        ],
+        "number_of_inclusion": "1,686 隨機分派；1,355 可評估療效",
+        "moa": "CGRP 受體拮抗劑 · Gepant",
+        "conclusion": "Ubrogepant 50 mg 達成兩項 2 小時共同主要終點，25 mg 僅達無痛終點。",
+        "pitfalls_and_limitations": [
+          "無其他急性療法主動對照；未確立長期安全性。"
+        ]
+      },
+      "registry_id": "NCT02867709"
+    },
+    {
+      "pmid": "31291516",
+      "name": "BHV3000-302",
+      "title": "Rimegepant, an Oral Calcitonin Gene-Related Peptide Receptor Antagonist, for Migraine",
+      "year": 2019,
+      "journal": "N Engl J Med",
+      "phase": "Phase 3",
+      "study_design": "隨機雙盲對照試驗",
+      "intervention": "Rimegepant · 急性口服錠",
+      "category": "Gepant",
+      "primary_endpoint_result": "2 小時無痛率 19.6% vs 12.0%；最困擾症狀消失率 37.6% vs 25.2%；兩比較均 P < 0.001。",
+      "source_depth": "PubMed 原始研究摘要與 ClinicalTrials.gov 試驗登錄",
+      "doi": "10.1056/NEJMoa1811090",
+      "citation": "Lipton RB, et al. Rimegepant, an Oral Calcitonin Gene-Related Peptide Receptor Antagonist, for Migraine. N Engl J Med. 2019. doi:10.1056/NEJMoa1811090. PMID:31291516.",
+      "structured_summary": {
+        "methods": "口服 75 mg 或安慰劑，治療單次發作，採修正意向治療分析。",
+        "inclusion_criteria": [
+          "成人，偏頭痛病史至少 1 年，每月 2–8 次中重度發作。"
+        ],
+        "exclusion_criteria": [
+          "未控制、不穩定或近期診斷的心血管疾病；未控制的高血壓或糖尿病。（節錄，完整條件見試驗登錄。）"
+        ],
+        "number_of_inclusion": "1,186 隨機分派；1,072 可評估療效",
+        "moa": "CGRP 受體拮抗劑 · Gepant",
+        "conclusion": "Rimegepant 口服錠可提升單次偏頭痛發作的 2 小時無痛率。",
+        "pitfalls_and_limitations": [
+          "單次發作安慰劑對照；與口溶錠為不同試驗。"
+        ]
+      },
+      "registry_id": "NCT03237845"
+    },
+    {
+      "pmid": "31311674",
+      "name": "BHV3000-303",
+      "title": "Efficacy, safety, and tolerability of rimegepant orally disintegrating tablet for the acute treatment of migraine: a randomised, phase 3, double-blind, placebo-controlled trial",
+      "year": 2019,
+      "journal": "Lancet",
+      "phase": "Phase 3",
+      "study_design": "隨機雙盲對照試驗",
+      "intervention": "Rimegepant · 急性口溶錠",
+      "category": "Gepant",
+      "primary_endpoint_result": "2 小時無痛率 21% vs 11%（P < 0.0001）；最困擾症狀消失率 35% vs 27%（P = 0.0009）。",
+      "source_depth": "PubMed 原始研究摘要與 ClinicalTrials.gov 試驗登錄",
+      "doi": "10.1016/S0140-6736(19)31606-X",
+      "citation": "Croop R, et al. Efficacy, safety, and tolerability of rimegepant orally disintegrating tablet for the acute treatment of migraine: a randomised, phase 3, double-blind, placebo-controlled trial. Lancet. 2019. doi:10.1016/S0140-6736(19)31606-X. PMID:31311674.",
+      "structured_summary": {
+        "methods": "75 mg 口溶錠或安慰劑，治療單次中重度發作；NCT03461757。",
+        "inclusion_criteria": [
+          "≥18 歲，偏頭痛病史至少 1 年。"
+        ],
+        "exclusion_criteria": [
+          "未控制、不穩定或近期診斷的心血管疾病；未控制的高血壓或糖尿病。（節錄，完整條件見試驗登錄。）"
+        ],
+        "number_of_inclusion": "1,466 隨機分派；1,351 評估療效",
+        "moa": "CGRP 受體拮抗劑 · Gepant",
+        "conclusion": "Rimegepant 口溶錠比安慰劑更常在 2 小時內達到無痛與最困擾症狀消失。",
+        "pitfalls_and_limitations": [
+          "只評估單次發作；隔日預防是另一項試驗。"
+        ]
+      },
+      "registry_id": "NCT03461757"
+    },
+    {
+      "pmid": "33338437",
+      "name": "BHV3000-305",
+      "title": "Oral rimegepant for preventive treatment of migraine: a phase 2/3, randomised, double-blind, placebo-controlled trial",
+      "year": 2021,
+      "journal": "Lancet",
+      "phase": "Phase 2/3",
+      "study_design": "隨機雙盲對照試驗",
+      "intervention": "Rimegepant · 隔日預防",
+      "category": "Gepant",
+      "primary_endpoint_result": "第 9–12 週每月偏頭痛日變化 −4.3 vs −3.5 天（差異 −0.8；95% CI −1.46 至 −0.20；P = 0.0099）。",
+      "source_depth": "PubMed 原始研究摘要與 ClinicalTrials.gov 試驗登錄",
+      "doi": "10.1016/S0140-6736(20)32544-7",
+      "citation": "Croop R, et al. Oral rimegepant for preventive treatment of migraine: a phase 2/3, randomised, double-blind, placebo-controlled trial. Lancet. 2021. doi:10.1016/S0140-6736(20)32544-7. PMID:33338437.",
+      "structured_summary": {
+        "methods": "四週觀察後，75 mg 或安慰劑隔日口服，共 12 週；NCT03732638。",
+        "inclusion_criteria": [
+          "成人偏頭痛病史至少 1 年。"
+        ],
+        "exclusion_criteria": [
+          "未控制、不穩定或近期診斷的心血管疾病；未控制的高血壓或糖尿病。（節錄，完整條件見試驗登錄。）"
+        ],
+        "number_of_inclusion": "747 隨機分派；695 納入療效分析",
+        "moa": "CGRP 受體拮抗劑 · Gepant",
+        "conclusion": "Rimegepant 隔日預防治療使每月偏頭痛日較安慰劑少 0.8 天。",
+        "pitfalls_and_limitations": [
+          "對照期 12 週，主要分析限於具足夠紀錄且至少給藥一次者。"
+        ]
+      },
+      "registry_id": "NCT03732638"
+    },
+    {
+      "pmid": "34407343",
+      "name": "ADVANCE",
+      "title": "Atogepant for the Preventive Treatment of Migraine",
+      "year": 2021,
+      "journal": "N Engl J Med",
+      "phase": "Phase 3",
+      "study_design": "隨機雙盲對照試驗",
+      "intervention": "Atogepant",
+      "category": "Gepant",
+      "primary_endpoint_result": "12 週每月偏頭痛日相較安慰劑：10 mg −1.2 天、30 mg −1.4 天、60 mg −1.7 天；均 P < 0.001。",
+      "source_depth": "PubMed 原始研究摘要與 ClinicalTrials.gov 試驗登錄",
+      "doi": "10.1056/NEJMoa2035908",
+      "citation": "Ailani J, et al. Atogepant for the Preventive Treatment of Migraine. N Engl J Med. 2021. doi:10.1056/NEJMoa2035908. PMID:34407343.",
+      "structured_summary": {
+        "methods": "每日口服 10、30、60 mg 或安慰劑，連續 12 週。",
+        "inclusion_criteria": [
+          "成人每月 4–14 個偏頭痛日。"
+        ],
+        "exclusion_criteria": [
+          "慢性偏頭痛、三叉自律神經性頭痛，或超過四種預防藥反應不足（其中兩種機轉不同）。（節錄，完整條件見試驗登錄。）"
+        ],
+        "number_of_inclusion": "910 納入；873 納入療效分析",
+        "moa": "CGRP 受體拮抗劑 · Gepant",
+        "conclusion": "Atogepant 每日口服可減少陣發性偏頭痛日。",
+        "pitfalls_and_limitations": [
+          "12 週安慰劑對照；常見不良事件為便秘與噁心。"
+        ]
+      },
+      "registry_id": "NCT03777059"
+    },
+    {
+      "pmid": "37516125",
+      "name": "PROGRESS",
+      "title": "Atogepant for the preventive treatment of chronic migraine (PROGRESS): a randomised, double-blind, placebo-controlled, phase 3 trial",
+      "year": 2023,
+      "journal": "Lancet",
+      "phase": "Phase 3",
+      "study_design": "隨機雙盲對照試驗",
+      "intervention": "Atogepant",
+      "category": "Gepant",
+      "primary_endpoint_result": "12 週每月偏頭痛日相較安慰劑：30 mg 每日兩次 −2.4 天（95% CI −3.5 至 −1.3）；60 mg 每日一次 −1.8 天（−2.9 至 −0.8）。",
+      "source_depth": "PubMed 原始研究摘要與 ClinicalTrials.gov 試驗登錄",
+      "doi": "10.1016/S0140-6736(23)01049-8",
+      "citation": "Pozo-Rosich P, et al. Atogepant for the preventive treatment of chronic migraine (PROGRESS): a randomised, double-blind, placebo-controlled, phase 3 trial. Lancet. 2023. doi:10.1016/S0140-6736(23)01049-8. PMID:37516125.",
+      "structured_summary": {
+        "methods": "口服 30 mg 每日兩次、60 mg 每日一次或安慰劑，共 12 週。",
+        "inclusion_criteria": [
+          "18–80 歲，慢性偏頭痛病史至少 1 年。"
+        ],
+        "exclusion_criteria": [
+          "妊娠、計畫懷孕或哺乳；超過四種預防藥反應不足（其中兩種機轉不同）。（節錄，完整條件見試驗登錄。）"
+        ],
+        "number_of_inclusion": "778 隨機分派；755 修正意向治療",
+        "moa": "CGRP 受體拮抗劑 · Gepant",
+        "conclusion": "Atogepant 每日一次或兩次均可減少慢性偏頭痛日。",
+        "pitfalls_and_limitations": [
+          "兩種方案各自和安慰劑比較；試驗不能直接確立兩劑量間優劣。"
+        ]
+      },
+      "registry_id": "NCT03855137"
+    },
+    {
+      "pmid": "36804093",
+      "name": "Zavegepant Phase 3",
+      "title": "Safety, tolerability, and efficacy of zavegepant 10 mg nasal spray for the acute treatment of migraine in the USA: a phase 3, double-blind, randomised, placebo-controlled multicentre trial",
+      "year": 2023,
+      "journal": "Lancet Neurol",
+      "phase": "Phase 3",
+      "study_design": "隨機雙盲對照試驗",
+      "intervention": "Zavegepant · 鼻噴劑",
+      "category": "Gepant",
+      "primary_endpoint_result": "2 小時無痛率 24% vs 15%；最困擾症狀消失率 40% vs 31%；兩終點均優於安慰劑。",
+      "source_depth": "PubMed 原始研究摘要與 ClinicalTrials.gov 試驗登錄",
+      "doi": "10.1016/S1474-4422(22)00517-8",
+      "citation": "Lipton RB, et al. Safety, tolerability, and efficacy of zavegepant 10 mg nasal spray for the acute treatment of migraine in the USA: a phase 3, double-blind, randomised, placebo-controlled multicentre trial. Lancet Neurol. 2023. doi:10.1016/S1474-4422(22)00517-8. PMID:36804093.",
+      "structured_summary": {
+        "methods": "10 mg 鼻噴或安慰劑，治療單次中重度發作。",
+        "inclusion_criteria": [
+          "≥18 歲，每月 2–8 次中重度偏頭痛發作。"
+        ],
+        "exclusion_criteria": [
+          "未控制、不穩定或近期診斷的心血管疾病；未控制的高血壓或糖尿病。（節錄，完整條件見試驗登錄。）"
+        ],
+        "number_of_inclusion": "1,405 隨機分派；1,269 納入療效分析",
+        "moa": "CGRP 受體拮抗劑 · Gepant",
+        "conclusion": "Zavegepant 鼻噴可提升單次偏頭痛發作後 2 小時的無痛率。",
+        "pitfalls_and_limitations": [
+          "單次發作試驗；味覺異常 21% vs 5%。"
+        ]
+      },
+      "registry_id": "NCT04571060"
+    },
+    {
+      "pmid": "42492556",
+      "name": "TEMPLE",
+      "title": "Tolerability, safety, and efficacy of atogepant versus topiramate in adults with migraine (TEMPLE): a randomised, head-to-head, phase 3b trial",
+      "year": 2026,
+      "journal": "Lancet Neurol",
+      "phase": "Phase 3b",
+      "study_design": "隨機雙盲對照試驗",
+      "intervention": "Atogepant vs Topiramate",
+      "category": "Gepant",
+      "primary_endpoint_result": "24 週因治療期間不良事件停藥：Atogepant 12%（33/273），Topiramate 30%（79/267）；RR 0.4（95% CI 0.3–0.6）。",
+      "source_depth": "PubMed 原始研究摘要與 ClinicalTrials.gov 試驗登錄",
+      "doi": "10.1016/S1474-4422(26)00214-0",
+      "citation": "Reuter U, et al. Tolerability, safety, and efficacy of atogepant versus topiramate in adults with migraine (TEMPLE): a randomised, head-to-head, phase 3b trial. Lancet Neurol. 2026. doi:10.1016/S1474-4422(26)00214-0. PMID:42492556.",
+      "structured_summary": {
+        "methods": "雙模擬主動對照；Atogepant 60 mg 每日一次，對照最高耐受的 Topiramate 50、75 或 100 mg/日；雙盲 24 週。",
+        "inclusion_criteria": [
+          "成人偏頭痛病史，篩選前與基線平均每月至少 4 個偏頭痛日。"
+        ],
+        "exclusion_criteria": [
+          "過去曾使用 Topiramate 或 Atogepant；具臨床顯著的心血管、腦血管或其他器官系統疾病。（節錄，完整條件見試驗登錄。）"
+        ],
+        "number_of_inclusion": "545 隨機分派；540 納入安全性分析",
+        "moa": "CGRP 受體拮抗劑 · Gepant",
+        "conclusion": "與 Topiramate 相較，Atogepant 因治療期間不良事件而停藥的比例較低。",
+        "pitfalls_and_limitations": [
+          "主要終點為耐受性；樣本以女性與白人為主，且排除曾用任一研究藥物者。"
+        ]
+      },
+      "registry_id": "NCT05748483"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Headache Digest
 
-A zero-database Python pipeline and responsive Tailwind CSS reader. Articles live in `data/headache_papers.json`. **A verified two-year Journal Impact Factor > 10 admits all study designs; JIF < 10 requires an indexed PubMed clinical trial.** Unknown, missing, stale-year, or boundary-value metrics are rejected.
+A zero-database Python pipeline and responsive static reader. Articles live in `data/headache_papers.json`. **A verified two-year Journal Impact Factor > 10 admits all study designs; JIF < 10 requires an indexed PubMed clinical trial.** Unknown, missing, stale-year, or boundary-value metrics are rejected.
 
 ## Quick start
 
@@ -21,9 +21,15 @@ python -m http.server 8000 --bind 127.0.0.1
 
 Open <http://localhost:8000>. Use HTTP rather than `file://`, which cannot reliably fetch JSON. No database, frontend build or NCBI key is required.
 
+## Live Digest and clinical library
+
+Open `index.html` for the last 30 calendar days of precisely dated PubMed records or select **完整文獻庫** for the eligible archive. Use **⌘K** or **/** to focus search on either page. Expand an evidence card to read the complete summary, open its source, copy a citation, or manage read and saved marks. The live card's target label identifies a recognized named therapy in the title and does not assign a mechanism to an unclassified article.
+
+Open `guidelines.html` to search and filter society recommendations and landmark trials. The hand-curated `data/clinical_library.json` stores publication citations, source locators, native evidence labels, and trial registry IDs. The trial collection uses its own seven clinical fields, including MOA. It distinguishes randomized, treated, and efficacy populations wherever the source reports different denominators. Criteria shown are selected excerpts; linked protocols contain the complete eligibility lists. The curated dataset is maintained independently of PubMed ingestion and journal admission rules.
+
 ## Guideline comparison
 
-Open **各國指引比較** (or `#guidelines`) to compare Taiwan, Japan, nine European countries and EHF/EAN guidance. Select a syndrome, multiple jurisdictions and a treatment domain. The default drug table shows **Class of Recommendation (COR)** and **Level of Evidence (LOE)** alongside the original grading system, population, relevant regimen and source. The current 111 drug/context entries include 61 with both native recommendation wording/grades and evidence ratings verified; 12 further entries show evidence by outcome or study block instead of an invented overall LOE. Switch to **治療重點概覽** for the narrative comparison. Administrative access remains separate; mobile table rows show the same fields vertically.
+Open **各國指引比較** (or `guidelines.html#guidelines`) to compare Taiwan, Japan, nine European countries and EHF/EAN guidance. Select a syndrome, multiple jurisdictions and a treatment domain. The default drug table shows **Class of Recommendation (COR)** and **Level of Evidence (LOE)** alongside the original grading system, population, relevant regimen and source. The current 111 drug/context entries include 61 with both native recommendation wording/grades and evidence ratings verified; 12 further entries show evidence by outcome or study block instead of an invented overall LOE. Switch to **治療重點概覽** for the narrative comparison. Administrative access remains separate; mobile table rows show the same fields vertically.
 
 The independent `data/headache_guidelines.json` collection currently contains 40 source documents and 20 jurisdiction–syndrome comparisons, reviewed **2026-10-18**. Migraine is covered across all listed jurisdictions; cluster headache and trigeminal neuralgia show only verified entries and explicit coverage gaps. Each claim links to an original source and locator; version, document type and full-text/abstract reading depth are visible. Native THS Groups, Japanese strength/certainty, GRADE and SEN GR/NE ratings are **never converted** to a common Class I/IIa/IIb/III scale. Missing grades distinguish “not reported in the cited passage” from “not verified”; first-line placement is not a COR. This is not an exhaustive European inventory or drug formulary. See [the European full-text audit](docs/european-guideline-audit.md) and [provenance and maintenance](docs/guidelines.md).
 
@@ -191,20 +197,12 @@ Two literature dropdowns combine with keyword search and journal/society chips u
 - **Syndrome:** all 368 catalog codes, grouped into 26 chapters, plus an unclassified option. Matching uses the title, stored methods and positive inclusion-criteria text, with common bilingual synonyms/abbreviations and context guards. Descendants also count toward their parents. Duplicate appendix headings require explicit appendix/alternative-criteria wording or a matching appendix descendant. These are text-based literature facets, not assigned diagnoses or verification of ICHD diagnostic criteria.
 - **Study design:** clinical trials, RCTs/phases, case reports/series, cohort, case-control, cross-sectional, observational, reviews/meta-analyses, guidelines/consensus, protocols, and other designs/attributes. Clinical-trial/RCT/phase facets use exact PubMed types; the other facets also recognize explicit English or Chinese title/methods wording. Reviews/protocols do not inherit the primary designs they discuss; missing design information is not inferred from sample size or use of a control group.
 
-Options show counts for the full eligible archive, including zero-count categories; overlapping categories need not sum to the archive total. The result count reflects the combined filters. Changing a dropdown resets pagination, and **Clear all filters** resets the keyword, both dropdowns and journal selection. The catalog browser remains independent. If catalog loading fails, the syndrome dropdown is disabled with retry guidance while study-design filtering and the reader remain usable. These filters do not relax the IF, topic or date admission rules. Four historical incidental-headache/hemicraniectomy false positives were removed after source rechecking; regression tests prevent their recurrence.
+Options show counts for the selected feed or saved library, including zero-count categories; overlapping categories need not sum to the archive total. The result count reflects the combined filters. Changing a dropdown resets pagination, and **Clear all filters** resets the keyword, both dropdowns and journal selection. The catalog browser remains independent. If catalog loading fails, the syndrome dropdown is disabled with retry guidance while study-design filtering and the reader remain usable. These filters do not relax the IF, topic or date admission rules. Four historical incidental-headache/hemicraniectomy false positives were removed after source rechecking; regression tests prevent their recurrence.
 
 Source checking also removed unsupported age/consent and exclusion criteria from the stored SUNHA trial summary (PMID 39301810); absent eligibility details are marked `Not reported`.
-
-Tailwind CSS is compiled and checked in as `assets/tailwind.css`; no runtime CDN or Node installation is required. Rebuild after changing utility classes with:
-
-```bash
-npm_config_cache=/tmp/headache-npm-cache npx --yes tailwindcss@3.4.17 \
-  -i assets/tailwind.input.css -o assets/tailwind.css \
-  --content './index.html,./assets/app.js' --minify
-```
 
 ## Verification
 
 Run `pytest`. Tests use `unittest.mock`, clear API-key environment variables, block real HTTP requests and prevent real Gemini client creation. Coverage includes the exact schema, XML/DOI/date parsing, query coverage, rate limiting/retries, 30-day/ten-year defaults and overrides, leap-year and electronic-date boundaries, pagination and PubMed ceiling splits, journal aliases and overlapping source groups, Taiwan classification, strict topic screening, all 368 catalog entries, underlying-disease exclusions, long-query POST transport and source-based regressions, mocked Gemini structured output, missing/blank keys, deduplication, prepending, upgrades, partial failures, atomic writes, historical seed fixtures, strict JIF boundaries, low-JIF clinical-trial exceptions and exclusions, unknown/wrong-year metrics, custom-query protection and archive pruning. Tests require no network access, external API key or billing.
 
-Run `node --test tests/*.test.cjs` with Node 22+ for the DOM-free dropdown classifiers, reading library and guideline comparisons. Tests cover all catalog names and parent codes, bilingual aliases, overlapping research designs, negated/unknown designs, protocol/review exclusions, case-report-form false positives, saved snapshots, guideline source integrity and offline cache protection. GitHub Actions runs the Python and JavaScript suites before synchronization/deployment; Node is not required by the Python pipeline or the deployed reader.
+Run `node --test tests/*.test.cjs` with Node 22+ for the DOM-free dropdown classifiers, reading library, guideline comparisons and curated trials. Tests cover all catalog names and parent codes, bilingual aliases, overlapping research designs, negated/unknown designs, protocol/review exclusions, case-report-form false positives, saved snapshots, guideline source integrity and offline cache protection. GitHub Actions runs the Python and JavaScript suites before synchronization/deployment; Node is not required by the Python pipeline or the deployed reader.

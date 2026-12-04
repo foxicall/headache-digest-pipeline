@@ -46,15 +46,11 @@ const FALLBACK_NOTICES = new Set([
 ]);
 // Exact PubMed trial types also mirror src/journal_metrics.py's admission policy.
 const { CLINICAL_TRIAL_TYPES, NON_TRIAL_TYPES, isClinicalTrial } = DigestFilters;
-const MODES = {
-  fallback: ["原始摘要 · 尚未 AI 擷取", "bg-sky-50 text-sky-900"],
-  structured: ["臨床結構摘要", "bg-emerald-50 text-emerald-900"],
-};
-
 function recordMode(paper) {
   if (FALLBACK_NOTICES.has(paper.structured_summary.number_of_inclusion)) return "fallback";
   return "structured";
 }
+const { card: evidenceCard, bottomLine, fields: evidenceFields, sources: evidenceSources } = DigestEvidence;
 const byId = (id) => document.getElementById(id);
 const state = {
   papers: [],
@@ -206,8 +202,16 @@ function matchesFilter(paper, filter) {
     (SOCIETY_TAGS[filter] || []).some((tag) => tags.includes(tag));
 }
 
+function feedPapers() {
+  if (byId("feed-window").value === "archive") return state.papers;
+  const today = new Date().toISOString().slice(0, 10);
+  const start = new Date(Date.parse(today) - 29 * 86400000).toISOString().slice(0, 10);
+  return state.papers.filter(({ article_metadata: { publication_date: date } }) =>
+    date.length === 10 && date >= start && date <= today);
+}
+
 function libraryPapers() {
-  if (state.reading !== "saved") return state.papers;
+  if (state.reading !== "saved") return feedPapers();
   const current = new Map(state.papers.map(p => [p.article_metadata.pmid_or_id, p]));
   return [...state.library.saved.entries()]
     .sort((a, b) => b[1].savedAt.localeCompare(a[1].savedAt))
@@ -227,18 +231,20 @@ function refreshLibrary() {
 }
 
 function renderReadingFilters() {
-  const readCount = state.papers.filter(p => state.library.read.has(p.article_metadata.pmid_or_id)).length;
+  const feed = feedPapers();
+  const readCount = feed.filter(p => state.library.read.has(p.article_metadata.pmid_or_id)).length;
   const labels = {
-    all: `全部文獻 · ${state.papers.length}`,
-    unread: `未閱讀 · ${state.papers.length - readCount}`,
+    all: `全部 · ${feed.length}`,
+    unread: `未閱讀 · ${feed.length - readCount}`,
     read: `已閱讀 · ${readCount}`,
-    saved: `★ 我的收藏 · ${state.library.saved.size}`,
+    saved: `我的收藏 · ${state.library.saved.size}`,
   };
   byId("reading-filters").querySelectorAll("button").forEach(button => {
     button.textContent = labels[button.dataset.reading];
     button.setAttribute("aria-pressed", String(state.reading === button.dataset.reading));
   });
   byId("saved-notice").hidden = state.reading !== "saved";
+  byId("feed-window").disabled = state.reading === "saved";
 }
 
 function changePaperMark(paper, action, button) {
@@ -273,8 +279,8 @@ function changePaperMark(paper, action, button) {
   // Keep the reader at the next card when a read toggle moves this one behind
   // the unread queue. Following the same PMID would jump back to read papers.
   const anchor = same && cards.indexOf(same) === oldIndex ? same : cards[oldIndex] || cards.at(-1);
-  const target = anchor
-    ?.querySelector(`[data-mark="${action}"]`) || byId("reading-filters").querySelector('[aria-pressed="true"]');
+  const target = anchor?.querySelector(`details[open] [data-mark="${action}"]`) ||
+    anchor?.querySelector("summary") || byId("reading-filters").querySelector('[aria-pressed="true"]');
   target.focus({ preventScroll: true });
   if (anchor) window.scrollBy({ top: target.getBoundingClientRect().top - top, behavior: "instant" });
 }
@@ -368,7 +374,16 @@ function resetFilters() {
   render();
 }
 
-function paperCard(paper, index) {
+// Match named therapies in the title only. The live summary does not store a
+// mechanism, and a title mention is not a claim about the study intervention.
+const TARGET_LABELS = [
+  [/\berenumab\b/i, "CGRP 受體 · mAb"],
+  [/\b(fremanezumab|galcanezumab|eptinezumab)\b/i, "CGRP 配體 · mAb"],
+  [/\b(ubrogepant|rimegepant|atogepant|zavegepant)\b/i, "CGRP 受體拮抗劑 · Gepant"],
+  [/\blasmiditan\b/i, "5-HT1F 受體致效劑"],
+];
+
+function paperCard(paper) {
   const info = paper.article_metadata;
   const read = state.library.read.has(info.pmid_or_id);
   const saved = state.library.saved.has(info.pmid_or_id);
@@ -390,111 +405,39 @@ function paperCard(paper, index) {
     button.addEventListener("click", () => changePaperMark(paper, action, button));
     actions.append(button);
   }
-  const mode = recordMode(paper);
-  const details = element("details", "paper");
+  const fallback = recordMode(paper) === "fallback";
+  const summary = paper.structured_summary;
+  const target = TARGET_LABELS.filter(([pattern]) => pattern.test(info.title)).map(([, label]) => label).join("／");
+  const { details, body } = evidenceCard({
+    title: info.title,
+    metadata: [canonicalJournal(info.source_society_or_journal), info.publication_date, info.study_design],
+    conclusion: fallback ? "PubMed 原始摘要 · 尚未擷取臨床結論" : bottomLine(summary.conclusion),
+    metrics: [["Target / MOA · 標題提及", target || "未辨識"], ["樣本數 N", fallback ? "未擷取" : summary.number_of_inclusion]],
+  });
   details.dataset.pmid = info.pmid_or_id;
-  details.open = index === 0;
-  const heading = element("summary");
-  const content = element("div");
-  const meta = element("div", "paper-meta");
-  meta.append(element("span", "source-badge", canonicalJournal(info.source_society_or_journal)));
-  const metric = verifiedMetric(info.source_society_or_journal);
-  if (metric) {
-    const badge = element("a", "source-badge", `JIF ${metric.jif} · ${state.policy.metric_year}`);
-    badge.href = metric.source_url;
-    badge.target = "_blank";
-    badge.rel = "noopener noreferrer";
-    badge.title = "查看期刊 Impact Factor 來源";
-    meta.append(badge);
-    if (isClinicalTrial(info.study_design)) meta.append(element("span", "source-badge", "Clinical trial · PubMed 已標註"));
-  }
-  meta.append(element("span", "", info.publication_date || "發表日期未提供"));
-  const [modeLabel, modeColor] = MODES[mode];
-  meta.append(element("span", "record-mode " + modeColor, modeLabel));
-  content.append(meta, element("h3", "paper-title", info.title));
-  content.append(
-    element(
-      "p",
-      "paper-journal",
-      info.study_design + " · PMID / ID " + info.pmid_or_id,
-    ),
-  );
-  const expand = element("span", "expand-icon", "+");
-  expand.setAttribute("aria-hidden", "true");
-  heading.append(
-    element("span", "paper-number", String(index + 1).padStart(2, "0")),
-    content,
-    expand,
-  );
-  const body = element("div", "paper-content");
   if (state.reading === "saved" && !state.papers.some(p => p.article_metadata.pmid_or_id === info.pmid_or_id)) {
     const savedAt = state.library.saved.get(info.pmid_or_id).savedAt.slice(0, 10);
-    body.append(element("p", "snapshot-note", `收藏摘要 · 儲存於 ${savedAt}（UTC）。目前無法從更新清單取得此篇，顯示收藏當時版本。`));
+    body.append(element("p", "overview-note", `收藏摘要 · 儲存於 ${savedAt}（UTC）`));
   }
-  if (mode === "fallback") {
-    body.append(
-      element(
-        "p",
-        "mb-4 rounded bg-sky-50 px-3 py-2 text-xs leading-relaxed text-sky-900",
-        "尚未完成 AI 臨床擷取。「研究方法」與「研究結論」保留完整原始摘要，並非已分段判讀的結論。",
-      ),
-    );
+  body.append(actions);
+  if (fallback) {
+    body.append(evidenceFields([["PubMed 原始摘要", summary.methods]]));
+  } else {
+    body.append(evidenceFields(FIELDS.map(([key, label]) => [label, summary[key]])));
   }
-  const grid = element("dl", "clinical-grid");
-  FIELDS.forEach(([key, label, type], position) => {
-    const field = element("div", "clinical-field");
-    const term = element("dt");
-    term.append(
-      element("span", "field-number", String(position + 1).padStart(2, "0")),
-      document.createTextNode(label),
-    );
-    const value = element("dd");
-    if (type === "list") {
-      const list = element("ul", "m-0 list-disc space-y-2 pl-4");
-      paper.structured_summary[key].forEach((item) =>
-        list.append(element("li", "", item)),
-      );
-      value.append(list);
-    } else {
-      value.textContent = paper.structured_summary[key];
-    }
-    field.append(term, value);
-    grid.append(field);
-  });
-  body.append(grid);
-  const footer = element("div", "paper-footer");
-  const source = element("a", "source-link", "閱讀原始來源 ↗");
-  source.href = "https://pubmed.ncbi.nlm.nih.gov/" + encodeURIComponent(info.pmid_or_id) + "/";
-  source.target = "_blank";
-  source.rel = "noopener noreferrer";
-  footer.append(
-    source,
-    element(
-      "span",
-      "summary-note",
-      modeLabel,
-    ),
-  );
-  if (info.doi !== "Not reported") {
-    const doi = element(
-      "a",
-      "break-all text-xs text-stone-500",
-      "DOI: " + info.doi,
-    );
-    doi.href = "https://doi.org/" + encodeURI(info.doi);
-    doi.target = "_blank";
-    doi.rel = "noopener noreferrer";
-    footer.append(doi);
-  }
-  body.append(footer);
-  details.append(heading, body);
-  shell.append(actions, details);
+  const pubmed = "https://pubmed.ncbi.nlm.nih.gov/" + encodeURIComponent(info.pmid_or_id) + "/";
+  const links = [["PubMed ↗", pubmed]];
+  if (info.doi !== "Not reported") links.push(["DOI ↗", "https://doi.org/" + encodeURI(info.doi)]);
+  const metric = verifiedMetric(info.source_society_or_journal);
+  if (metric) links.push([`JIF ${metric.jif} · ${state.policy.metric_year} ↗`, metric.source_url]);
+  body.append(evidenceSources(links, `${info.title} ${canonicalJournal(info.source_society_or_journal)}. ${info.publication_date}. ${pubmed}`));
+  shell.append(details);
   return shell;
 }
 
 function render({ preserveOpen = false } = {}) {
   if (!state.loaded) return;
-  const open = new Set([...byId("paper-list").querySelectorAll(".paper[open]")].map(card => card.dataset.pmid));
+  const open = new Set([...byId("paper-list").querySelectorAll(".evidence-card[open]")].map(card => card.dataset.pmid));
   renderReadingFilters();
   const query = byId("search").value.trim().toLocaleLowerCase();
   const syndrome = byId("syndrome-filter").value;
@@ -521,19 +464,23 @@ function render({ preserveOpen = false } = {}) {
   byId("paper-list").replaceChildren(
     ...sorted.slice(0, state.visible).map(paperCard),
   );
-  if (preserveOpen) byId("paper-list").querySelectorAll(".paper").forEach(card => { card.open = open.has(card.dataset.pmid); });
+  if (preserveOpen) byId("paper-list").querySelectorAll(".evidence-card").forEach(card => { card.open = open.has(card.dataset.pmid); });
   byId("result-count").textContent = filtered.length + " 篇文獻";
   byId("load-more").hidden = filtered.length <= state.visible;
   byId("reset-filters").disabled = !query && state.filter === "all" && syndrome === "all" && study === "all" && state.reading === "all";
   byId("empty").hidden = filtered.length !== 0;
-  const hasData = state.papers.length > 0;
+  const hasData = libraryPapers().length > 0;
   byId("empty-title").textContent = hasData
     ? "找不到符合的文獻"
     : "目前沒有符合收錄條件的文獻";
   byId("empty-message").textContent = hasData
     ? "目前的症候群、研究類型、期刊與關鍵字組合沒有符合文獻。可調整條件或清除全部篩選。"
     : "收錄 JIF > 10 的文獻，或 JIF < 10 且 PubMed 已標註為 clinical trial 的文獻；皆須符合症候群目錄的研究主題範圍。";
-  byId("clear-search").hidden = !hasData;
+  if (byId("feed-window").value === "recent" && !libraryPapers().length && state.reading !== "saved") {
+    byId("empty-title").textContent = "近 30 天沒有符合收錄條件的文獻";
+    byId("empty-message").textContent = "可切換完整文獻庫，或前往指引與關鍵試驗。";
+  }
+  byId("clear-search").hidden = !hasData || !libraryPapers().length;
   if (state.reading !== "all") {
     const savedEmpty = state.reading === "saved" && !state.library.saved.size;
     byId("empty-title").textContent = savedEmpty ? "還沒有收藏文獻" : "此閱讀清單沒有符合的文獻";
@@ -557,7 +504,6 @@ async function loadPapers() {
   byId("error").hidden = true;
   byId("empty").hidden = true;
   byId("load-more").hidden = true;
-  byId("mode-notice").hidden = true;
   byId("paper-list").setAttribute("aria-busy", "true");
   byId("paper-list").replaceChildren();
   const controller = new AbortController();
@@ -579,16 +525,6 @@ async function loadPapers() {
     const dates = state.papers.map((paper) => paper.article_metadata.publication_date)
       .filter((value) => value !== "Not reported").sort();
     byId("last-updated").textContent = dates.at(-1) || "尚無發表日期";
-    const fallback = state.papers.filter(
-      (paper) => recordMode(paper) === "fallback",
-    ).length;
-    byId("mode-notice").hidden = !fallback;
-    byId("mode-notice").textContent =
-      [
-        fallback ? fallback + " 篇原始摘要，尚未 AI 擷取" : "",
-      ]
-        .filter(Boolean)
-        .join("；") + "。請依卡片標示區分資料模式。";
     renderFilters();
     renderFacetOptions();
     render();
@@ -729,6 +665,13 @@ for (const id of ["syndrome-filter", "study-filter"]) byId(id).addEventListener(
   state.visible = 20;
   render();
 });
+byId("feed-window").addEventListener("change", () => {
+  state.visible = 20;
+  renderFilters();
+  renderFacetOptions();
+  render();
+});
+if (window.location.hash === "#guidelines") window.location.replace("./guidelines.html#guidelines");
 byId("reset-filters").addEventListener("click", resetFilters);
 byId("load-more").addEventListener("click", () => {
   state.visible += 20;
@@ -759,25 +702,7 @@ window.addEventListener("appinstalled", () => {
 async function boot() {
   refreshLibrary();
   renderReadingFilters();
-  if ("serviceWorker" in navigator && window.isSecureContext) {
-    try {
-      await navigator.serviceWorker.register("./sw.js");
-      if (!navigator.serviceWorker.controller) {
-        await Promise.race([
-          new Promise((resolve) =>
-            navigator.serviceWorker.addEventListener(
-              "controllerchange",
-              resolve,
-              { once: true },
-            ),
-          ),
-          new Promise((resolve) => setTimeout(resolve, 1500)),
-        ]);
-      }
-    } catch {
-      /* The online reader also works without service worker support. */
-    }
-  }
-  await Promise.all([loadPapers(), loadSyndromes(), window.DigestGuidelines.mount()]);
+  await DigestEvidence.registerWorker();
+  await Promise.all([loadPapers(), loadSyndromes()]);
 }
 boot();

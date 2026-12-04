@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fbfbfd">
+  <meta name="description" content="頭痛文獻、臨床指引與關鍵試驗，附原始來源。">
+  <title>指引與關鍵試驗 · Headache Digest</title>
+  <link rel="icon" href="./assets/icon.svg">
+  <link rel="apple-touch-icon" href="./assets/icon-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <script src="./assets/evidence.js" defer></script>
+  <link rel="stylesheet" href="./assets/guidelines.css?v=14">
+  <script src="./assets/guidelines.js?v=14" defer></script>
+  <script src="./assets/clinical-library.js" defer></script>
+</head>
+<body class="reference-page">
+  <a class="skip-link" href="#main">跳至主要內容</a>
+  <header class="site-header">
+    <div class="frame masthead">
+      <a class="brand" href="./index.html"><img src="./assets/icon.svg" width="24" height="24" alt="">Headache Digest</a>
+      <nav aria-label="主要導覽">
+        <a href="./index.html">即時文獻</a>
+        <a href="./guidelines.html" aria-current="page">指引與關鍵試驗</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="frame">
+    <section class="page-intro">
+      <div>
+        <h1>指引與關鍵試驗</h1>
+        <p>查閱學會建議與改變臨床實務的原始試驗。</p>
+      </div>
+      <nav class="section-links" aria-label="資料庫內容">
+        <a href="#guideline-library">學會指引</a>
+        <a href="#trials">關鍵試驗</a>
+        <a href="#guidelines">各國比較</a>
+      </nav>
+    </section>
+    <label class="search-wrap reference-search">
+      <span class="search-icon" aria-hidden="true"></span>
+      <span class="sr-only">搜尋學會、藥物或試驗</span>
+      <input id="clinical-search" data-search type="search" placeholder="搜尋學會、藥物或試驗" autocomplete="off">
+      <kbd aria-hidden="true">⌘ K</kbd>
+    </label>
+    <p id="clinical-load-status" class="overview-note" role="status">正在讀取臨床資料庫…</p>
+    <button id="clinical-retry" type="button" class="subtle-button" hidden>重新載入</button>
+    <section id="guideline-library" class="reference-section" aria-labelledby="society-title">
+      <h2 id="society-title">學會指引</h2>
+      <div class="tools">
+        <label>學會<select id="society-filter"><option value="">全部學會</option></select></label>
+        <label>臨床領域<select id="domain-filter"><option value="">全部領域</option></select></label>
+      </div>
+      <p id="clinical-guideline-count" class="result-count" aria-live="polite"></p>
+      <div id="clinical-guidelines"></div>
+      <button id="clinical-guideline-more" class="load-more" type="button" hidden>顯示更多指引</button>
+    </section>
+    <section id="trials" class="reference-section" aria-labelledby="trials-title">
+      <h2 id="trials-title">關鍵臨床試驗</h2>
+      <div class="tools">
+        <label>治療類別<select id="trial-filter"><option value="">全部類別</option></select></label>
+      </div>
+      <p id="clinical-trial-count" class="result-count" aria-live="polite"></p>
+      <div id="clinical-trials"></div>
+      <button id="clinical-trial-more" class="load-more" type="button" hidden>顯示更多試驗</button>
+    </section>
+    <details class="filter-panel comparison-panel">
+      <summary>各國指引比較 · COR／LOE</summary>
+      <section id="guidelines" class="guidelines" aria-labelledby="guidelines-title">
+        <div class="section-heading">
+          <div><h2 id="guidelines-title">各國指引比較</h2></div>
+          <span id="guidelines-reviewed" class="section-aside">正在查閱版本…</span>
+        </div>
+        <p class="guidelines-intro">依藥物、適用族群與療程，對照各國指引的 Class of Recommendation（推薦強度）及 Level of Evidence（證據等級）。給付條件另外判讀。</p>
+        <p id="guidelines-coverage" class="overview-note"></p>
+        <p id="guidelines-freshness" class="guidelines-notice" role="status" hidden></p>
+        <div class="guidelines-controls">
+          <label for="guideline-format">顯示方式<select id="guideline-format" disabled><option value="grades">藥物推薦 · COR／LOE 表格</option><option value="overview">治療重點概覽</option></select></label>
+          <label for="guideline-syndrome">比較症候群<select id="guideline-syndrome" disabled><option value="migraine">偏頭痛 · 讀取中…</option></select></label>
+          <label for="guideline-domain">比較重點<select id="guideline-domain" disabled>
+            <option value="all">所有重點</option><option value="acute">急性／發作期治療</option>
+            <option value="prevention">預防／長期治療</option><option value="escalation">進階／專科治療</option><option value="access">給付與使用條件</option>
+          </select></label>
+        </div>
+        <p id="guidelines-grading-note" class="guidelines-notice"></p>
+        <details class="guidelines-picker" open>
+          <summary>選擇比較地區 <span id="guidelines-selection"></span></summary>
+          <div class="guidelines-presets" role="group" aria-label="快速選擇地區">
+            <button type="button" data-guideline-preset="all" disabled>全部地區</button>
+            <button type="button" data-guideline-preset="asia" disabled>台灣＋日本</button>
+            <button type="button" data-guideline-preset="europe" disabled>歐洲</button>
+            <button type="button" data-guideline-preset="none" disabled>清除選擇</button>
+          </div>
+          <fieldset id="guideline-countries" disabled><legend class="sr-only">可複選國家與指引組織</legend></fieldset>
+        </details>
+        <p id="guidelines-status" class="overview-note" role="status" aria-live="polite">正在讀取指引比較…</p>
+        <button id="guidelines-retry" class="subtle-button" type="button" hidden>重新載入指引</button>
+        <p id="guidelines-gaps" class="guidelines-notice" hidden></p>
+        <div id="guidelines-results" aria-busy="true"></div>
+        <details class="guidelines-method"><summary>版本、來源與比較方式</summary>
+          <p id="guidelines-update-note"></p>
+          <p>這是獨立的官方指引資料庫，不套用文獻書架的 JIF／發表年限條件。各國推薦分級方法不同，不能直接比較證據等級；強推薦也不必然代表第一線。</p>
+          <p>每個重點附來源與章節。僅讀到摘要的文件會標示「原始摘要」；「未涵蓋」與「未核實」分開顯示。未列出不代表沒有建議，且舊版的給付條件不代表現行政策。</p>
+          <p>EM＝陣發性偏頭痛；CM＝慢性偏頭痛。比較聚焦成人，兒童、孕期及其他特殊族群需另讀完整指引。</p>
+          <div id="guidelines-grading-systems"></div>
+        </details>
+      </section>
+
+    </details>
+  </main>
+  <footer class="frame site-footer">
+    <span>Headache Digest</span>
+    <p>摘要供文獻查閱。臨床判斷請查閱原文、當地指引及藥品仿單。</p>
+    
+  </footer>
+  <noscript><p class="frame">請啟用 JavaScript 以瀏覽資料。</p></noscript>
+</body>
+</html>

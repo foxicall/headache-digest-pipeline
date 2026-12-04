@@ -103,9 +103,9 @@ jobs:
       - name: Stage the static site
         run: |
           mkdir -p _site/data
-          cp index.html manifest.webmanifest sw.js _site/
+          cp index.html guidelines.html manifest.webmanifest sw.js _site/
           cp -R assets _site/assets
-          cp data/headache_papers.json data/journal_metrics.json data/headache_syndromes.json data/headache_guidelines.json _site/data/
+          cp data/headache_papers.json data/journal_metrics.json data/headache_syndromes.json data/headache_guidelines.json data/clinical_library.json _site/data/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

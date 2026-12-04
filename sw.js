@@ -1,17 +1,19 @@
 "use strict";
 // Version the schema validator in both the reader and worker so HTTP caches
 // cannot combine the previous validator with the new JSON schema.
-importScripts("./assets/guidelines.js?v=14");
+importScripts("./assets/guidelines.js?v=14", "./assets/clinical-library.js");
 
 // Scope-specific cache names keep different GitHub Pages project sites isolated.
 const PREFIX = `headache-digest:${self.registration.scope}:`;
-const CACHE = `${PREFIX}v16`;
+const CACHE = `${PREFIX}v17`;
 const SHELL = [
   "./",
   "./index.html",
+  "./guidelines.html",
+  "./assets/evidence.js",
+  "./assets/clinical-library.js",
   "./assets/styles.css",
-  "./assets/tailwind.css",
-  "./assets/app.js?v=15",
+  "./assets/app.js?v=17",
   "./assets/paper-filters.js",
   "./assets/reading-library.js?v=15",
   "./assets/guidelines.js?v=14",
@@ -26,6 +28,7 @@ const DATA_URL = new URL("./data/headache_papers.json", self.registration.scope)
 const METRICS_URL = new URL("./data/journal_metrics.json", self.registration.scope).href;
 const SYNDROMES_URL = new URL("./data/headache_syndromes.json", self.registration.scope).href;
 const GUIDELINES_URL = new URL("./data/headache_guidelines.json", self.registration.scope).href;
+const CLINICAL_URL = new URL("./data/clinical_library.json", self.registration.scope).href;
 const SHELL_URLS = new Set(
   SHELL.map((path) => new URL(path, self.registration.scope).href),
 );
@@ -55,10 +58,9 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   if (event.request.method !== "GET") return;
   const url = new URL(event.request.url);
-  // Navigation requests can retain #guidelines/#library in a service worker.
-  // They identify a section of the same cached document, not another resource.
+  // Fragment links share the cached document for their path.
   url.hash = "";
-  const isData = [DATA_URL, METRICS_URL, SYNDROMES_URL, GUIDELINES_URL].includes(url.href);
+  const isData = [DATA_URL, METRICS_URL, SYNDROMES_URL, GUIDELINES_URL, CLINICAL_URL].includes(url.href);
   if (!isData && !SHELL_URLS.has(url.href)) return;
   event.respondWith(
     (async () => {
@@ -70,10 +72,11 @@ self.addEventListener("fetch", (event) => {
         if (isData) {
           const payload = await response.clone().json();
           if (url.href === GUIDELINES_URL) self.DigestGuidelines.validate(payload);
+          if (url.href === CLINICAL_URL) self.DigestClinicalLibrary.validate(payload);
           if (url.href === DATA_URL ? !Array.isArray(payload)
               : url.href === METRICS_URL ? payload?.metric !== "Journal Impact Factor"
               : url.href === GUIDELINES_URL ? payload?.schema_version !== 2 || !Array.isArray(payload?.comparisons) || !Array.isArray(payload?.sources)
-              : !Array.isArray(payload?.entries) || !Array.isArray(payload?.groups))
+              : url.href === SYNDROMES_URL && (!Array.isArray(payload?.entries) || !Array.isArray(payload?.groups)))
             throw new Error("Invalid data response");
         }
         await cache.put(url.href, response.clone());

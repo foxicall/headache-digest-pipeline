@@ -6,29 +6,29 @@
 .guidelines-controls { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 22px 0 18px; }
 .guidelines-controls label { display: grid; gap: 7px; font-size: 13px; font-weight: 600; }
 .guidelines-controls select { width: 100%; min-width: 0; padding: 12px; color: var(--ink); border: 1px solid var(--line); border-radius: 7px; background: var(--white); }
-.guidelines-picker { padding: 15px 18px; background: #eef2e8; border-radius: 8px; }
+.guidelines-picker { padding: 15px 18px; background: var(--quiet); border-radius: 8px; }
 .guidelines-picker summary, .guidelines-method summary, .guideline-sources summary { cursor: pointer; font-weight: 600; font-size: 13px; }
 #guidelines-selection { margin-left: 10px; color: var(--muted); font-weight: 400; }
 .guidelines-presets { display: flex; flex-wrap: wrap; gap: 8px; margin: 13px 0 8px; }
-.guidelines-presets button { padding: 7px 12px; background: white; border: 1px solid #b8c8ac; border-radius: 5px; color: var(--green); font-size: 12px; min-height: 40px; }
+.guidelines-presets button { padding: 7px 12px; background: white; border: 1px solid var(--line); border-radius: 5px; color: var(--ink); font-size: 12px; min-height: 44px; }
 #guideline-countries { display: flex; flex-wrap: wrap; gap: 0 18px; padding: 0; margin: 0; border: 0; }
 .guideline-country { display: flex; align-items: center; gap: 7px; min-height: 44px; font-size: 12px; cursor: pointer; }
-.guideline-country input { width: 17px; height: 17px; accent-color: var(--green); }
-.guidelines-notice { padding: 10px 14px; border-left: 3px solid #9fba6d; background: #f0f3e9; font-size: 12px; overflow-wrap: anywhere; }
+.guideline-country input { width: 17px; height: 17px; accent-color: var(--ink); }
+.guidelines-notice { padding: 10px 14px; border-left: 3px solid #d8d8dd; background: var(--quiet); font-size: 12px; overflow-wrap: anywhere; }
 .guideline-card { border: 1px solid var(--line); background: white; border-radius: 10px; overflow: hidden; margin-top: 18px; }
-.guideline-identity { display: flex; flex-wrap: wrap; align-items: center; column-gap: 18px; padding: 16px 20px; background: #f2f5ee; }
+.guideline-identity { display: flex; flex-wrap: wrap; align-items: center; column-gap: 18px; padding: 16px 20px; background: var(--quiet); }
 .guideline-identity h3 { font-size: 17px; margin: 0; }
 .guideline-population { font-size: 12px; color: var(--muted); margin: 3px 0; }
 .guideline-versions { display: flex; flex-wrap: wrap; gap: 6px; width: 100%; margin-top: 8px; }
-.guideline-version { font-size: 10px; border: 1px solid #c9d5be; border-radius: 4px; padding: 2px 7px; }
+.guideline-version { font-size: 10px; border: 1px solid var(--line); border-radius: 4px; padding: 2px 7px; }
 .guideline-fields { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; }
 #guidelines-results:not([data-domain="all"]) .guideline-fields { grid-template-columns: 1fr; }
 .guideline-cell { padding: 18px 20px; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
 .guideline-cell + .guideline-cell { border-left: 1px solid var(--line); }
-.guideline-cell dt { font-size: 12px; color: var(--green); font-weight: 700; letter-spacing: .3px; }
+.guideline-cell dt { font-size: 12px; color: var(--ink); font-weight: 700; letter-spacing: .3px; }
 .guideline-cell dd { margin: 9px 0 0; font-size: 13px; line-height: 1.85; }
 .guideline-cell dd p { margin: 0 0 8px; }
-.guideline-access { background: #fcfbf6; }
+.guideline-access { background: var(--paper); }
 .guideline-status-label { display: block; color: var(--muted); font-size: 11px; margin-bottom: 5px; }
 .guideline-refs { display: flex; flex-wrap: wrap; gap: 4px 10px; font-size: 11px; }
 .guideline-refs small { display: block; width: 100%; color: var(--muted); }
@@ -58,7 +58,7 @@
 .guideline-drugs h4 { font-size: 14px; margin: 0; padding: 16px 20px; border-top: 1px solid var(--line); }
 .guideline-drug-table { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: 12px; }
 .guideline-drug-table th, .guideline-drug-table td { padding: 14px 16px; text-align: left; vertical-align: top; border-top: 1px solid var(--line); overflow-wrap: anywhere; line-height: 1.65; }
-.guideline-drug-table thead th { color: var(--muted); font-size: 11px; font-weight: 600; background: #f8faf5; }
+.guideline-drug-table thead th { color: var(--muted); font-size: 11px; font-weight: 600; background: var(--paper); }
 .guideline-drug-table thead th:first-child { width: 29%; }
 .guideline-drug-table thead th:nth-child(2), .guideline-drug-table thead th:nth-child(3) { width: 20%; }
 .guideline-drug-table .drug-name { font-weight: 400; }
@@ -66,7 +66,7 @@
 .drug-name strong { font-size: 13px; }
 .drug-system { display: block; font-size: 11px; font-weight: 600; }
 .drug-provenance p { margin: 6px 0; font-size: 11px; color: var(--muted); }
-.grade-value { display: inline-block; border: 1px solid #b9ccb6; padding: 2px 8px; border-radius: 4px; background: #f0f5ea; color: var(--green); font-weight: 650; }
+.grade-value { display: inline-block; border: 1px solid var(--line); padding: 2px 8px; border-radius: 4px; background: var(--quiet); color: var(--ink); font-weight: 650; }
 .grade-unavailable { color: var(--muted); font-size: 11px; }
 .guideline-grading-review { width: 100%; margin: 12px 0 0; font-size: 12px; line-height: 1.8; color: var(--muted); overflow-wrap: anywhere; }
 .grade-profile-heading { font-size: 11px; font-weight: 600; }
@@ -90,5 +90,10 @@
   .guideline-drug-table .drug-grade { padding-top: 4px; padding-bottom: 4px; }
   .guideline-drug-table [data-grade-status="profiles"] { grid-column: 1 / -1; }
   .drug-mobile-label { display: block; font-size: 10px; color: var(--muted); margin-bottom: 7px; }
-  .guideline-drug-table .drug-provenance { background: #fafcf8; margin: 10px; padding: 10px; border-radius: 5px; }
+  .guideline-drug-table .drug-provenance { background: var(--paper); margin: 10px; padding: 10px; border-radius: 5px; }
 }
+
+.guidelines .section-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+.guidelines .section-aside { color: var(--muted); font-size: 13px; }
+.guideline-country input { min-height: 0; }
+.guidelines-controls, #guideline-countries { min-width: 0; }

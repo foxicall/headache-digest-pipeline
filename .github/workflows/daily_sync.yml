@@ -84,6 +84,8 @@ jobs:
 
   deploy:
     needs: [test, sync]
+    # Publish the tested reader and committed archive even when live ingestion fails.
+    if: ${{ !cancelled() && needs.test.result == 'success' && (needs.sync.result == 'success' || needs.sync.result == 'failure') }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:

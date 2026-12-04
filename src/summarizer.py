@@ -12,7 +12,7 @@ from src.models import Article, PaperRecord, StructuredSummary
 LOGGER = logging.getLogger(__name__)
 FALLBACK_NOTICE = "Requires GEMINI_API_KEY for AI extraction"
 LEGACY_FALLBACK_NOTICE = "Requires OPENAI_API_KEY for AI extraction"
-DEFAULT_MODEL = "gemini-2.5-flash"
+DEFAULT_MODEL = "gemini-3.5-flash-lite"
 
 
 def is_fallback(record: PaperRecord) -> bool:
@@ -73,9 +73,22 @@ RCTs. Do not infer their recommendations are current. Do not give individual tre
 """
 
 
+def _gemini_schema(schema):
+    """Remove the unsupported keyword from the Gemini response-schema dialect."""
+    if isinstance(schema, dict):
+        return {
+            key: _gemini_schema(value)
+            for key, value in schema.items()
+            if key not in {"additionalProperties", "additional_properties"}
+        }
+    if isinstance(schema, list):
+        return [_gemini_schema(value) for value in schema]
+    return schema
+
+
 class Summarizer:
-    def __init__(self, client=None, model=DEFAULT_MODEL, language="Traditional Chinese"):
-        self.model = model
+    def __init__(self, client=None, model=None, language="Traditional Chinese"):
+        self.model = model or os.environ.get("GEMINI_MODEL", "").strip() or DEFAULT_MODEL
         self.language = language
         key = os.environ.get("GEMINI_API_KEY", "").strip()
         self.client = client
@@ -111,7 +124,7 @@ class Summarizer:
             contents=json.dumps(evidence, ensure_ascii=False),
             config=types.GenerateContentConfig(
                 response_mime_type="application/json",
-                response_schema=PaperRecord,
+                response_schema=_gemini_schema(PaperRecord.model_json_schema()),
                 system_instruction=(
                     f"Write every clinical narrative field and list item in {self.language}, "
                     "translating the source even when its abstract is in another language. "

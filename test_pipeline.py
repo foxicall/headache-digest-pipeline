@@ -287,16 +287,28 @@ def test_key_present_uses_gemini_and_strict_structured_output(monkeypatch):
     assert not is_fallback(paper)
     kwargs = client.models.generate_content.call_args.kwargs
     config = kwargs["config"]
-    assert config.response_schema is PaperRecord
+    schema = config.response_schema
+    assert schema["required"] == ["article_metadata", "structured_summary"]
+    assert set(schema["$defs"]["StructuredSummary"]["required"]) == FIELDS
+    assert "additionalproperties" not in json.dumps(schema).replace("_", "").lower()
+    assert PaperRecord.model_json_schema()["additionalProperties"] is False
     assert config.response_mime_type == "application/json"
     assert config.temperature == 0.1
-    assert kwargs["model"] == "gemini-2.5-flash"
+    assert kwargs["model"] == "gemini-3.5-flash-lite"
     prompt = config.system_instruction
     assert "Not reported" in prompt and "Not applicable" in prompt
     assert "Never add arm counts" in prompt
     assert "Use English for every drug name and drug-class name" in prompt
     assert "Do not translate or transliterate drug names into Chinese" in prompt
     assert json.loads(kwargs["contents"])["source_text"] == article().abstract
+
+
+def test_gemini_model_override_prefers_explicit_option(monkeypatch):
+    monkeypatch.setenv("GEMINI_MODEL", " gemini-custom ")
+    assert Summarizer(client=Mock()).model == "gemini-custom"
+    assert Summarizer(client=Mock(), model="gemini-explicit").model == "gemini-explicit"
+    monkeypatch.setenv("GEMINI_MODEL", " ")
+    assert Summarizer(client=Mock()).model == DEFAULT_MODEL
 
 
 def test_mocked_ai_extracts_participant_features_and_preserves_missing_information_rules():
@@ -307,7 +319,7 @@ def test_mocked_ai_extracts_participant_features_and_preserves_missing_informati
     assert result.structured_summary.participants_feature == features
     assert result.article_metadata == source.metadata
     call_args = client.models.generate_content.call_args.kwargs
-    schema = call_args['config'].response_schema.model_json_schema()['$defs']['StructuredSummary']
+    schema = call_args['config'].response_schema['$defs']['StructuredSummary']
     assert 'participants_feature' in schema['required']
     assert 'mechanism_of_action_moa' not in schema['properties']
     prompt = call_args['config'].system_instruction

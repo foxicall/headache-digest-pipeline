@@ -75,7 +75,7 @@ def save_records(path: Path, records: list[PaperRecord]) -> None:
 def run_pipeline(path=DEFAULT_DATA, *, crawler=None, summarizer=None, lookback_days=DEFAULT_LOOKBACK_DAYS,
                  trial_lookback_years=DEFAULT_TRIAL_LOOKBACK_YEARS,
                  pubmed_limit=None, max_new=None, query=DEFAULT_QUERY, fetch_only=False,
-                 model=DEFAULT_MODEL, language="Traditional Chinese") -> RunStats:
+                 model=None, language="Traditional Chinese") -> RunStats:
     path = Path(path)
     policy = load_policy()
     records = load_records(path)
@@ -182,7 +182,7 @@ def main(argv=None):
                         help="Optional candidate cap per window; omitted means all paginated matches")
     parser.add_argument("--max-new", type=positive_int, default=None, help="Optional cap on new-record/upgrade attempts per run")
     parser.add_argument("--query", default=DEFAULT_QUERY)
-    parser.add_argument("--model", default=os.environ.get("GEMINI_MODEL") or DEFAULT_MODEL)
+    parser.add_argument("--model", default=os.environ.get("GEMINI_MODEL", "").strip() or DEFAULT_MODEL)
     parser.add_argument("--language", default=os.environ.get("SUMMARY_LANGUAGE") or "Traditional Chinese")
     parser.add_argument("--fetch-only", action="store_true", help="Validate live sources without model calls or file writes")
     args = parser.parse_args(argv)

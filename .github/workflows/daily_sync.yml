@@ -57,7 +57,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SUMMARY_LANGUAGE: ${{ vars.SUMMARY_LANGUAGE || 'Traditional Chinese' }}
-          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
         run: python src/main.py
       - name: Commit completed summaries, including partial successes
         if: ${{ !cancelled() }}

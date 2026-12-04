@@ -105,11 +105,11 @@ Pydantic v2 rejects extra fields and empty summary strings/lists. Participant co
 
 **Without a key:** missing, empty or whitespace-only `GEMINI_API_KEY` logs a warning. Both `methods` and `conclusion` contain the complete raw PubMed abstract. The other five fields contain `Requires GEMINI_API_KEY for AI extraction`, wrapped in a one-element list for list fields. No Gemini client is constructed. An unexpectedly missing abstract is explicitly marked.
 
-**With a key:** `gemini-2.5-flash` uses Gemini structured output with `PaperRecord` as the response model. The pipeline validates the full response and keeps the original PubMed metadata. The prompt distinguishes `Not reported` (relevant information omitted) from `Not applicable` (irrelevant to the study design). It forbids inventing sample sizes, p-values, participant characteristics or eligibility criteria, treats source text as evidence rather than instructions, and separates author-reported limitations from limits of abstract-only reading. Refusals or invalid/incomplete output are reported as failures and remain retryable.
+**With a key:** `gemini-3.5-flash-lite` uses Gemini structured output with `PaperRecord` as the response model. The pipeline validates the full response and keeps the original PubMed metadata. The prompt distinguishes `Not reported` (relevant information omitted) from `Not applicable` (irrelevant to the study design). It forbids inventing sample sizes, p-values, participant characteristics or eligibility criteria, treats source text as evidence rather than instructions, and separates author-reported limitations from limits of abstract-only reading. Refusals or invalid/incomplete output are reported as failures and remain retryable.
 
 Adding a key also upgrades stored fallback records, including those outside the fetch window, using the abstract retained in `methods`. Upgrades replace records in place without duplicate PMIDs. No additional mode/provenance fields are added to the public schema. The dashboard recognizes fallback records by the exact marker. All upgrades remain subject to the JIF gate.
 
-The existing Traditional Chinese interface and summary language are retained, with bilingual clinical field labels. Set `SUMMARY_LANGUAGE=English` locally or as a repository variable to change extraction language. English missing-information markers remain explicit. `GEMINI_MODEL` defaults to `gemini-2.5-flash`.
+The existing Traditional Chinese interface and summary language are retained, with bilingual clinical field labels. Set `SUMMARY_LANGUAGE=English` locally or as a repository variable to change extraction language. English missing-information markers remain explicit. `GEMINI_MODEL` defaults to `gemini-3.5-flash-lite`.
 
 ## Historical test fixtures
 

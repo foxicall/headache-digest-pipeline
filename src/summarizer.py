@@ -35,8 +35,15 @@ participants_feature describes the actual participants: diagnosis/population, ag
 sex or gender, baseline headache frequency/severity, prior treatment, and relevant
 comorbidities, only when explicitly reported. Distinguish patients from healthy
 volunteers and actual baseline characteristics from eligibility thresholds; label
-eligibility-only age ranges as such. Do not infer ethnicity from author affiliation,
-study country or language. Do not calculate missing percentages, averages or ranges,
+eligibility-only age ranges as such. Within participants_feature, explicitly label
+three separate items in the requested language: study country/region (where participants
+were recruited or studied), participant nationality, and participant race/ethnicity.
+Report each only if the source explicitly identifies it; otherwise use Not reported
+for each missing item (or Not applicable with a reason if no participant population applies).
+Do not infer ethnicity or nationality from author affiliations, recruitment sites,
+study country, names, appearance or language. Preserve the source's category labels
+and any reported counts or percentages; distinguish race and ethnicity when the source
+reports both. Do not calculate missing percentages, averages or ranges,
 or treat post-treatment outcomes as baseline features. Mark absent characteristics
 as Not reported without contradicting reported values. Identify whether demographics
 describe all enrolled participants, a treated/analyzed subset, or a comparator group.
@@ -108,7 +115,12 @@ class Summarizer:
                 system_instruction=(
                     f"Write every clinical narrative field and list item in {self.language}, "
                     "translating the source even when its abstract is in another language. "
-                    "Keep drug names, identifiers, statistics, and the exact markers "
+                    "Use English for every drug name and drug-class name in every clinical field "
+                    "and list item, including comparators and concomitant drugs. Prefer the English "
+                    "generic name; keep an explicitly reported brand name in its original Latin spelling. "
+                    "Do not translate or transliterate drug names into Chinese or add Chinese aliases. "
+                    "If the English identity cannot be established from the source, do not guess it. "
+                    "Keep identifiers, statistics, and the exact markers "
                     "'Not reported' and 'Not applicable' unchanged.\n\n" + SYSTEM_PROMPT
                 ),
                 temperature=0.1,

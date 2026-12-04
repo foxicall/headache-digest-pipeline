@@ -423,7 +423,13 @@ function paperCard(paper) {
   if (fallback) {
     body.append(evidenceFields([["PubMed 原始摘要", summary.methods]]));
   } else {
-    body.append(evidenceFields(FIELDS.map(([key, label]) => [label, summary[key]])));
+    body.append(evidenceFields(FIELDS.map(([key, label]) => [
+      label,
+      summary[key],
+      key === "participants_feature"
+        ? "查閱重點：研究地點（國家／地區）、參與者國籍、種族／族裔。僅依來源明載資訊呈現；未列項目請查閱原文。"
+        : undefined,
+    ])));
   }
   const pubmed = "https://pubmed.ncbi.nlm.nih.gov/" + encodeURIComponent(info.pmid_or_id) + "/";
   const links = [["PubMed ↗", pubmed]];

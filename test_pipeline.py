@@ -294,6 +294,8 @@ def test_key_present_uses_gemini_and_strict_structured_output(monkeypatch):
     prompt = config.system_instruction
     assert "Not reported" in prompt and "Not applicable" in prompt
     assert "Never add arm counts" in prompt
+    assert "Use English for every drug name and drug-class name" in prompt
+    assert "Do not translate or transliterate drug names into Chinese" in prompt
     assert json.loads(kwargs["contents"])["source_text"] == article().abstract
 
 
@@ -310,7 +312,11 @@ def test_mocked_ai_extracts_participant_features_and_preserves_missing_informati
     assert 'mechanism_of_action_moa' not in schema['properties']
     prompt = call_args['config'].system_instruction
     assert 'eligibility-only age ranges' in prompt
-    assert 'Do not infer ethnicity' in prompt
+    assert "study country/region" in prompt
+    assert "participant nationality" in prompt
+    assert "participant race/ethnicity" in prompt
+    assert "Not reported\nfor each missing item" in prompt
+    assert "Do not infer ethnicity or nationality from author affiliations, recruitment sites" in prompt
     assert 'post-treatment outcomes as baseline features' in prompt
     assert 'Not reported' in prompt and 'Not applicable' in prompt
 

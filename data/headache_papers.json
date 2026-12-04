@@ -313,7 +313,7 @@
       ],
       "number_of_inclusion": "1000 adults (984 included in the full analysis set)",
       "participants_feature": "參與者為年齡18-64歲、診斷偏頭痛超過一年且每月至少有四天偏頭痛，並經超聲心動圖確認有卵圓孔未閉合（PFO）的成年人。75.1%為女性。",
-      "conclusion": "在這項試驗中評估的抗血栓藥物（阿司匹林、氯吡格雷和利伐沙班）在PFO和偏頭痛患者的反應率上均不劣於美托洛爾。利伐沙班的反應率也顯示出優於美托洛爾，且未增加重大出血事件。",
+      "conclusion": "在這項試驗中評估的抗血栓藥物（aspirin、氯吡格雷和利伐沙班）在PFO和偏頭痛患者的反應率上均不劣於 metoprolol。利伐沙班的反應率也顯示出優於 metoprolol，且未增加重大出血事件。",
       "pitfalls_and_limitations": [
         "本研究的結果可能不適用於所有偏頭痛患者，因為參與者均為有PFO的患者。",
         "本研究的隨機化過程和結果評估可能存在偏差。",
@@ -670,7 +670,7 @@
       "study_design": "Randomized Controlled Trial; Equivalence Trial; Comparative Study"
     },
     "structured_summary": {
-      "methods": "在這項隨機、開放標籤、主動對照的試驗中，232名成人偏頭痛患者被隨機分配至tSNS或口服25毫克托吡酯，為期4週，隨後進行8週的隨訪。主要結果是反應者的比例。次要結果包括每月偏頭痛天數、重度頭痛天數、急性藥物使用天數以及頭痛影響測試−6的得分。還進行了10%的預先指定邊際的非劣性測試。",
+      "methods": "在這項隨機、開放標籤、主動對照的試驗中，232名成人偏頭痛患者被隨機分配至tSNS或口服25毫克 topiramate，為期4週，隨後進行8週的隨訪。主要結果是反應者的比例。次要結果包括每月偏頭痛天數、重度頭痛天數、急性藥物使用天數以及頭痛影響測試−6的得分。還進行了10%的預先指定邊際的非劣性測試。",
       "inclusion_criteria": [
         "Not reported"
       ],
@@ -679,7 +679,7 @@
       ],
       "number_of_inclusion": "232 adult migraineurs (screened and randomized)",
       "participants_feature": "納入條件為成人偏頭痛患者。年齡與性別分布：Not reported。",
-      "conclusion": "tSNS似乎在整體偏頭痛預防方面的效果低於低劑量托吡酯。然而，tSNS的良好安全性支持其對於藥物不耐受患者的考慮。",
+      "conclusion": "tSNS似乎在整體偏頭痛預防方面的效果低於低劑量 topiramate。然而，tSNS的良好安全性支持其對於藥物不耐受患者的考慮。",
       "pitfalls_and_limitations": [
         "The tSNS group exhibited significantly lower responder rates than the low-dose topiramate group, surpassing the 10% non-inferiority margin."
       ]
@@ -723,7 +723,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "這是一項在加拿大蒙特利爾的CHU Sainte-Justine三級兒科急診部進行的隨機、雙盲、安慰劑對照試驗。8至17歲的急性偏頭痛患者需要靜脈救援治療（美克洛普拉米德與苯海拉明），隨機接受靜脈地塞米松（0.6 mg/kg，最大15 mg）或安慰劑，並在出院時口服納普羅辛48小時。主要結果是出院後48小時內的復發，定義為頭痛在初步改善後的復發或惡化。",
+      "methods": "這是一項在加拿大蒙特利爾的CHU Sainte-Justine三級兒科急診部進行的隨機、雙盲、安慰劑對照試驗。8至17歲的急性偏頭痛患者需要靜脈救援治療（美克洛普拉米德與苯海拉明），隨機接受靜脈 dexamethasone（0.6 mg/kg，最大15 mg）或安慰劑，並在出院時口服納普羅辛48小時。主要結果是出院後48小時內的復發，定義為頭痛在初步改善後的復發或惡化。",
       "inclusion_criteria": [
         "8至17歲的急性偏頭痛患者",
         "需要靜脈救援治療"
@@ -733,7 +733,7 @@
       ],
       "number_of_inclusion": "116 patients enrolled; 87 patients (75%) provided outcome data at 48 h.",
       "participants_feature": "參與者為8至17歲因急性偏頭痛發作需靜脈救治的兒童與青少年。中位年齡為14歲，73%為女性。",
-      "conclusion": "在這項針對急性偏頭痛的兒童和青少年的小型臨床試驗中，輔助使用地塞米松未能降低復發率或改善功能結果，與安慰劑相比。雖然統計能力有限，但這些發現對於地塞米松在兒童和青少年偏頭痛管理中的常規使用提出了質疑。",
+      "conclusion": "在這項針對急性偏頭痛的兒童和青少年的小型臨床試驗中，輔助使用 dexamethasone 未能降低復發率或改善功能結果，與安慰劑相比。雖然統計能力有限，但這些發現對於 dexamethasone 在兒童和青少年偏頭痛管理中的常規使用提出了質疑。",
       "pitfalls_and_limitations": [
         "這項研究的統計能力有限。",
         "僅有小樣本量，可能影響結果的普遍性。"
@@ -1014,7 +1014,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "這是一項隨機、雙盲、安慰劑對照的平行組研究，針對急性創傷後頭痛的靜脈注射（IV）地塞米松進行評估。所有研究參與者接受了10毫克的IV美克洛普拉米德，並隨機分配接受10毫克的IV地塞米松或安慰劑（生理鹽水）。主要結果是ED出院後48小時內無中度或重度頭痛，且在此期間未使用止痛藥或頭痛藥物。",
+      "methods": "這是一項隨機、雙盲、安慰劑對照的平行組研究，針對急性創傷後頭痛的靜脈注射（IV）dexamethasone 進行評估。所有研究參與者接受了10毫克的IV美克洛普拉米德，並隨機分配接受10毫克的IV dexamethasone 或安慰劑（生理鹽水）。主要結果是ED出院後48小時內無中度或重度頭痛，且在此期間未使用止痛藥或頭痛藥物。",
       "inclusion_criteria": [
         "急性創傷後頭痛患者",
         "符合國際頭痛疾病分類第三版標準的中度或重度頭痛"
@@ -1024,11 +1024,11 @@
       ],
       "number_of_inclusion": "2220 patients approached, 162 enrolled",
       "participants_feature": "納入條件為符合國際頭痛疾病分類第3版急性創傷後頭痛診斷，且在急診部門表現為中度或重度頭痛的患者。年齡與性別分布：Not reported。",
-      "conclusion": "在急性中度或重度創傷後頭痛的急診患者中，一劑IV地塞米松未改善頭痛結果。",
+      "conclusion": "在急性中度或重度創傷後頭痛的急診患者中，一劑IV dexamethasone 未改善頭痛結果。",
       "pitfalls_and_limitations": [
         "在基線時，安慰劑組中稍微多一些患者報告重度疼痛，未報告其他基線差異。",
-        "地塞米松與主要結果無關（調整後的比值比1.11，95%置信區間[CI] 0.57, 2.19，p = 0.751）。",
-        "持續疼痛緩解的報告為地塞米松參與者10/77（13.0%）和安慰劑參與者12/79（15.2%）"
+        "dexamethasone 與主要結果無關（調整後的比值比1.11，95%置信區間[CI] 0.57, 2.19，p = 0.751）。",
+        "持續疼痛緩解的報告為 dexamethasone 參與者10/77（13.0%）和安慰劑參與者12/79（15.2%）"
       ]
     }
   },
@@ -1440,7 +1440,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "這是一項前瞻性、隨機、對照試驗，未使用安慰劑對照，針對符合國際頭痛分類第三版標準的成人偏頭痛患者進行。患者隨機分配（1:1），未使用盲法，接受大後頭神經阻滯（GON）加三重靜脈治療（酮洛芬、對乙醯氨基酚、甲氧氯普胺）或僅接受三重治療。主要結果是治療後兩小時內，頭痛強度在視覺類比量表（VAS）上減少≥50%的患者比例。",
+      "methods": "這是一項前瞻性、隨機、對照試驗，未使用安慰劑對照，針對符合國際頭痛分類第三版標準的成人偏頭痛患者進行。患者隨機分配（1:1），未使用盲法，接受大後頭神經阻滯（GON）加三重靜脈治療（ketoprofen、acetaminophen、metoclopramide）或僅接受三重治療。主要結果是治療後兩小時內，頭痛強度在視覺類比量表（VAS）上減少≥50%的患者比例。",
       "inclusion_criteria": [
         "符合國際頭痛分類第三版標準的成人偏頭痛患者"
       ],
@@ -1533,7 +1533,7 @@
         "參加其他臨床試驗的患者"
       ],
       "number_of_inclusion": "512 randomized patients; 510 received treatment (n = 254 erenumab, n = 256 placebo)",
-      "participants_feature": "納入條件為高頻陣發性偏頭痛成人，至少一種先前預防治療無反應，且基線時至少有一次符合試驗要求、以口服 triptan（曲普坦）類藥物治療的偏頭痛發作。實際年齡與性別分布：Not reported。",
+      "participants_feature": "納入條件為高頻陣發性偏頭痛成人，至少一種先前預防治療無反應，且基線時至少有一次符合試驗要求、以口服 triptan（triptans）類藥物治療的偏頭痛發作。實際年齡與性別分布：Not reported。",
       "conclusion": "EMBRACE研究的結果顯示，對於高頻發作性偏頭痛患者，erenumab治療可以對發作負擔和疼痛產生積極的治療效果，殘餘的偏頭痛發作往往較短且疼痛較輕，對整體影響較小。",
       "pitfalls_and_limitations": [
         "研究的隨機化和雙盲設計可能減少偏見，但仍可能存在選擇偏見",
@@ -1691,7 +1691,7 @@
       "study_design": "Clinical Trial, Phase IV; Multicenter Study; Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "這是一項研究者主導的、隨機、雙盲的、為期12週的臨床試驗。參與者在群集頭痛發作後的兩週內接受了80毫克甲基潑尼松龍的後枕神經注射（n = 36）或安慰劑（n = 34），隨後進行標準的維拉帕米治療和電子日記監測。主要終點是整個12週研究期間的維拉帕米平均每日劑量。關鍵次要終點是前四週的維拉帕米平均每日劑量減少和第一週的發作頻率減少。",
+      "methods": "這是一項研究者主導的、隨機、雙盲的、為期12週的臨床試驗。參與者在群集頭痛發作後的兩週內接受了80毫克 methylprednisolone 的後枕神經注射（n = 36）或安慰劑（n = 34），隨後進行標準的 verapamil 治療和電子日記監測。主要終點是整個12週研究期間的 verapamil 平均每日劑量。關鍵次要終點是前四週的 verapamil 平均每日劑量減少和第一週的發作頻率減少。",
       "inclusion_criteria": [
         "Not reported"
       ],
@@ -1699,8 +1699,8 @@
         "Not reported"
       ],
       "number_of_inclusion": "methylprednisolone 組 n = 36；安慰劑組 n = 34。總人數：Not reported。",
-      "participants_feature": "參與者為叢集性頭痛患者。年齡與性別分布：Not reported。",
-      "conclusion": "這項研究未能確立其主要終點。然而，次要終點的探索性分析顯示，在群集頭痛發作開始時進行80毫克甲基潑尼松龍的後枕神經注射，隨後進行標準的維拉帕米治療，是一種安全的過渡治療，能比單獨使用維拉帕米更快地減少發作頻率和強度，並在注射後的前四週內減少維拉帕米的平均劑量，從而減少前四週的不良事件。",
+      "participants_feature": "參與者為陣發性叢集性頭痛患者。年齡與性別分布：Not reported（PubMed 摘要）。\n研究地點：荷蘭（ClinicalTrials.gov，NCT04014634）。\n參與者國籍：Not reported。\n參與者種族／族裔：Not reported。",
+      "conclusion": "這項研究未能確立其主要終點。然而，次要終點的探索性分析顯示，在群集頭痛發作開始時進行80毫克 methylprednisolone 的後枕神經注射，隨後進行標準的 verapamil 治療，是一種安全的過渡治療，能比單獨使用 verapamil 更快地減少發作頻率和強度，並在注射後的前四週內減少 verapamil 的平均劑量，從而減少前四週的不良事件。",
       "pitfalls_and_limitations": [
         "This study failed to establish its primary endpoint."
       ]
@@ -2834,7 +2834,7 @@
       "study_design": "Randomized Controlled Trial; Multicenter Study; Clinical Trial, Phase III"
     },
     "structured_summary": {
-      "methods": "DELIVER是一項多中心、平行組、雙盲、隨機、安慰劑對照的第三期臨床試驗，隨機分配有偏頭痛且有兩到四次先前預防失敗的成人接受每12週一次的eptinezumab 100 mg、300 mg或安慰劑注射；最初接受安慰劑的患者在延長期接受eptinezumab 100 mg或300 mg。根據基線日記報告的診斷標準定義藥物過度使用（MO）。這項DELIVER研究的事後分析包括在MO人群中基線與每月AHM使用天數的變化（包括麥角胺、三叉神經痛藥、簡單或組合止痛藥和鴉片類藥物；總體及特定類別使用）。",
+      "methods": "DELIVER是一項多中心、平行組、雙盲、隨機、安慰劑對照的第三期臨床試驗，隨機分配有偏頭痛且有兩到四次先前預防失敗的成人接受每12週一次的eptinezumab 100 mg、300 mg或安慰劑注射；最初接受安慰劑的患者在延長期接受eptinezumab 100 mg或300 mg。根據基線日記報告的診斷標準定義藥物過度使用（MO）。這項DELIVER研究的事後分析包括在MO人群中基線與每月AHM使用天數的變化（包括 ergotamine、三叉神經痛藥、簡單或組合止痛藥和鴉片類藥物；總體及特定類別使用）。",
       "inclusion_criteria": [
         "Patients with migraine and prior preventive treatment failures",
         "Patients with medication overuse (MO)"
@@ -2860,7 +2860,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "本研究作為一項隨機、開放標籤的臨床試驗，評估了對於禁食引起的頭痛（FIH）的預防性治療中對撲熱息痛的效果。研究中在禁食狀態下，從預防組和對照組的分層受試者中抽取血樣，於首次給予撲熱息痛後（在預防組中）及報告頭痛發生前進行抽血。",
+      "methods": "本研究作為一項隨機、開放標籤的臨床試驗，評估了對於禁食引起的頭痛（FIH）的預防性治療中對 paracetamol 的效果。研究中在禁食狀態下，從預防組和對照組的分層受試者中抽取血樣，於首次給予 paracetamol 後（在預防組中）及報告頭痛發生前進行抽血。",
       "inclusion_criteria": [
         "Not reported"
       ],
@@ -2885,7 +2885,7 @@
       "study_design": "Randomized Controlled Trial; Clinical Trial, Phase I"
     },
     "structured_summary": {
-      "methods": "這是一項第一階段、單中心、部分盲法、隨機、安慰劑對照的單臂研究。合格的參與者為年齡在18至40歲的男性或年齡在18至50歲的女性。在第1天，參與者接受了2次6毫克的舒馬普坦皮下注射（間隔1小時），然後以6:1的比例隨機分配接受第2天和第3天的2次10毫克的zavegepant鼻噴霧（每個鼻孔1次）或安慰劑。在第4天，zavegepant或安慰劑與第二次舒馬普坦注射後共同給予。預先指定的時間點評估血壓、藥物動力學和安全性。",
+      "methods": "這是一項第一階段、單中心、部分盲法、隨機、安慰劑對照的單臂研究。合格的參與者為年齡在18至40歲的男性或年齡在18至50歲的女性。在第1天，參與者接受了2次6毫克的 sumatriptan 皮下注射（間隔1小時），然後以6:1的比例隨機分配接受第2天和第3天的2次10毫克的zavegepant鼻噴霧（每個鼻孔1次）或安慰劑。在第4天，zavegepant或安慰劑與第二次 sumatriptan 注射後共同給予。預先指定的時間點評估血壓、藥物動力學和安全性。",
       "inclusion_criteria": [
         "年齡在18至40歲的男性或年齡在18至50歲的女性"
       ],
@@ -2894,7 +2894,7 @@
       ],
       "number_of_inclusion": "42 participants (enrolled); 41 participants (completed study)",
       "participants_feature": "納入條件為健康成年人，男性年齡≥18且≤40歲，女性年齡≥18且≤50歲。年齡與性別分布：Not reported.",
-      "conclusion": "zavegepant與舒馬普坦的共同給予在健康成人中是安全的，且沒有藥效動力學或藥物動力學的相互作用。",
+      "conclusion": "zavegepant與 sumatriptan 的共同給予在健康成人中是安全的，且沒有藥效動力學或藥物動力學的相互作用。",
       "pitfalls_and_limitations": [
         "所有治療通常是安全且耐受良好的。",
         "90%的參與者經歷了至少1次輕度或中度的治療出現不良事件。"
@@ -2921,7 +2921,7 @@
       ],
       "number_of_inclusion": "40 patients randomized; 39 patients available for efficacy analysis (19 in active group, 20 in placebo group).",
       "participants_feature": "納入條件為依ICHD-3標準診斷的發作性叢集頭痛患者，年齡18-65歲，隨機分配前七天內每24小時至少發作一次。患者未使用預防性藥物或已維持穩定劑量至少三個月。年齡與性別分布：Not reported.",
-      "conclusion": "本研究發現，與安慰劑相比，使用甲基潑尼松龍和利多卡因的GONB顯著減少了ECH患者從基線到第1週至第4週的每週發作頻率。GONB耐受性良好。",
+      "conclusion": "本研究發現，與安慰劑相比，使用 methylprednisolone 和 lidocaine 的GONB顯著減少了ECH患者從基線到第1週至第4週的每週發作頻率。GONB耐受性良好。",
       "pitfalls_and_limitations": [
         "未報告的限制。",
         "僅有39名患者可用於療效分析，可能影響結果的普遍性。"
@@ -3019,7 +3019,7 @@
       "study_design": "Clinical Trial, Phase III; Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "我們採用了雙盲、雙假設的隨機對照試驗設計，測試兩種設計的可行性：平行組設計和交叉設計。干預組包括： (i) 活性遠程電神經調節（REN）刺激與匹配的生理鹽水安慰劑靜脈注射，(ii) 匹配的假性REN刺激、靜脈注射美克洛普拉米德（0.15 mg/kg，最大10 mg）和靜脈注射酮洛芬（0.5 mg/kg，最大30 mg）。",
+      "methods": "我們採用了雙盲、雙假設的隨機對照試驗設計，測試兩種設計的可行性：平行組設計和交叉設計。干預組包括： (i) 活性遠程電神經調節（REN）刺激與匹配的生理鹽水安慰劑靜脈注射，(ii) 匹配的假性REN刺激、靜脈注射美克洛普拉米德（0.15 mg/kg，最大10 mg）和靜脈注射 ketoprofen（0.5 mg/kg，最大30 mg）。",
       "inclusion_criteria": [
         "年齡在8.0至<18.0歲之間的青少年",
         "因偏頭痛來到加拿大三級兒科急診部的患者",
@@ -3048,7 +3048,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "這是一項隨機、開放標籤的臨床試驗，研究了每日1330毫克的延釋型對乙醯氨基酚在預防齋戒頭痛方面的療效。參與者在齋戒的第一週每天齋戒13.5小時，並通過標準化的頭痛日記量表進行自我報告，跟蹤頭痛症狀的發生、嚴重程度和時間。主要結果是齋戒期間頭痛發作的頻率。",
+      "methods": "這是一項隨機、開放標籤的臨床試驗，研究了每日1330毫克的延釋型 acetaminophen 在預防齋戒頭痛方面的療效。參與者在齋戒的第一週每天齋戒13.5小時，並通過標準化的頭痛日記量表進行自我報告，跟蹤頭痛症狀的發生、嚴重程度和時間。主要結果是齋戒期間頭痛發作的頻率。",
       "inclusion_criteria": [
         "年滿18歲的成年人",
         "在齋戒的第一週每天齋戒13.5小時"
@@ -3134,7 +3134,7 @@
         "未報告"
       ],
       "number_of_inclusion": "60 patients (56 completed the study according to the protocol)",
-      "participants_feature": "本研究納入已確診慢性偏頭痛的患者，包含47名（84%）女性。部分患者於基線時使用丙戊酸作為預防治療。年齡分布：Not reported。",
+      "participants_feature": "本研究納入已確診慢性偏頭痛的患者，包含47名（84%）女性。部分患者於基線時使用 valproic acid 作為預防治療。年齡分布：Not reported。",
       "conclusion": "本研究結果支持每日2000 mg EPA作為慢性偏頭痛管理的預防藥物療法的潛力，特別是在減少偏頭痛發作、偏頭痛天數和整體生活質量方面。",
       "pitfalls_and_limitations": [
         "本研究的限制未報告。",
@@ -3179,7 +3179,7 @@
       "study_design": "Multicenter Study; Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "PATCH試驗是一項在五個研究中心進行的豐富入組隨機撤回、雙盲、對照、平行組試驗。符合條件的三叉神經痛（TN）患者在為期3週的初始開放標籤階段接受5%利多卡因藥膏（LMP）。符合反應標準的患者進入雙盲治療階段，並以1:1的比例隨機分配至LMP組或對照組。符合治療失敗標準的患者將從雙盲治療階段撤回，剩餘患者的治療可持續至28天。主要結果是治療失敗的數量。次要終點是雙盲階段的治療反應喪失時間（LTR）和開放標籤階段及雙盲階段的每週平均疼痛嚴重程度。",
+      "methods": "PATCH試驗是一項在五個研究中心進行的豐富入組隨機撤回、雙盲、對照、平行組試驗。符合條件的三叉神經痛（TN）患者在為期3週的初始開放標籤階段接受5%lidocaine 藥膏（LMP）。符合反應標準的患者進入雙盲治療階段，並以1:1的比例隨機分配至LMP組或對照組。符合治療失敗標準的患者將從雙盲治療階段撤回，剩餘患者的治療可持續至28天。主要結果是治療失敗的數量。次要終點是雙盲階段的治療反應喪失時間（LTR）和開放標籤階段及雙盲階段的每週平均疼痛嚴重程度。",
       "inclusion_criteria": [
         "Not reported"
       ],
@@ -3236,14 +3236,14 @@
       "methods": "這是一項單臂、前瞻性、非隨機的第二階段臨床試驗，註冊於Clinicaltrials.gov（NCT01854385），並於2013年至2017年間進行。數據分析於2022年完成。參與者保持頭痛日記，記錄頭痛特徵和嚴重程度。",
       "inclusion_criteria": [
         "參與者必須有創傷後頭痛（PTH）並能夠保持每日頭痛日記。",
-        "參與者必須符合使用蘇馬曲坦的標準。"
+        "參與者必須符合使用 sumatriptan 的標準。"
       ],
       "exclusion_criteria": [
         "未報告的排除標準。"
       ],
       "number_of_inclusion": "299名參與者篩選，40名參與者入組，15名參與者完成所有評估。",
       "participants_feature": "參與者為患有創傷後頭痛（PTH）的患者，平均年齡為41.9歲（標準差14.2），53%為男性。",
-      "conclusion": "每日頭痛日記對於追蹤頭痛症狀是可行的。初步結果也表明，蘇馬曲坦這種特定於偏頭痛的藥物，可能對不同臨床表型的PTH治療有益。",
+      "conclusion": "每日頭痛日記對於追蹤頭痛症狀是可行的。初步結果也表明，sumatriptan 這種特定於偏頭痛的藥物，可能對不同臨床表型的PTH治療有益。",
       "pitfalls_and_limitations": [
         "本研究的樣本量較小，僅為40名參與者。",
         "僅為單臂研究，缺乏對照組。"
@@ -3525,7 +3525,7 @@
       "study_design": "Clinical Trial, Phase I; Clinical Trial, Phase III"
     },
     "structured_summary": {
-      "methods": "這是一項臨床試驗，包含第一期和第三期的開放標籤研究，評估INP104（1.45 mg）與靜脈注射二氫麥角胺（DHE，1.0 mg）及鼻用DHE（MIGRANAL，2.0 mg）的安全性、耐受性和生物利用度。研究持續24週和52週，針對偏頭痛患者進行探索性療效評估。",
+      "methods": "這是一項臨床試驗，包含第一期和第三期的開放標籤研究，評估INP104（1.45 mg）與靜脈注射 dihydroergotamine（DHE，1.0 mg）及鼻用DHE（MIGRANAL，2.0 mg）的安全性、耐受性和生物利用度。研究持續24週和52週，針對偏頭痛患者進行探索性療效評估。",
       "inclusion_criteria": [
         "健康參與者（STOP 101）",
         "偏頭痛患者（STOP 301）"
@@ -3907,7 +3907,7 @@
       ],
       "number_of_inclusion": "30 patients were randomly assigned to each group; however, 43 patients completed the trial.",
       "participants_feature": "納入條件為年齡4-17歲且符合偏頭痛預防治療資格的患者。年齡與性別分布：Not reported.",
-      "conclusion": "兩種藥物在改善偏頭痛及相關殘疾方面均有效。然而，考慮到阿米替林的作用起效更快、減少頭痛持續時間的效果更佳及持續時間更長，阿米替林似乎是比西那利嗪更可取的選擇。",
+      "conclusion": "兩種藥物在改善偏頭痛及相關殘疾方面均有效。然而，考慮到 amitriptyline 的作用起效更快、減少頭痛持續時間的效果更佳及持續時間更長，amitriptyline 似乎是比西那利嗪更可取的選擇。",
       "pitfalls_and_limitations": [
         "未報告的排除標準",
         "僅有43名患者完成試驗，可能影響結果的普遍性"
@@ -4225,7 +4225,7 @@
       ],
       "number_of_inclusion": "509 patients with chronic migraine (CM), 328 patients with episodic migraine (EM)",
       "participants_feature": "納入條件為成人發作性偏頭痛（EM）或慢性偏頭痛（CM）患者，且對兩至四類偏頭痛預防藥物治療反應不佳。年齡與性別分布：Not reported.",
-      "conclusion": "每季度和每月fremanezumab的NNT、NNH和LHH與傳統口服預防藥物（包括托吡酯、丙戊酸和美托洛爾）相比，顯示出良好的效果。",
+      "conclusion": "每季度和每月fremanezumab的NNT、NNH和LHH與傳統口服預防藥物（包括 topiramate、valproic acid 和 metoprolol）相比，顯示出良好的效果。",
       "pitfalls_and_limitations": [
         "Reported limitations and clearly labeled limitations of abstract-only evidence; distinguish these from author-reported limitations."
       ]
@@ -4437,7 +4437,7 @@
       ],
       "number_of_inclusion": "209 patients",
       "participants_feature": "受試者為符合國際頭痛疾病分類第3版偏頭痛診斷標準，且自評頭痛為中度或重度的成人。平均年齡為38歲（標準差11），86%為女性。",
-      "conclusion": "這項研究提供了I級證據，表明在急診部接受IV美克洛普拉米德治療的偏頭痛患者中，16 mg的IV地塞米松不太可能提供比4 mg的IV地塞米松更高的持續頭痛緩解率。",
+      "conclusion": "這項研究提供了I級證據，表明在急診部接受IV美克洛普拉米德治療的偏頭痛患者中，16 mg的IV dexamethasone 不太可能提供比4 mg的IV dexamethasone 更高的持續頭痛緩解率。",
       "pitfalls_and_limitations": [
         "數據安全監測委員會建議提前停止研究，因為結果無效。",
         "這項研究的結果可能不適用於所有偏頭痛患者。"
@@ -4530,7 +4530,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "這是一項隨機、雙盲的試驗，對比了3毫克或6毫克的褪黑激素與安慰劑在10至17歲的兒童和青少年中預防偏頭痛的效果，基線時有4至28/28天的頭痛日。參與者從UCSF兒童與青少年頭痛計劃、UCSF兒童神經科診所和社交媒體廣告中招募。偏頭痛診斷由頭痛專家確認。參與者完成了8週的單盲安慰劑預備期。符合隨機化標準的參與者（≥4天頭痛和≥23/28電子日記條目）被隨機分配到安慰劑、褪黑激素3毫克或褪黑激素6毫克，每晚服用8週。主要結果指標是在隨機治療的第5至第8週中，褪黑激素（合併6毫克和3毫克）與安慰劑之間的偏頭痛天數。",
+      "methods": "這是一項隨機、雙盲的試驗，對比了3毫克或6毫克的 melatonin 與安慰劑在10至17歲的兒童和青少年中預防偏頭痛的效果，基線時有4至28/28天的頭痛日。參與者從UCSF兒童與青少年頭痛計劃、UCSF兒童神經科診所和社交媒體廣告中招募。偏頭痛診斷由頭痛專家確認。參與者完成了8週的單盲安慰劑預備期。符合隨機化標準的參與者（≥4天頭痛和≥23/28電子日記條目）被隨機分配到安慰劑、melatonin 3毫克或 melatonin 6毫克，每晚服用8週。主要結果指標是在隨機治療的第5至第8週中，melatonin（合併6毫克和3毫克）與安慰劑之間的偏頭痛天數。",
       "inclusion_criteria": [
         "年齡在10至17歲之間",
         "基線時有4至28天的頭痛日",
@@ -4541,7 +4541,7 @@
       ],
       "number_of_inclusion": "n = 72 (最終有70名參與者)",
       "participants_feature": "納入條件為10至17歲、診斷為偏頭痛且基線頭痛天數為4至28天的兒童與青少年。年齡與性別分布：Not reported。",
-      "conclusion": "與入組時的回憶相比，頭痛天數在單盲安慰劑階段和雙盲階段均有所減少。沒有顯示褪黑激素的優越性；然而，考慮到缺失數據的比例相當大，且在安慰劑組中數據缺失的情況更為明顯，且樣本量不足，這不應被解釋為無效的證據。褪黑激素通常耐受良好，沒有嚴重的不良事件。未來在這個年齡組的偏頭痛預防試驗可能會發現這項試驗對於預測使用單盲安慰劑預備期的入組需求有所幫助。對已經在使用偏頭痛預防藥物的參與者進行豐富化可能會提高未來試驗的隨機化率，但會改變結果的普遍性。",
+      "conclusion": "與入組時的回憶相比，頭痛天數在單盲安慰劑階段和雙盲階段均有所減少。沒有顯示 melatonin 的優越性；然而，考慮到缺失數據的比例相當大，且在安慰劑組中數據缺失的情況更為明顯，且樣本量不足，這不應被解釋為無效的證據。melatonin 通常耐受良好，沒有嚴重的不良事件。未來在這個年齡組的偏頭痛預防試驗可能會發現這項試驗對於預測使用單盲安慰劑預備期的入組需求有所幫助。對已經在使用偏頭痛預防藥物的參與者進行豐富化可能會提高未來試驗的隨機化率，但會改變結果的普遍性。",
       "pitfalls_and_limitations": [
         "研究因招募緩慢提前結束",
         "缺失數據的比例較高，可能影響結果的解釋",
@@ -4584,7 +4584,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "這項交叉、探索性研究比較了在符合修改後的ICDH-3標準的持續特發性面部疼痛（PIFP）患者中注射25單位的肉毒桿菌毒素A（BTA）與安慰劑的效果。每日疼痛日記在4週的基線期間進行記錄，並在每次注射後進行12週的隨訪，兩者之間有8週的概念洗脫期。主要療效終點是基線到第5-8週的平均疼痛強度變化，使用數字評分量表進行評估。記錄不良事件。",
+      "methods": "這項交叉、探索性研究比較了在符合修改後的ICDH-3標準的持續特發性面部疼痛（PIFP）患者中注射25單位的 botulinum toxin type A（BTA）與安慰劑的效果。每日疼痛日記在4週的基線期間進行記錄，並在每次注射後進行12週的隨訪，兩者之間有8週的概念洗脫期。主要療效終點是基線到第5-8週的平均疼痛強度變化，使用數字評分量表進行評估。記錄不良事件。",
       "inclusion_criteria": [
         "符合修改後的ICDH-3標準的持續特發性面部疼痛（PIFP）患者"
       ],
@@ -5116,7 +5116,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "本研究為隨機對照試驗，分析了在CHAMP試驗結束前完成試驗的青少年自我報告的偏頭痛天數的組別差異，並探討自我報告與「病理學衍生」的偏頭痛天數之間的關係。參與者隨機接受阿米替林（n = 77）、托吡酯（n = 63）或安慰劑（n = 35），並維持每日頭痛日記，報告每一天的頭痛情況及是否認為該頭痛為偏頭痛。",
+      "methods": "本研究為隨機對照試驗，分析了在CHAMP試驗結束前完成試驗的青少年自我報告的偏頭痛天數的組別差異，並探討自我報告與「病理學衍生」的偏頭痛天數之間的關係。參與者隨機接受 amitriptyline（n = 77）、topiramate（n = 63）或安慰劑（n = 35），並維持每日頭痛日記，報告每一天的頭痛情況及是否認為該頭痛為偏頭痛。",
       "inclusion_criteria": [
         "完成CHAMP試驗的青少年"
       ],
@@ -5141,7 +5141,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "這項雙盲、安慰劑對照的平行組試驗，在為期四週的基線期後，將慢性偏頭痛患者以1:1隨機分配至接受四週一次的雙側大後頭神經阻滯，使用2毫升2%（40毫克）利多卡因（主動組）或2毫升0.9%生理鹽水（安慰劑）注射，持續12週。主要和關鍵次要療效終點為基線到第9-12週的頭痛和偏頭痛天數的變化，以及頭痛天數減少≥50%的達成情況。安全性評估包括嚴重及其他不良事件的記錄和報告。",
+      "methods": "這項雙盲、安慰劑對照的平行組試驗，在為期四週的基線期後，將慢性偏頭痛患者以1:1隨機分配至接受四週一次的雙側大後頭神經阻滯，使用2毫升2%（40毫克）lidocaine（主動組）或2毫升0.9%生理鹽水（安慰劑）注射，持續12週。主要和關鍵次要療效終點為基線到第9-12週的頭痛和偏頭痛天數的變化，以及頭痛天數減少≥50%的達成情況。安全性評估包括嚴重及其他不良事件的記錄和報告。",
       "inclusion_criteria": [
         "慢性偏頭痛患者",
         "年齡≥18歲",
@@ -5150,11 +5150,11 @@
       "exclusion_criteria": [
         "有其他神經系統疾病",
         "近期接受過頭部手術",
-        "對利多卡因過敏"
+        "對 lidocaine 過敏"
       ],
       "number_of_inclusion": "22 patients in the active group and 22 patients in the placebo group",
       "participants_feature": "納入條件為慢性偏頭痛患者。基線頭痛天數在活性組為23.4 ± 4.4天，偏頭痛天數為15.6 ± 5.7天；安慰劑組分別為22.6 ± 5.0天和14.6 ± 4.6天。年齡與性別分布：Not reported.",
-      "conclusion": "每四週進行一次的2%利多卡因大後頭神經阻滯在12週內對於減少慢性偏頭痛患者的平均頭痛和偏頭痛天數優於安慰劑，且耐受性良好。",
+      "conclusion": "每四週進行一次的2%lidocaine 大後頭神經阻滯在12週內對於減少慢性偏頭痛患者的平均頭痛和偏頭痛天數優於安慰劑，且耐受性良好。",
       "pitfalls_and_limitations": [
         "小樣本量可能影響結果的普遍性",
         "短期隨訪可能無法評估長期效果",
@@ -5668,7 +5668,7 @@
       "study_design": "Randomized Controlled Trial; Multicenter Study; Clinical Trial, Phase III"
     },
     "structured_summary": {
-      "methods": "這是一項第三期的隨機對照試驗，採用雙盲、安慰劑對照的多中心交叉設計，並包含開放標籤延伸。研究對象為年齡在6至11歲之間的偏頭痛患者，隨機分配接受高劑量的佐米曲普坦鼻噴霧劑（ZNS）或安慰劑，治療一個中度至重度的偏頭痛頭痛，並在6週後交叉至另一組進行第二次治療。",
+      "methods": "這是一項第三期的隨機對照試驗，採用雙盲、安慰劑對照的多中心交叉設計，並包含開放標籤延伸。研究對象為年齡在6至11歲之間的偏頭痛患者，隨機分配接受高劑量的佐米 triptans 鼻噴霧劑（ZNS）或安慰劑，治療一個中度至重度的偏頭痛頭痛，並在6週後交叉至另一組進行第二次治療。",
       "inclusion_criteria": [
         "年齡在6至11歲之間",
         "診斷為偏頭痛至少6個月",
@@ -6446,7 +6446,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "這是一項平行組、三臂、1:1:1分配比例的隨機對照研究，針對在三級醫療機構頭痛診所就診的成人慢性偏頭痛患者。患者接受以下治療：單獨使用托吡酯100 mg/天（A組），或托吡酯加上大後頭神經阻滯，首次注射40 mg利多卡因（2%）和80 mg（2 ml）甲基潑尼松龍，隨後在接下來的兩個月內每月注射利多卡因（B組），或托吡酯加上每月注射40 mg利多卡因（2%）的大後頭神經阻滯，持續三個月（C組）。主要終點是第三個月每月偏頭痛天數的平均變化。",
+      "methods": "這是一項平行組、三臂、1:1:1分配比例的隨機對照研究，針對在三級醫療機構頭痛診所就診的成人慢性偏頭痛患者。患者接受以下治療：單獨使用 topiramate 100 mg/天（A組），或 topiramate 加上大後頭神經阻滯，首次注射40 mg lidocaine（2%）和80 mg（2 ml）methylprednisolone，隨後在接下來的兩個月內每月注射 lidocaine（B組），或 topiramate 加上每月注射40 mg lidocaine（2%）的大後頭神經阻滯，持續三個月（C組）。主要終點是第三個月每月偏頭痛天數的平均變化。",
       "inclusion_criteria": [
         "成人慢性偏頭痛患者"
       ],
@@ -6455,7 +6455,7 @@
       ],
       "number_of_inclusion": "125 patients (41 in group A, 44 in group B, 40 in group C)",
       "participants_feature": "納入條件為成人慢性偏頭痛患者。年齡與性別分布：Not reported.",
-      "conclusion": "與托吡酯單藥治療相比，托吡酯與每月大後頭神經阻滯注射的組合治療在第三個月減少每月偏頭痛天數方面更有效。組合治療耐受性良好。",
+      "conclusion": "與 topiramate 單藥治療相比，topiramate 與每月大後頭神經阻滯注射的組合治療在第三個月減少每月偏頭痛天數方面更有效。組合治療耐受性良好。",
       "pitfalls_and_limitations": [
         "未報告的限制",
         "僅根據摘要的證據限制"
@@ -6911,18 +6911,18 @@
       "study_design": "Clinical Trial"
     },
     "structured_summary": {
-      "methods": "我們進行了一項開放標籤的試點研究，招募了23名慢性叢集性頭痛（CH）患者（國際頭痛疾病分類，第3版），其中20名患者使用鼻用氯胺酮治療單次CH發作。在住院觀察下，患者每6分鐘接受15毫克的鼻用氯胺酮，最多五次。主要終點是在治療開始後15分鐘內疼痛強度減少50%。",
+      "methods": "我們進行了一項開放標籤的試點研究，招募了23名慢性叢集性頭痛（CH）患者（國際頭痛疾病分類，第3版），其中20名患者使用鼻用 ketamine 治療單次CH發作。在住院觀察下，患者每6分鐘接受15毫克的鼻用 ketamine，最多五次。主要終點是在治療開始後15分鐘內疼痛強度減少50%。",
       "inclusion_criteria": [
         "慢性叢集性頭痛患者",
         "年齡在18歲以上"
       ],
       "exclusion_criteria": [
         "在試驗期間使用其他急救藥物",
-        "對氯胺酮過敏"
+        "對 ketamine 過敏"
       ],
       "number_of_inclusion": "23 patients (20 treated a single CH attack)",
       "participants_feature": "納入條件為慢性叢集性頭痛患者（依據國際頭痛疾病分類第3版）。年齡與性別分布：Not reported。",
-      "conclusion": "鼻用氯胺酮可能是叢集性頭痛的有效急性治療方法，在30分鐘後顯示出效果，但應在更大規模的對照設計中進行測試。患者和醫生應注意氯胺酮的濫用潛力。",
+      "conclusion": "鼻用 ketamine 可能是叢集性頭痛的有效急性治療方法，在30分鐘後顯示出效果，但應在更大規模的對照設計中進行測試。患者和醫生應注意 ketamine 的濫用潛力。",
       "pitfalls_and_limitations": [
         "主要終點未達成",
         "樣本量小，結果需謹慎解讀",
@@ -6971,7 +6971,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "在一項隨機、雙盲、安慰劑對照的臨床試驗中，對患有無先兆的發作性偏頭痛的成人患者進行了隨機分組，分為以下幾組：三氟氯噻噻、利多卡因、三氟氯噻噻加利多卡因和生理鹽水。患者在注射前、注射後一週、兩週和四週進行了頭痛的嚴重程度和持續時間及副作用的評估。",
+      "methods": "在一項隨機、雙盲、安慰劑對照的臨床試驗中，對患有無先兆的發作性偏頭痛的成人患者進行了隨機分組，分為以下幾組：三氟氯噻噻、lidocaine、三氟氯噻噻加 lidocaine 和生理鹽水。患者在注射前、注射後一週、兩週和四週進行了頭痛的嚴重程度和持續時間及副作用的評估。",
       "inclusion_criteria": [
         "成人患者",
         "患有無先兆的發作性偏頭痛"
@@ -7153,7 +7153,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "這是一項單中心、雙盲、隨機、安慰劑對照的初步研究，評估靜脈注射（IV）布洛芬作為急性偏頭痛治療的療效和安全性。參與者在頭痛發作後2-72小時內接受800毫克IV布洛芬或安慰劑的250毫升生理鹽水靜脈注射。主要終點是在注射後2小時的疼痛緩解。",
+      "methods": "這是一項單中心、雙盲、隨機、安慰劑對照的初步研究，評估靜脈注射（IV）ibuprofen 作為急性偏頭痛治療的療效和安全性。參與者在頭痛發作後2-72小時內接受800毫克IV ibuprofen 或安慰劑的250毫升生理鹽水靜脈注射。主要終點是在注射後2小時的疼痛緩解。",
       "inclusion_criteria": [
         "Individuals with episodic migraine"
       ],
@@ -7162,7 +7162,7 @@
       ],
       "number_of_inclusion": "Seventy-four participants were enrolled between 2011 and 2017 (n = 44 analyzed).",
       "participants_feature": "研究對象為陣發性偏頭痛患者；實際接受治療的44人中，75.0%為女性，平均年齡41.0歲（標準差11.2）。",
-      "conclusion": "本研究未達到主要終點，但在重複測量分析中顯示在2小時內有疼痛緩解和多種相關症狀的消除。儘管樣本量小且安慰劑反應高，我們的結果表明IV布洛芬可能是一種安全有效的急性偏頭痛治療選擇，但需要更大規模的研究。",
+      "conclusion": "本研究未達到主要終點，但在重複測量分析中顯示在2小時內有疼痛緩解和多種相關症狀的消除。儘管樣本量小且安慰劑反應高，我們的結果表明IV ibuprofen 可能是一種安全有效的急性偏頭痛治療選擇，但需要更大規模的研究。",
       "pitfalls_and_limitations": [
         "Limited by small sample size and high placebo response."
       ]
@@ -7178,7 +7178,7 @@
       "study_design": "Randomized Controlled Trial; Equivalence Trial"
     },
     "structured_summary": {
-      "methods": "這是一項隨機雙盲對照試驗，旨在評估丙氨酸（propranolol）與托吡酯（topiramate）在預防慢性偏頭痛方面的療效（非劣效性）和耐受性。參與者為年齡在18至65歲之間的慢性偏頭痛患者，未接受任何預防治療，隨機分配接受托吡酯（每日100毫克）或丙氨酸（每日160毫克）。主要療效結果為基線至24週結束時每28天偏頭痛天數的平均變化。",
+      "methods": "這是一項隨機雙盲對照試驗，旨在評估丙氨酸（propranolol）與 topiramate（topiramate）在預防慢性偏頭痛方面的療效（非劣效性）和耐受性。參與者為年齡在18至65歲之間的慢性偏頭痛患者，未接受任何預防治療，隨機分配接受 topiramate（每日100毫克）或丙氨酸（每日160毫克）。主要療效結果為基線至24週結束時每28天偏頭痛天數的平均變化。",
       "inclusion_criteria": [
         "年齡在18至65歲之間的慢性偏頭痛患者",
         "未接受任何預防治療"
@@ -7188,7 +7188,7 @@
       ],
       "number_of_inclusion": "175 patients (enrolled)",
       "participants_feature": "納入條件為年齡大於18歲且小於65歲、未接受任何預防性治療的慢性偏頭痛患者。年齡與性別分布：Not reported.",
-      "conclusion": "丙氨酸（每日160毫克）在預防慢性偏頭痛方面的療效不劣於托吡酯（每日100毫克），且耐受性相似。",
+      "conclusion": "丙氨酸（每日160毫克）在預防慢性偏頭痛方面的療效不劣於 topiramate（每日100毫克），且耐受性相似。",
       "pitfalls_and_limitations": [
         "計劃樣本量為244，但因2019冠狀病毒病疫情的擴散，僅有175名患者入組。",
         "兩組之間不良事件的發生率無顯著差異。"
@@ -7411,18 +7411,18 @@
       "study_design": "Clinical Trial"
     },
     "structured_summary": {
-      "methods": "在這項開放標籤的單臂臨床試驗中，我們評估了肉毒桿菌毒素A（onabotulinum toxin-A）在預防高頻發作性偏頭痛（每月8-14天偏頭痛）的療效。研究共招募32名高頻發作性偏頭痛患者（年齡44.8 ± 11.9歲，平均每月偏頭痛天數11.0 ± 2.2天，頭痛天數11.5 ± 2.1天，女性7名）。在28天的基線期後，根據評估偏頭痛預防療法的第三階段研究（PREEMPT）範式，患者接受了4次肉毒桿菌毒素A治療，間隔12週。主要結果是最後一次肉毒桿菌毒素A治療後12週期間每月偏頭痛天數的減少。",
+      "methods": "在這項開放標籤的單臂臨床試驗中，我們評估了 botulinum toxin type A（onabotulinum toxin-A）在預防高頻發作性偏頭痛（每月8-14天偏頭痛）的療效。研究共招募32名高頻發作性偏頭痛患者（年齡44.8 ± 11.9歲，平均每月偏頭痛天數11.0 ± 2.2天，頭痛天數11.5 ± 2.1天，女性7名）。在28天的基線期後，根據評估偏頭痛預防療法的第三階段研究（PREEMPT）範式，患者接受了4次 botulinum toxin type A 治療，間隔12週。主要結果是最後一次 botulinum toxin type A 治療後12週期間每月偏頭痛天數的減少。",
       "inclusion_criteria": [
         "高頻發作性偏頭痛患者",
         "年齡在18歲以上"
       ],
       "exclusion_criteria": [
         "有其他神經系統疾病的患者",
-        "對肉毒桿菌毒素過敏的患者"
+        "對 botulinum toxin 過敏的患者"
       ],
       "number_of_inclusion": "32 subjects (patients)",
       "participants_feature": "本研究納入高頻發作性偏頭痛患者，年齡44.8 ± 11.9歲，女性7名。基線時每月偏頭痛天數為11.0 ± 2.2天，頭痛天數為11.5 ± 2.1天。",
-      "conclusion": "研究結果顯示，根據PREEMPT範式施用的肉毒桿菌毒素A在預防高頻發作性偏頭痛方面是有效的。每月偏頭痛天數減少了3.68天（-33.1%，p < 0.01）。39%的患者經歷了每月偏頭痛天數≥50%的減少。肉毒桿菌毒素A還減少了頭痛天數（-33.9%，p < 0.01）和急性藥物的使用（-22.9%，p = 0.03）。殘疾和生活質量（QoL）評分顯著改善（偏頭痛殘疾評估（MIDAS）-41.7%；偏頭痛特定問卷（MSQ）-31.7%，p < 0.01）。",
+      "conclusion": "研究結果顯示，根據PREEMPT範式施用的 botulinum toxin type A 在預防高頻發作性偏頭痛方面是有效的。每月偏頭痛天數減少了3.68天（-33.1%，p < 0.01）。39%的患者經歷了每月偏頭痛天數≥50%的減少。botulinum toxin type A 還減少了頭痛天數（-33.9%，p < 0.01）和急性藥物的使用（-22.9%，p = 0.03）。殘疾和生活質量（QoL）評分顯著改善（偏頭痛殘疾評估（MIDAS）-41.7%；偏頭痛特定問卷（MSQ）-31.7%，p < 0.01）。",
       "pitfalls_and_limitations": [
         "這是一項開放標籤的單臂試驗，缺乏對照組可能影響結果的解釋。",
         "樣本量較小，可能限制結果的普遍性。"
@@ -7439,7 +7439,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "本研究為隨機對照試驗，評估328名年齡在8至17歲的青少年在28天基線期和168天主動治療期內的頭痛日記數據。參與者接受阿米替林、托吡酯或安慰劑的治療。使用縱向層級線性建模建立頭痛發生的日常軌跡，並測試潛在的治療組差異。",
+      "methods": "本研究為隨機對照試驗，評估328名年齡在8至17歲的青少年在28天基線期和168天主動治療期內的頭痛日記數據。參與者接受 amitriptyline、topiramate 或安慰劑的治療。使用縱向層級線性建模建立頭痛發生的日常軌跡，並測試潛在的治療組差異。",
       "inclusion_criteria": [
         "年齡在8至17歲的青少年",
         "參與兒童和青少年偏頭痛預防研究"
@@ -7449,7 +7449,7 @@
       ],
       "number_of_inclusion": "328 youth",
       "participants_feature": "納入條件為年齡8至17歲的青少年。診斷為偏頭痛。年齡與性別分布：Not reported。",
-      "conclusion": "每日頭痛發生在基線期顯示穩定性。主動治療模型顯示頭痛頻率下降，尤其在試驗早期最為明顯。基線和主動治療模型在治療組之間沒有差異，並重複了認知行為療法加阿米替林的試驗結果。這些結果表明，青少年可以迅速改善，並建議未來臨床試驗設計中使用預期的治療反應軌跡。",
+      "conclusion": "每日頭痛發生在基線期顯示穩定性。主動治療模型顯示頭痛頻率下降，尤其在試驗早期最為明顯。基線和主動治療模型在治療組之間沒有差異，並重複了認知行為療法加 amitriptyline 的試驗結果。這些結果表明，青少年可以迅速改善，並建議未來臨床試驗設計中使用預期的治療反應軌跡。",
       "pitfalls_and_limitations": [
         "作者報告的限制未在摘要中詳細說明。",
         "僅根據摘要的證據可能無法全面理解研究結果。"
@@ -7541,7 +7541,7 @@
       "study_design": "Comparative Study; Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "這是一項針對急診部門偏頭痛患者的隨機試驗，旨在確定氫嗎啡酮（opioid）與氯丙嗪（抗多巴胺抗嘔吐劑）對偏頭痛相關症狀的相對影響。參與者接受氫嗎啡酮1毫克IV或氯丙嗪10毫克IV加上苯海拉明25毫克IV，並可在需要時在1小時後接受相同藥物的第二劑量。結果為持續緩解噁心、畏光和畏聲。",
+      "methods": "這是一項針對急診部門偏頭痛患者的隨機試驗，旨在確定氫嗎啡酮（opioid）與 chlorpromazine（抗多巴胺抗嘔吐劑）對偏頭痛相關症狀的相對影響。參與者接受氫嗎啡酮1毫克IV或 chlorpromazine 10毫克IV加上苯海拉明25毫克IV，並可在需要時在1小時後接受相同藥物的第二劑量。結果為持續緩解噁心、畏光和畏聲。",
       "inclusion_criteria": [
         "符合國際頭痛分類第三版的無先兆偏頭痛或可能的無先兆偏頭痛標準的患者"
       ],
@@ -7550,7 +7550,7 @@
       ],
       "number_of_inclusion": "127 patients (63 received prochlorperazine, 64 received hydromorphone)",
       "participants_feature": "納入條件為符合國際頭痛分類第三版偏頭痛無先兆或可能的偏頭痛無先兆標準的急診部門患者。年齡與性別分布：Not reported.",
-      "conclusion": "氯丙嗪加苯海拉明對於治療偏頭痛相關症狀的療效優於氫嗎啡酮。",
+      "conclusion": "chlorpromazine 加苯海拉明對於治療偏頭痛相關症狀的療效優於氫嗎啡酮。",
       "pitfalls_and_limitations": [
         "本研究為事後分析，可能存在選擇偏差。",
         "不良事件報告可能未完全反映所有事件。"
@@ -8207,7 +8207,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "這項隨機單中心雙盲平行組對照臨床試驗研究針對18至65歲的偏頭痛患者進行。受試者每月至少有四次發作，隨機分配至A組（n = 82）接受鈉丙戊酸，B組（n = 70）接受鎂與鈉丙戊酸，C組（n = 70）接受鎂。患者在無預防治療的情況下經過一個月的基線觀察，然後接受為期三個月的治療。每次就診時記錄偏頭痛的特徵，包括發作頻率、嚴重程度、持續時間及每月服用的止痛藥數量。基線及治療三個月後記錄Migraine Disability Assessment (MIDAS)和Headache Impact Test-6 (HIT-6)的分數。進行了組內和組間分析。",
+      "methods": "這項隨機單中心雙盲平行組對照臨床試驗研究針對18至65歲的偏頭痛患者進行。受試者每月至少有四次發作，隨機分配至A組（n = 82）接受鈉 valproic acid，B組（n = 70）接受鎂與鈉 valproic acid，C組（n = 70）接受鎂。患者在無預防治療的情況下經過一個月的基線觀察，然後接受為期三個月的治療。每次就診時記錄偏頭痛的特徵，包括發作頻率、嚴重程度、持續時間及每月服用的止痛藥數量。基線及治療三個月後記錄Migraine Disability Assessment (MIDAS)和Headache Impact Test-6 (HIT-6)的分數。進行了組內和組間分析。",
       "inclusion_criteria": [
         "年齡在18至65歲之間的偏頭痛患者",
         "每月至少有四次偏頭痛發作"
@@ -8215,11 +8215,11 @@
       "exclusion_criteria": [
         "有其他神經系統疾病的患者",
         "懷孕或哺乳期的女性",
-        "對鎂或鈉丙戊酸過敏的患者"
+        "對鎂或鈉 valproic acid 過敏的患者"
       ],
       "number_of_inclusion": "隨機分配：A 組 n = 82；B 組 n = 70；C 組 n = 70。總人數：Not reported。",
       "participants_feature": "納入條件為18至65歲的偏頭痛患者，且每月至少發作四次。年齡與性別分布：Not reported.",
-      "conclusion": "本研究結果顯示，鎂能增強鈉丙戊酸的抗偏頭痛特性，並減少偏頭痛預防所需的丙戊酸劑量。",
+      "conclusion": "本研究結果顯示，鎂能增強鈉 valproic acid 的抗偏頭痛特性，並減少偏頭痛預防所需的 valproic acid 劑量。",
       "pitfalls_and_limitations": [
         "本研究僅在單一中心進行，可能影響結果的普遍性",
         "未報告長期效果",
@@ -8264,7 +8264,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "我們在澳大利亞墨爾本的一家三級醫院進行了一項前瞻性、隨機、雙盲的臨床試驗。招募年齡在18至65歲之間的成人患者，這些患者因偏頭痛而就診。66名患者被隨機分配至氯丙嗪12.5毫克或氟哌啶醇12.5毫克，兩者均在500毫升0.9%氯化鈉中於30分鐘內輸注。頭痛嚴重程度評分、噁心嚴重程度評分，以及光敏感和聲敏感的存在情況在0、30、60和120分鐘時進行評估。記錄不良反應和需要救援治療的情況。主要結果是研究藥物輸注開始60分鐘後頭痛嚴重程度評分的基線減少。",
+      "methods": "我們在澳大利亞墨爾本的一家三級醫院進行了一項前瞻性、隨機、雙盲的臨床試驗。招募年齡在18至65歲之間的成人患者，這些患者因偏頭痛而就診。66名患者被隨機分配至 chlorpromazine 12.5毫克或氟哌啶醇12.5毫克，兩者均在500毫升0.9%氯化鈉中於30分鐘內輸注。頭痛嚴重程度評分、噁心嚴重程度評分，以及光敏感和聲敏感的存在情況在0、30、60和120分鐘時進行評估。記錄不良反應和需要救援治療的情況。主要結果是研究藥物輸注開始60分鐘後頭痛嚴重程度評分的基線減少。",
       "inclusion_criteria": [
         "年齡在18至65歲之間的成人患者，因偏頭痛而就診。"
       ],
@@ -8273,7 +8273,7 @@
       ],
       "number_of_inclusion": "66 patients (randomized), 65 patients (analyzed)",
       "participants_feature": "納入條件為年齡18-65歲且因偏頭痛就診的成人。年齡與性別分布：Not reported.",
-      "conclusion": "氯丙嗪和氟哌啶醇都是對於在急診部就診的成人偏頭痛患者有效的治療方法。本試驗未發現任何一種藥物優於另一種的證據。在處方這些藥物時應謹慎對待邊緣低血壓的患者；在這種情況下，應優先使用氟哌啶醇。",
+      "conclusion": "chlorpromazine 和氟哌啶醇都是對於在急診部就診的成人偏頭痛患者有效的治療方法。本試驗未發現任何一種藥物優於另一種的證據。在處方這些藥物時應謹慎對待邊緣低血壓的患者；在這種情況下，應優先使用氟哌啶醇。",
       "pitfalls_and_limitations": [
         "未報告的限制。"
       ]
@@ -8477,7 +8477,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "在這項隨機對照試驗中，對顳顎關節肌筋膜疼痛患者進行了為期9週的普萘洛爾或安慰劑治療。主要終點是根據每日症狀日記得出的面部疼痛指數變化。使用線性和邏輯回歸模型檢測偏頭痛×治療組之間的互動對面部疼痛指數的減少的影響。反事實模型探討了頭痛影響和心率的變化作為普萘洛爾療效的中介。",
+      "methods": "在這項隨機對照試驗中，對顳顎關節肌筋膜疼痛患者進行了為期9週的 propranolol 或安慰劑治療。主要終點是根據每日症狀日記得出的面部疼痛指數變化。使用線性和邏輯回歸模型檢測偏頭痛×治療組之間的互動對面部疼痛指數的減少的影響。反事實模型探討了頭痛影響和心率的變化作為 propranolol 療效的中介。",
       "inclusion_criteria": [
         "Not reported"
       ],
@@ -8486,7 +8486,7 @@
       ],
       "number_of_inclusion": "合併偏頭痛者 104 名；未合併偏頭痛者 95 名。總人數：Not reported。",
       "participants_feature": "納入條件為myofascial temporomandibular disorder患者，包含合併偏頭痛與非偏頭痛者。年齡與性別分布：Not reported.",
-      "conclusion": "普萘洛爾在減少顳顎關節障礙疼痛方面對偏頭痛患者的療效優於非偏頭痛患者，且更多的效果是通過降低心率而非降低頭痛影響來介導的。",
+      "conclusion": "propranolol 在減少顳顎關節障礙疼痛方面對偏頭痛患者的療效優於非偏頭痛患者，且更多的效果是通過降低心率而非降低頭痛影響來介導的。",
       "pitfalls_and_limitations": [
         "The interaction was statistically non-significant (p = 0.139).",
         "Cumulative response curves showed differences that were not statistically significant (p = 0.081)."
@@ -8712,7 +8712,7 @@
       "study_design": "Multicenter Study; Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "這項研究是一項多中心、隨機、雙盲、安慰劑對照試驗，在德國的十個專科頭痛中心進行。年齡在18至65歲之間的發作性叢集性頭痛患者，在不超過30天的當前疼痛發作中，接受了100毫克口服類固醇（潑尼松）為期5天，然後每3天減少20毫克，或匹配的安慰劑（總暴露17天）。所有患者接受了口服維拉帕米進行長期預防，開始時為每天三次40毫克，並在第19天增加到每天三次120毫克；然後患者在整個研究期間繼續使用120毫克的維拉帕米。隨機分配是通過互動網絡響應系統以1:1的比例計算生成，並根據年齡、性別和參與地點進行分層。參與者、研究者和評估結果的人員均不知治療分配。主要終點是接受潑尼松治療的第一周內的平均發作次數與安慰劑相比。發作定義為單側頭痛，強度為中度至重度，數值評分至少為5。所有療效和安全性分析均在修改後的意向治療（mITT）人群中進行，該人群包括所有隨機分配到試驗組並至少接受過一次潑尼松或安慰劑的患者。由於招募緩慢和資金到期，研究提前停止。該研究已在EudraCT（2011-006204-13）和德國臨床試驗註冊處（DRKS00004716）註冊。",
+      "methods": "這項研究是一項多中心、隨機、雙盲、安慰劑對照試驗，在德國的十個專科頭痛中心進行。年齡在18至65歲之間的發作性叢集性頭痛患者，在不超過30天的當前疼痛發作中，接受了100毫克口服類固醇（prednisone）為期5天，然後每3天減少20毫克，或匹配的安慰劑（總暴露17天）。所有患者接受了口服 verapamil 進行長期預防，開始時為每天三次40毫克，並在第19天增加到每天三次120毫克；然後患者在整個研究期間繼續使用120毫克的 verapamil。隨機分配是通過互動網絡響應系統以1:1的比例計算生成，並根據年齡、性別和參與地點進行分層。參與者、研究者和評估結果的人員均不知治療分配。主要終點是接受 prednisone 治療的第一周內的平均發作次數與安慰劑相比。發作定義為單側頭痛，強度為中度至重度，數值評分至少為5。所有療效和安全性分析均在修改後的意向治療（mITT）人群中進行，該人群包括所有隨機分配到試驗組並至少接受過一次 prednisone 或安慰劑的患者。由於招募緩慢和資金到期，研究提前停止。該研究已在EudraCT（2011-006204-13）和德國臨床試驗註冊處（DRKS00004716）註冊。",
       "inclusion_criteria": [
         "年齡在18至65歲之間的發作性叢集性頭痛患者",
         "在不超過30天的當前疼痛發作中"
@@ -8722,7 +8722,7 @@
       ],
       "number_of_inclusion": "118 patients enrolled; 116 patients randomly assigned (57 to prednisone, 59 to placebo); 109 patients included in mITT analysis (53 to prednisone, 56 to placebo)",
       "participants_feature": "納入條件為年齡介於18至65歲且目前處於發作性叢集性頭痛發作期不超過30天的患者。年齡與性別分布：Not reported.",
-      "conclusion": "口服潑尼松在我們的發作性叢集性頭痛患者中是一種有效的短期預防療法。我們的研究結果支持將潑尼松作為一線治療，與維拉帕米的劑量增加並行，儘管潑尼松與其他長期預防療法的療效需要進一步研究。",
+      "conclusion": "口服 prednisone 在我們的發作性叢集性頭痛患者中是一種有效的短期預防療法。我們的研究結果支持將 prednisone 作為一線治療，與 verapamil 的劑量增加並行，儘管 prednisone 與其他長期預防療法的療效需要進一步研究。",
       "pitfalls_and_limitations": [
         "研究因招募緩慢和資金到期而提前停止。",
         "所有療效和安全性分析僅在修改後的意向治療人群中進行。"
@@ -9088,7 +9088,7 @@
       "study_design": "Comparative Study; Randomized Controlled Trial; Equivalence Trial"
     },
     "structured_summary": {
-      "methods": "這是一項雙盲、雙假藥、平行臂的非劣效性研究，在兩個急診部門進行。中度或重度偏頭痛的患者被隨機分配接受雙側大後頭神經阻滯（GONB），每側施用3毫升0.5%的布比卡因或10毫克靜脈注射美克洛普拉米德，後者為假定的標準護理。主要結果是0到1小時之間疼痛改善的0-10評分。",
+      "methods": "這是一項雙盲、雙假藥、平行臂的非劣效性研究，在兩個急診部門進行。中度或重度偏頭痛的患者被隨機分配接受雙側大後頭神經阻滯（GONB），每側施用3毫升0.5%的 bupivacaine 或10毫克靜脈注射美克洛普拉米德，後者為假定的標準護理。主要結果是0到1小時之間疼痛改善的0-10評分。",
       "inclusion_criteria": [
         "中度或重度偏頭痛的患者"
       ],
@@ -9097,7 +9097,7 @@
       ],
       "number_of_inclusion": "1358 patients screened; 99 randomized (51 to GONB, 48 to metoclopramide)",
       "participants_feature": "納入條件為中度或重度偏頭痛患者。年齡與性別分布：Not reported.",
-      "conclusion": "GONB與布比卡因在急診中對偏頭痛的首選治療效果不如靜脈注射美克洛普拉米德。",
+      "conclusion": "GONB與 bupivacaine 在急診中對偏頭痛的首選治療效果不如靜脈注射美克洛普拉米德。",
       "pitfalls_and_limitations": [
         "未報告的限制",
         "僅基於摘要的證據限制"
@@ -9282,7 +9282,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "在這項先導性、隨機、開放標籤的單中心劑量尋找試驗中，4-17歲的兒童和青少年（有發作性偏頭痛）被隨機分配到「高劑量」或「低劑量」的褪黑激素組（<40公斤：4毫克對1毫克；≥40公斤：8毫克對2毫克）。主要結果測量是在0時和2小時之間的平均疼痛分數變化。次要結果包括2小時的疼痛緩解和無痛率。",
+      "methods": "在這項先導性、隨機、開放標籤的單中心劑量尋找試驗中，4-17歲的兒童和青少年（有發作性偏頭痛）被隨機分配到「高劑量」或「低劑量」的 melatonin 組（<40公斤：4毫克對1毫克；≥40公斤：8毫克對2毫克）。主要結果測量是在0時和2小時之間的平均疼痛分數變化。次要結果包括2小時的疼痛緩解和無痛率。",
       "inclusion_criteria": [
         "年齡在4至17歲之間的兒童和青少年",
         "診斷為發作性偏頭痛"
@@ -9292,7 +9292,7 @@
       ],
       "number_of_inclusion": "84 participants (n = 42 per group)",
       "participants_feature": "參與者為年齡4至17歲、平均年齡11.8歲的兒童與青少年，55%為女性。平均每月頭痛天數為5.6天。",
-      "conclusion": "作為兒童偏頭痛的急性治療，低劑量和高劑量的褪黑激素均與疼痛減輕相關；然而，研究的退選率較高。較高劑量和治療後小睡預測了更大的益處。",
+      "conclusion": "作為兒童偏頭痛的急性治療，低劑量和高劑量的 melatonin 均與疼痛減輕相關；然而，研究的退選率較高。較高劑量和治療後小睡預測了更大的益處。",
       "pitfalls_and_limitations": [
         "高退選率可能影響結果的可靠性",
         "樣本量較小，限制了結果的普遍性"
@@ -9651,7 +9651,7 @@
       "study_design": "Clinical Trial"
     },
     "structured_summary": {
-      "methods": "這是一項開放標籤、多劑量的試點安全研究，旨在調查向耳神經節（OG）注射肉毒桿菌毒素A（BTA）的安全性，並收集療效數據。研究在挪威的聖奧拉夫大學醫院進行，共招募了10名慢性叢集性頭痛患者，並將OG作為注射目標，分別使用12.5 IU或25 IU的BTA。主要結果指標為不良事件（AEs），主要次要結果為注射前後每週發作次數的變化。",
+      "methods": "這是一項開放標籤、多劑量的試點安全研究，旨在調查向耳神經節（OG）注射 botulinum toxin type A（BTA）的安全性，並收集療效數據。研究在挪威的聖奧拉夫大學醫院進行，共招募了10名慢性叢集性頭痛患者，並將OG作為注射目標，分別使用12.5 IU或25 IU的BTA。主要結果指標為不良事件（AEs），主要次要結果為注射前後每週發作次數的變化。",
       "inclusion_criteria": [
         "10名慢性叢集性頭痛患者"
       ],
@@ -9712,7 +9712,7 @@
       ],
       "number_of_inclusion": "N = 30 (第一階段)；N = 1938 (ACHIEVE I和II試驗)",
       "participants_feature": "第一階段研究納入健康參與者。ACHIEVE I與II第三階段試驗納入有偏頭痛（可有或無先兆）病史的成年人。年齡與性別分布：Not reported.",
-      "conclusion": "雖然在與蘇馬曲坦共同給藥時，ubrogepant的藥物動力學參數有輕微變化，但這些變化預計對臨床意義影響不大，特別是因為在與ubrogepant共同給藥時，蘇馬曲坦的曲線下面積和最大血漿濃度未見變化。ubrogepant與蘇馬曲坦的共同給藥在健康參與者中耐受良好，而在第三階段試驗中，ubrogepant與三氟氯噴的共同給藥在偏頭痛參與者中也耐受良好。所有試驗中未發現新的安全性問題。",
+      "conclusion": "雖然在與 sumatriptan 共同給藥時，ubrogepant的藥物動力學參數有輕微變化，但這些變化預計對臨床意義影響不大，特別是因為在與ubrogepant共同給藥時，sumatriptan 的曲線下面積和最大血漿濃度未見變化。ubrogepant與 sumatriptan 的共同給藥在健康參與者中耐受良好，而在第三階段試驗中，ubrogepant與三氟氯噴的共同給藥在偏頭痛參與者中也耐受良好。所有試驗中未發現新的安全性問題。",
       "pitfalls_and_limitations": [
         "未報告的排除標準",
         "僅基於摘要的證據限制"
@@ -9965,7 +9965,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "隨機對照試驗，使用皮下注射的蘇馬曲坦治療由西洛他唑引起的偏頭痛，並在兩個不同的研究日進行。",
+      "methods": "隨機對照試驗，使用皮下注射的 sumatriptan 治療由西洛他唑引起的偏頭痛，並在兩個不同的研究日進行。",
       "inclusion_criteria": [
         "偏頭痛患者，無先兆"
       ],
@@ -9974,9 +9974,9 @@
       ],
       "number_of_inclusion": "30 patients",
       "participants_feature": "納入條件為無先兆偏頭痛患者。年齡與性別分布：Not reported。",
-      "conclusion": "皮下注射的蘇馬曲坦能減少由西洛他唑引起的偏頭痛。西洛他唑模型可能作為測試新型抗偏頭痛藥物潛力的工具。",
+      "conclusion": "皮下注射的 sumatriptan 能減少由西洛他唑引起的偏頭痛。西洛他唑模型可能作為測試新型抗偏頭痛藥物潛力的工具。",
       "pitfalls_and_limitations": [
-        "所有患者在兩個研究日均經歷頭痛，且頭痛在蘇馬曲坦日和安慰劑日的強度差異顯著。"
+        "所有患者在兩個研究日均經歷頭痛，且頭痛在 sumatriptan 日和安慰劑日的強度差異顯著。"
       ]
     }
   },
@@ -10405,7 +10405,7 @@
       "study_design": "Clinical Trial, Phase II"
     },
     "structured_summary": {
-      "methods": "這是一項單中心的第二階段臨床試驗，旨在評估阿米替林在輕度創傷性腦損傷（mTBI）後預防持續性頭痛的效果。藥物劑量從每日10毫克逐漸增加至50毫克。",
+      "methods": "這是一項單中心的第二階段臨床試驗，旨在評估 amitriptyline 在輕度創傷性腦損傷（mTBI）後預防持續性頭痛的效果。藥物劑量從每日10毫克逐漸增加至50毫克。",
       "inclusion_criteria": [
         "Not reported"
       ],
@@ -10414,7 +10414,7 @@
       ],
       "number_of_inclusion": "50 participants enrolled, 33 completed the 90-day assessment and were included in the final analysis.",
       "participants_feature": "納入條件為輕度創傷性腦損傷（mTBI）患者。年齡分布：未服藥者平均年齡為32.7歲，服藥依從性低於80%者為33.4歲，依從者為42.3歲。性別分布：Not reported。",
-      "conclusion": "雖然頭痛是mTBI後最常見的症狀，但目前的證據不支持特定的治療。與我們之前的研究相比，頭痛頻率沒有顯著差異，但目前樣本的頭痛嚴重程度顯著較低（15% vs 36% 的疼痛評分為6或以上，P = .015）。由於招募和遵從性困難，我們的研究無法確定阿米替林作為頭痛預防的任何益處。mTBI人群的招募和保留挑戰提供了重要的教訓，未來在這一領域的研究需要確定改善招募、日記遵從性和藥物依從性的策略。",
+      "conclusion": "雖然頭痛是mTBI後最常見的症狀，但目前的證據不支持特定的治療。與我們之前的研究相比，頭痛頻率沒有顯著差異，但目前樣本的頭痛嚴重程度顯著較低（15% vs 36% 的疼痛評分為6或以上，P = .015）。由於招募和遵從性困難，我們的研究無法確定 amitriptyline 作為頭痛預防的任何益處。mTBI人群的招募和保留挑戰提供了重要的教訓，未來在這一領域的研究需要確定改善招募、日記遵從性和藥物依從性的策略。",
       "pitfalls_and_limitations": [
         "Challenges with recruitment and retention in the mTBI population were instructive."
       ]
@@ -10689,7 +10689,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "我們在伊朗德黑蘭的兒童醫療中心和西納醫院進行了一項隨機雙盲安慰劑對照試驗。符合條件的參與者通過互動網絡響應系統以1:1:1的比例隨機分配接受氟桂利嗪、鈉丙戊酸或安慰劑。主要終點是從基線到試驗最後4週的偏頭痛發作頻率和強度的平均變化。次要終點是每種藥物在預防偏頭痛方面的療效。若在雙盲階段中，藥物使偏頭痛頻率減少超過50%，則認為該藥物有效。安全性終點是由兒童或其父母報告的不良反應。",
+      "methods": "我們在伊朗德黑蘭的兒童醫療中心和西納醫院進行了一項隨機雙盲安慰劑對照試驗。符合條件的參與者通過互動網絡響應系統以1:1:1的比例隨機分配接受 flunarizine、鈉 valproic acid 或安慰劑。主要終點是從基線到試驗最後4週的偏頭痛發作頻率和強度的平均變化。次要終點是每種藥物在預防偏頭痛方面的療效。若在雙盲階段中，藥物使偏頭痛頻率減少超過50%，則認為該藥物有效。安全性終點是由兒童或其父母報告的不良反應。",
       "inclusion_criteria": [
         "Not reported"
       ],
@@ -10698,7 +10698,7 @@
       ],
       "number_of_inclusion": "158 children",
       "participants_feature": "納入條件為兒童及青少年偏頭痛患者。年齡與性別分布：Not reported.",
-      "conclusion": "氟桂利嗪和鈉丙戊酸在兒童和青少年的偏頭痛預防中可能是有用的。",
+      "conclusion": "flunarizine 和鈉 valproic acid 在兒童和青少年的偏頭痛預防中可能是有用的。",
       "pitfalls_and_limitations": [
         "Not reported"
       ]
@@ -11134,7 +11134,7 @@
       "study_design": "Clinical Trial"
     },
     "structured_summary": {
-      "methods": "在一項前瞻性、開放標籤的臨床試驗中，對10名有難治性經典三叉神經痛（TN）的患者進行了25國際單位（IU）的肉毒桿菌毒素A（BTA）注射，目標是顱面神經節（SPG）。所有患者均在挪威特隆赫姆的聖奧拉夫大學醫院以門診方式招募和治療。",
+      "methods": "在一項前瞻性、開放標籤的臨床試驗中，對10名有難治性經典三叉神經痛（TN）的患者進行了25國際單位（IU）的 botulinum toxin type A（BTA）注射，目標是顱面神經節（SPG）。所有患者均在挪威特隆赫姆的聖奧拉夫大學醫院以門診方式招募和治療。",
       "inclusion_criteria": [
         "Not reported"
       ],
@@ -11695,7 +11695,7 @@
       "study_design": "Comparative Study; Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "COMPASS研究（NCT01667679）是一項多次攻擊交叉研究，將AVP-825（22毫克的低劑量舒馬普坦粉末的呼吸驅動型鼻用給藥系統）與100毫克口服舒馬普坦片劑在急性偏頭痛治療中進行比較。參與者年齡在18至65歲之間，符合ICHD-2的偏頭痛標準（有或無先兆），並在篩選前有偏頭痛病史≥1年。參與者被指示用每種治療方法治療最多5次偏頭痛攻擊，並在每次攻擊的給藥前和給藥後10、15、30、45、60、90和120分鐘記錄偏頭痛疼痛強度和殘疾數據。我們使用位置尺度混合效應模型（LSMEMs）探索AVP-825（22毫克）與口服舒馬普坦（100毫克）治療後多次攻擊的偏頭痛疼痛強度和偏頭痛相關殘疾的平均水平和個體內變異性（WPV；一致性的衡量指標）。LSMEMs控制了給藥前的疼痛/殘疾、人口統計學、治療序列和治療期間。",
+      "methods": "COMPASS研究（NCT01667679）是一項多次攻擊交叉研究，將AVP-825（22毫克的低劑量 sumatriptan 粉末的呼吸驅動型鼻用給藥系統）與100毫克口服 sumatriptan 片劑在急性偏頭痛治療中進行比較。參與者年齡在18至65歲之間，符合ICHD-2的偏頭痛標準（有或無先兆），並在篩選前有偏頭痛病史≥1年。參與者被指示用每種治療方法治療最多5次偏頭痛攻擊，並在每次攻擊的給藥前和給藥後10、15、30、45、60、90和120分鐘記錄偏頭痛疼痛強度和殘疾數據。我們使用位置尺度混合效應模型（LSMEMs）探索AVP-825（22毫克）與口服 sumatriptan（100毫克）治療後多次攻擊的偏頭痛疼痛強度和偏頭痛相關殘疾的平均水平和個體內變異性（WPV；一致性的衡量指標）。LSMEMs控制了給藥前的疼痛/殘疾、人口統計學、治療序列和治療期間。",
       "inclusion_criteria": [
         "年齡在18至65歲之間",
         "符合ICHD-2的偏頭痛標準（有或無先兆）",
@@ -11706,7 +11706,7 @@
       ],
       "number_of_inclusion": "259 patients treated an average of 6.8 attacks each during the course of the study.",
       "participants_feature": "參與者年齡平均為40歲，84.6%為女性。納入條件為年齡18至65歲，符合ICHD-2偏頭痛（有無先兆）診斷，且偏頭痛病史至少1年。",
-      "conclusion": "LSMEMs顯示，使用AVP-825的治療與從給藥後10至90分鐘的較低平均偏頭痛疼痛強度和殘疾相關，並且在給藥後45至120分鐘的多次偏頭痛攻擊中具有更大的個體內一致性（WPV減少），與口服舒馬普坦相比。這些發現可能反映了使用AVP-825時舒馬普坦的更快速和一致的吸收。在前15分鐘內AVP-825的WPV增加可能反映了與口服舒馬普坦相比，該設備的治療效果更早出現。LSMEMs顯示作為評估和比較偏頭痛試驗中治療反應一致性的新方法的潛力。",
+      "conclusion": "LSMEMs顯示，使用AVP-825的治療與從給藥後10至90分鐘的較低平均偏頭痛疼痛強度和殘疾相關，並且在給藥後45至120分鐘的多次偏頭痛攻擊中具有更大的個體內一致性（WPV減少），與口服 sumatriptan 相比。這些發現可能反映了使用AVP-825時 sumatriptan 的更快速和一致的吸收。在前15分鐘內AVP-825的WPV增加可能反映了與口服 sumatriptan 相比，該設備的治療效果更早出現。LSMEMs顯示作為評估和比較偏頭痛試驗中治療反應一致性的新方法的潛力。",
       "pitfalls_and_limitations": [
         "Not reported"
       ]
@@ -11722,7 +11722,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "這是一項雙盲、安慰劑對照的隨機臨床試驗，評估肉毒桿菌毒素A（BTA）作為附加療法是否能增強急性戒斷的療效。參與者在荷蘭的一所單一學術醫院中招募，從2012年12月到2015年2月進行招募，隨訪至2016年1月。所有參與者被指示在門診環境中急性戒斷所有藥物為期12週。此外，他們被隨機分配（1:1）接受31次BTA注射（155單位）或安慰劑（生理鹽水）；為了防止揭盲，安慰劑組的參與者在額頭接受低劑量的BTA（總共17.5單位）注射，並在額頭以外的區域接受生理鹽水注射。",
+      "methods": "這是一項雙盲、安慰劑對照的隨機臨床試驗，評估 botulinum toxin type A（BTA）作為附加療法是否能增強急性戒斷的療效。參與者在荷蘭的一所單一學術醫院中招募，從2012年12月到2015年2月進行招募，隨訪至2016年1月。所有參與者被指示在門診環境中急性戒斷所有藥物為期12週。此外，他們被隨機分配（1:1）接受31次BTA注射（155單位）或安慰劑（生理鹽水）；為了防止揭盲，安慰劑組的參與者在額頭接受低劑量的BTA（總共17.5單位）注射，並在額頭以外的區域接受生理鹽水注射。",
       "inclusion_criteria": [
         "年齡在18至65歲之間",
         "被診斷為慢性偏頭痛",
@@ -12694,7 +12694,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "這是一項在兩個城市急診部進行的隨機臨床試驗。急性偏頭痛患者在接受10毫克靜脈注射美克洛普拉米德後，報告持續中度或重度頭痛至少1小時，隨機分配接受6毫升0.5%布比卡因的雙側大後頭神經阻滯或1毫升0.5%布比卡因的雙側皮內頭皮注射。主要結果是在注射後30分鐘的完全頭痛自由。重要的次要結果是持續的頭痛緩解，定義為在急診部達到輕度或無頭痛，並在不使用任何額外頭痛藥物的情況下維持輕度或無頭痛48小時。",
+      "methods": "這是一項在兩個城市急診部進行的隨機臨床試驗。急性偏頭痛患者在接受10毫克靜脈注射美克洛普拉米德後，報告持續中度或重度頭痛至少1小時，隨機分配接受6毫升0.5%bupivacaine 的雙側大後頭神經阻滯或1毫升0.5%bupivacaine 的雙側皮內頭皮注射。主要結果是在注射後30分鐘的完全頭痛自由。重要的次要結果是持續的頭痛緩解，定義為在急診部達到輕度或無頭痛，並在不使用任何額外頭痛藥物的情況下維持輕度或無頭痛48小時。",
       "inclusion_criteria": [
         "急性偏頭痛患者",
         "在接受靜脈注射美克洛普拉米德後，報告持續中度或重度頭痛至少1小時"
@@ -13134,7 +13134,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "進行了一項雙盲安慰劑對照隨機臨床試驗，在一家綜合醫院的急診室進行。參與者是在偏頭痛發作時尋求醫療幫助的患者。僅納入有發作性偏頭痛（每月一至六次偏頭痛發作）的成年人，無論是否伴隨先兆。六十名參與者被隨機分為兩組，分別接受400毫克的生薑提取物（5%有效成分）或安慰劑（纖維素），並額外接受100毫克的酮洛芬靜脈注射以治療偏頭痛發作。患者在用藥前、0.5小時、1小時、1.5小時和2小時後填寫頭痛日記，記錄疼痛嚴重程度、功能狀態、偏頭痛症狀和治療滿意度。",
+      "methods": "進行了一項雙盲安慰劑對照隨機臨床試驗，在一家綜合醫院的急診室進行。參與者是在偏頭痛發作時尋求醫療幫助的患者。僅納入有發作性偏頭痛（每月一至六次偏頭痛發作）的成年人，無論是否伴隨先兆。六十名參與者被隨機分為兩組，分別接受400毫克的生薑提取物（5%有效成分）或安慰劑（纖維素），並額外接受100毫克的 ketoprofen 靜脈注射以治療偏頭痛發作。患者在用藥前、0.5小時、1小時、1.5小時和2小時後填寫頭痛日記，記錄疼痛嚴重程度、功能狀態、偏頭痛症狀和治療滿意度。",
       "inclusion_criteria": [
         "成年人",
         "有發作性偏頭痛（每月一至六次偏頭痛發作）",
@@ -13585,7 +13585,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "本研究為隨機對照試驗，檢查美托洛爾對三叉神經疼痛處理的神經效應。所有參與者在三叉神經疼痛期間接受功能性磁共振成像(fMRI)檢查，健康受試者參加了安慰劑對照、隨機和雙盲研究，接受單劑量的美托洛爾和安慰劑。患者在開始預防性藥物治療前進行基線掃描，並在3個月後接受美托洛爾治療時進行掃描。",
+      "methods": "本研究為隨機對照試驗，檢查 metoprolol 對三叉神經疼痛處理的神經效應。所有參與者在三叉神經疼痛期間接受功能性磁共振成像(fMRI)檢查，健康受試者參加了安慰劑對照、隨機和雙盲研究，接受單劑量的 metoprolol 和安慰劑。患者在開始預防性藥物治療前進行基線掃描，並在3個月後接受 metoprolol 治療時進行掃描。",
       "inclusion_criteria": [
         "19名偏頭痛患者",
         "26名健康對照者"
@@ -13595,9 +13595,9 @@
       ],
       "number_of_inclusion": "偏頭痛患者 19 名；健康對照 26 名。總人數：Not reported。",
       "participants_feature": "本研究納入19名偏頭痛患者與26名健康對照者。年齡與性別分布：Not reported。",
-      "conclusion": "未觀察到美托洛爾對三叉神經疼痛處理的顯著影響，這表明美托洛爾可能具有外周效應。探索性分析顯示，在兩組中，美托洛爾下下丘腦活動略有增加。考慮到下丘腦在偏頭痛發作生成中的新興角色，這些數據需要進一步檢查。",
+      "conclusion": "未觀察到 metoprolol 對三叉神經疼痛處理的顯著影響，這表明 metoprolol 可能具有外周效應。探索性分析顯示，在兩組中，metoprolol 下下丘腦活動略有增加。考慮到下丘腦在偏頭痛發作生成中的新興角色，這些數據需要進一步檢查。",
       "pitfalls_and_limitations": [
-        "未能顯示美托洛爾對三叉神經疼痛處理的顯著影響。",
+        "未能顯示 metoprolol 對三叉神經疼痛處理的顯著影響。",
         "功能成像未顯示兩組在痛覺處理上的顯著差異。"
       ]
     }
@@ -13790,7 +13790,7 @@
       "study_design": "Comparative Study; Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "這項研究在紐約市的兩個急診部進行。符合國際偏頭痛標準的患者如果在前一個月內未使用過鴉片類藥物，則有資格參加。臨床醫生、參與者、研究人員和研究人員對治療進行了盲法。患者以4人為一組隨機分配。參與者接受1毫克的氫嗎啡酮或10毫克的氯丙嗪加25毫克的苯海拉明。苯海拉明的給藥是為了防止靜脈注射氯丙嗪的常見副作用——靜坐不能。主要結果是持續的頭痛緩解，定義為在給藥後2小時內達到輕微或無頭痛水平，並在48小時內保持該水平而無需救援藥物。計劃在120名患者的48小時數據可用後進行中期分析。",
+      "methods": "這項研究在紐約市的兩個急診部進行。符合國際偏頭痛標準的患者如果在前一個月內未使用過鴉片類藥物，則有資格參加。臨床醫生、參與者、研究人員和研究人員對治療進行了盲法。患者以4人為一組隨機分配。參與者接受1毫克的氫嗎啡酮或10毫克的 chlorpromazine 加25毫克的苯海拉明。苯海拉明的給藥是為了防止靜脈注射 chlorpromazine 的常見副作用——靜坐不能。主要結果是持續的頭痛緩解，定義為在給藥後2小時內達到輕微或無頭痛水平，並在48小時內保持該水平而無需救援藥物。計劃在120名患者的48小時數據可用後進行中期分析。",
       "inclusion_criteria": [
         "符合國際偏頭痛標準的患者",
         "在前一個月內未使用過鴉片類藥物"
@@ -13800,7 +13800,7 @@
       ],
       "number_of_inclusion": "127 patients enrolled",
       "participants_feature": "納入條件為符合國際偏頭痛標準的患者，且過去一個月內未使用過鴉片類藥物。年齡與性別分布：Not reported.",
-      "conclusion": "靜脈注射氫嗎啡酮對於急性偏頭痛的治療效果顯著低於靜脈注射氯丙嗪，應該不作為一線療法使用。這項研究提供了I級證據，表明對於急診部的偏頭痛患者，靜脈注射氯丙嗪加苯海拉明優於靜脈注射氫嗎啡酮。",
+      "conclusion": "靜脈注射氫嗎啡酮對於急性偏頭痛的治療效果顯著低於靜脈注射 chlorpromazine，應該不作為一線療法使用。這項研究提供了I級證據，表明對於急診部的偏頭痛患者，靜脈注射 chlorpromazine 加苯海拉明優於靜脈注射氫嗎啡酮。",
       "pitfalls_and_limitations": [
         "研究在127名患者入組後被數據監測委員會停止。"
       ]
@@ -13895,7 +13895,7 @@
       "study_design": "Comparative Study; Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "本研究使用來自COMPASS研究（NCT01667679，clinicaltrials.gov）的數據，這是一項雙盲、雙假設、主動比較、交叉研究，針對診斷為偏頭痛的人群。參與者在發作後1小時內治療最多五次符合條件的偏頭痛發作，使用AVP-825加安慰劑片或100 mg口服蘇馬曲坦片加安慰劑給藥系統，並在兩個12週治療期的第一期中進行治療，然後在第二期中切換治療序列以治療最多五次發作。患者在給藥前（給藥前）以及在10、15、30、45、60、90和120分鐘時記錄偏頭痛疼痛強度和偏頭痛相關殘疾。三層次序數多層次模型考慮了獨特的數據結構（重複測量嵌套在每位患者的發作中），並測試了治療在給藥後前2小時內的偏頭痛疼痛和偏頭痛相關殘疾的差異。",
+      "methods": "本研究使用來自COMPASS研究（NCT01667679，clinicaltrials.gov）的數據，這是一項雙盲、雙假設、主動比較、交叉研究，針對診斷為偏頭痛的人群。參與者在發作後1小時內治療最多五次符合條件的偏頭痛發作，使用AVP-825加安慰劑片或100 mg口服 sumatriptan 片加安慰劑給藥系統，並在兩個12週治療期的第一期中進行治療，然後在第二期中切換治療序列以治療最多五次發作。患者在給藥前（給藥前）以及在10、15、30、45、60、90和120分鐘時記錄偏頭痛疼痛強度和偏頭痛相關殘疾。三層次序數多層次模型考慮了獨特的數據結構（重複測量嵌套在每位患者的發作中），並測試了治療在給藥後前2小時內的偏頭痛疼痛和偏頭痛相關殘疾的差異。",
       "inclusion_criteria": [
         "Not reported"
       ],
@@ -13904,7 +13904,7 @@
       ],
       "number_of_inclusion": "259 participants (mean age 40.0 years, 84.6% female, 78.4% white)",
       "participants_feature": "參與者為診斷為偏頭痛的患者，平均年齡40.0歲，84.6%為女性，78.4%為白人。",
-      "conclusion": "與100 mg口服蘇馬曲坦相比，使用AVP-825的治療與偏頭痛疼痛強度和偏頭痛相關殘疾的減少速度更快相關，從給藥後10分鐘開始，持續到前30分鐘的偏頭痛疼痛強度和前45分鐘的偏頭痛相關殘疾，導致整體疼痛強度和殘疾在治療後的前2小時內持續降低。偏頭痛疼痛強度和殘疾在不同受試者之間以及在每次發作中均有顯著變化。",
+      "conclusion": "與100 mg口服 sumatriptan 相比，使用AVP-825的治療與偏頭痛疼痛強度和偏頭痛相關殘疾的減少速度更快相關，從給藥後10分鐘開始，持續到前30分鐘的偏頭痛疼痛強度和前45分鐘的偏頭痛相關殘疾，導致整體疼痛強度和殘疾在治療後的前2小時內持續降低。偏頭痛疼痛強度和殘疾在不同受試者之間以及在每次發作中均有顯著變化。",
       "pitfalls_and_limitations": [
         "Reported limitations and clearly labeled limitations of abstract-only evidence; distinguish these from author-reported limitations."
       ]
@@ -14201,7 +14201,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "這項隨機對照試驗評估了以家庭為基礎的褪黑激素與安慰劑在青少年偏頭痛預防中的可行性。",
+      "methods": "這項隨機對照試驗評估了以家庭為基礎的 melatonin 與安慰劑在青少年偏頭痛預防中的可行性。",
       "inclusion_criteria": [
         "Not reported"
       ],
@@ -14210,7 +14210,7 @@
       ],
       "number_of_inclusion": "Not reported",
       "participants_feature": "納入條件為青少年偏頭痛患者。年齡與性別分布：Not reported.",
-      "conclusion": "這項研究評估了家庭為基礎的試驗在青少年偏頭痛預防中的可行性，使用褪黑激素與安慰劑進行比較。",
+      "conclusion": "這項研究評估了家庭為基礎的試驗在青少年偏頭痛預防中的可行性，使用 melatonin 與安慰劑進行比較。",
       "pitfalls_and_limitations": [
         "Not reported"
       ]
@@ -14226,7 +14226,7 @@
       "study_design": "Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "我們進行了一項先導性、隨機、單盲、安慰劑對照試驗。對於對3個月預防治療無反應的藥物過度使用頭痛（MOH）患者，進行住院戒斷治療。過度使用的藥物被突然停止，並每日給予500毫克靜脈注射甲基潑尼松龍（A）或4克靜脈注射對乙醯氨基酚（B）或靜脈注射安慰劑（C），持續5天。患者在1個月和3個月時進行監測。",
+      "methods": "我們進行了一項先導性、隨機、單盲、安慰劑對照試驗。對於對3個月預防治療無反應的藥物過度使用頭痛（MOH）患者，進行住院戒斷治療。過度使用的藥物被突然停止，並每日給予500毫克靜脈注射 methylprednisolone（A）或4克靜脈注射 acetaminophen（B）或靜脈注射安慰劑（C），持續5天。患者在1個月和3個月時進行監測。",
       "inclusion_criteria": [
         "MOH患者",
         "對3個月預防治療無反應"
@@ -14236,7 +14236,7 @@
       ],
       "number_of_inclusion": "Eighty three consecutive MOH patients were enrolled; Fifty seven patients completed the study protocol; Nineteen patients were randomized to each group.",
       "participants_feature": "納入條件為藥物過度使用頭痛（MOH）患者，且對3個月預防治療無反應。年齡與性別分布：Not reported。",
-      "conclusion": "這項研究表明，在一群重度MOH患者中，無論使用何種治療，戒斷頭痛在戒斷的前5天顯著減少。甲基潑尼松龍和對乙醯氨基酚在排毒計劃結束時並不優於安慰劑。",
+      "conclusion": "這項研究表明，在一群重度MOH患者中，無論使用何種治療，戒斷頭痛在戒斷的前5天顯著減少。methylprednisolone 和 acetaminophen 在排毒計劃結束時並不優於安慰劑。",
       "pitfalls_and_limitations": [
         "本研究的樣本量較小，僅為先導性研究。",
         "缺乏對戒斷程序的共識。"
@@ -14253,7 +14253,7 @@
       "study_design": "Clinical Trial, Phase III; Comparative Study; Multicenter Study; Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "COMPASS是一項隨機、多中心、雙盲、交叉、多攻擊的比較療效研究，包含兩個12週的雙盲期。每位患者每月有2-8次偏頭痛攻擊，隨機分配1:1至AVP-825（22 mg）加口服安慰劑或相同的安慰劑給藥系統加100 mg口服蘇馬曲坦，第一期後患者交換治療。患者在攻擊開始後1小時內治療最多5次符合條件的偏頭痛，即使攻擊強度輕微。",
+      "methods": "COMPASS是一項隨機、多中心、雙盲、交叉、多攻擊的比較療效研究，包含兩個12週的雙盲期。每位患者每月有2-8次偏頭痛攻擊，隨機分配1:1至AVP-825（22 mg）加口服安慰劑或相同的安慰劑給藥系統加100 mg口服 sumatriptan，第一期後患者交換治療。患者在攻擊開始後1小時內治療最多5次符合條件的偏頭痛，即使攻擊強度輕微。",
       "inclusion_criteria": [
         "Patients with 2-8 migraine attacks/month"
       ],
@@ -14262,7 +14262,7 @@
       ],
       "number_of_inclusion": "185 patients completed both treatment periods, yielding 1,531 migraine attacks which were treated and assessed (765 AVP-825, 766 oral sumatriptan)",
       "participants_feature": "納入條件為診斷偏頭痛且每月有2至8次偏頭痛發作的患者。年齡與性別分布：Not reported.",
-      "conclusion": "這些COMPASS研究的結果進一步證明，使用AVP-825治療提供了比口服蘇馬曲坦更早的起效和更一致的疼痛及偏頭痛相關症狀改善，突顯了這種新批准的低劑量蘇馬曲坦粉末的鼻用給藥系統的臨床優勢。",
+      "conclusion": "這些COMPASS研究的結果進一步證明，使用AVP-825治療提供了比口服 sumatriptan 更早的起效和更一致的疼痛及偏頭痛相關症狀改善，突顯了這種新批准的低劑量 sumatriptan 粉末的鼻用給藥系統的臨床優勢。",
       "pitfalls_and_limitations": [
         "Local TEAEs of abnormal taste and nasal discomfort were more common following AVP-825 treatment."
       ]
@@ -14522,7 +14522,7 @@
       "study_design": "Comparative Study; Randomized Controlled Trial"
     },
     "structured_summary": {
-      "methods": "這項隨機、雙盲、交叉研究比較了3毫克皮下（SC）蘇馬曲坦（DFN-11）與6毫克SC蘇馬曲坦在20名快速升高的偏頭痛發作成人中的療效和耐受性。符合條件的受試者被隨機分配（1:1）以DFN-11和匹配的安慰劑自動注射器連續治療1次發作，或連續使用2個DFN-11自動注射器，第二次發作則使用替代劑量（3毫克或6毫克）。",
+      "methods": "這項隨機、雙盲、交叉研究比較了3毫克皮下（SC）sumatriptan（DFN-11）與6毫克SC sumatriptan 在20名快速升高的偏頭痛發作成人中的療效和耐受性。符合條件的受試者被隨機分配（1:1）以DFN-11和匹配的安慰劑自動注射器連續治療1次發作，或連續使用2個DFN-11自動注射器，第二次發作則使用替代劑量（3毫克或6毫克）。",
       "inclusion_criteria": [
         "20名成人",
         "快速升高的偏頭痛發作"
@@ -14532,7 +14532,7 @@
       ],
       "number_of_inclusion": "20 adults",
       "participants_feature": "納入條件為成人且有快速升高的偏頭痛發作。年齡與性別分布：Not reported.",
-      "conclusion": "3毫克SC蘇馬曲坦的DFN-11在緩解偏頭痛疼痛和相關症狀方面與6毫克SC蘇馬曲坦相當。兩種研究藥物的耐受性相似；DFN-11治療與6毫克劑量相比，與較少的三叉神經痛感相關。DFN-11的3毫克劑量可能是高劑量自動注射器的臨床有用替代品。",
+      "conclusion": "3毫克SC sumatriptan 的DFN-11在緩解偏頭痛疼痛和相關症狀方面與6毫克SC sumatriptan 相當。兩種研究藥物的耐受性相似；DFN-11治療與6毫克劑量相比，與較少的三叉神經痛感相關。DFN-11的3毫克劑量可能是高劑量自動注射器的臨床有用替代品。",
       "pitfalls_and_limitations": [
         "作者報告的限制未在摘要中詳細說明。"
       ]

@@ -42,7 +42,7 @@ window.DigestEvidence = (() => {
 
   function fields(entries) {
     const list = node("dl", "evidence-fields");
-    for (const [label, content] of entries) {
+    for (const [label, content, hint] of entries) {
       const field = node("div");
       const value = node("dd");
       if (Array.isArray(content)) {
@@ -52,7 +52,9 @@ window.DigestEvidence = (() => {
       } else {
         value.textContent = content;
       }
-      field.append(node("dt", "", label), value);
+      field.append(node("dt", "", label));
+      if (hint) value.append(node("p", "overview-note", hint));
+      field.append(value);
       list.append(field);
     }
     return list;

@@ -1,19 +1,20 @@
 "use strict";
 // Version the schema validator in both the reader and worker so HTTP caches
 // cannot combine the previous validator with the new JSON schema.
-importScripts("./assets/guidelines.js?v=14", "./assets/clinical-library.js");
+importScripts("./assets/guidelines.js?v=14", "./assets/clinical-library.js", "./assets/drug-info.js");
 
 // Scope-specific cache names keep different GitHub Pages project sites isolated.
 const PREFIX = `headache-digest:${self.registration.scope}:`;
-const CACHE = `${PREFIX}v18`;
+const CACHE = `${PREFIX}v19`;
 const SHELL = [
   "./",
   "./index.html",
   "./guidelines.html",
   "./assets/evidence.js",
+  "./assets/drug-info.js",
   "./assets/clinical-library.js",
   "./assets/styles.css",
-  "./assets/app.js?v=17",
+  "./assets/app.js?v=19",
   "./assets/paper-filters.js",
   "./assets/reading-library.js?v=15",
   "./assets/guidelines.js?v=14",
@@ -29,6 +30,8 @@ const METRICS_URL = new URL("./data/journal_metrics.json", self.registration.sco
 const SYNDROMES_URL = new URL("./data/headache_syndromes.json", self.registration.scope).href;
 const GUIDELINES_URL = new URL("./data/headache_guidelines.json", self.registration.scope).href;
 const CLINICAL_URL = new URL("./data/clinical_library.json", self.registration.scope).href;
+const DRUG_MOA_URL = new URL("./data/drug_mechanisms.json", self.registration.scope).href;
+const DRUG_ALIASES_URL = new URL("./data/drug_name_aliases.json", self.registration.scope).href;
 const SHELL_URLS = new Set(
   SHELL.map((path) => new URL(path, self.registration.scope).href),
 );
@@ -60,7 +63,7 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(event.request.url);
   // Fragment links share the cached document for their path.
   url.hash = "";
-  const isData = [DATA_URL, METRICS_URL, SYNDROMES_URL, GUIDELINES_URL, CLINICAL_URL].includes(url.href);
+  const isData = [DATA_URL, METRICS_URL, SYNDROMES_URL, GUIDELINES_URL, CLINICAL_URL, DRUG_MOA_URL, DRUG_ALIASES_URL].includes(url.href);
   if (!isData && !SHELL_URLS.has(url.href)) return;
   event.respondWith(
     (async () => {
@@ -73,6 +76,8 @@ self.addEventListener("fetch", (event) => {
           const payload = await response.clone().json();
           if (url.href === GUIDELINES_URL) self.DigestGuidelines.validate(payload);
           if (url.href === CLINICAL_URL) self.DigestClinicalLibrary.validate(payload);
+          if (url.href === DRUG_MOA_URL) self.DigestDrugInfo.validate(payload);
+          if (url.href === DRUG_ALIASES_URL) self.DigestDrugInfo.validateAliases(payload);
           if (url.href === DATA_URL ? !Array.isArray(payload)
               : url.href === METRICS_URL ? payload?.metric !== "Journal Impact Factor"
               : url.href === GUIDELINES_URL ? payload?.schema_version !== 2 || !Array.isArray(payload?.comparisons) || !Array.isArray(payload?.sources)

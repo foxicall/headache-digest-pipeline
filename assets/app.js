@@ -50,7 +50,7 @@ function recordMode(paper) {
   if (FALLBACK_NOTICES.has(paper.structured_summary.number_of_inclusion)) return "fallback";
   return "structured";
 }
-const { card: evidenceCard, bottomLine, fields: evidenceFields, sources: evidenceSources } = DigestEvidence;
+const { card: evidenceCard, bottomLine, fields: evidenceFields, appendMechanisms, sources: evidenceSources } = DigestEvidence;
 const byId = (id) => document.getElementById(id);
 const state = {
   papers: [],
@@ -374,24 +374,16 @@ function resetFilters() {
   render();
 }
 
-// Match named therapies in the title only. The live summary does not store a
-// mechanism, and a title mention is not a claim about the study intervention.
-const TARGET_LABELS = [
-  [/\berenumab\b/i, "CGRP 受體 · mAb"],
-  [/\b(fremanezumab|galcanezumab|eptinezumab)\b/i, "CGRP 配體 · mAb"],
-  [/\b(ubrogepant|rimegepant|atogepant|zavegepant)\b/i, "CGRP 受體拮抗劑 · Gepant"],
-  [/\blasmiditan\b/i, "5-HT1F 受體致效劑"],
-];
-
 function paperCard(paper) {
   const info = paper.article_metadata;
+  const displayTitle = DigestDrugInfo.normalize(info.title);
   const read = state.library.read.has(info.pmid_or_id);
   const saved = state.library.saved.has(info.pmid_or_id);
   const shell = element("article", "paper-shell" + (read ? " is-read" : ""));
   shell.dataset.pmid = info.pmid_or_id;
   const actions = element("div", "paper-actions");
   actions.setAttribute("role", "group");
-  actions.setAttribute("aria-label", "閱讀與收藏：" + info.title);
+  actions.setAttribute("aria-label", "閱讀與收藏：" + displayTitle);
   for (const [action, active, label, undo] of [
     ["read", read, "✓ 已閱讀", "標記已閱讀"],
     ["saved", saved, "★ 已收藏", "☆ 收藏"],
@@ -400,19 +392,21 @@ function paperCard(paper) {
     button.type = "button";
     button.dataset.mark = action;
     button.setAttribute("aria-pressed", String(active));
-    button.setAttribute("aria-label", (action === "read" ? "已閱讀：" : "收藏：") + info.title);
+    button.setAttribute("aria-label", (action === "read" ? "已閱讀：" : "收藏：") + displayTitle);
     button.title = action === "read" ? read ? "改為未閱讀" : "標記已閱讀" : saved ? "取消收藏" : "收藏此文獻摘要";
     button.addEventListener("click", () => changePaperMark(paper, action, button));
     actions.append(button);
   }
   const fallback = recordMode(paper) === "fallback";
   const summary = paper.structured_summary;
-  const target = TARGET_LABELS.filter(([pattern]) => pattern.test(info.title)).map(([, label]) => label).join("／");
+  // The title is a visible, conservative source for the named drugs.
+  const drugs = DigestDrugInfo.lookup(info.title);
+  const target = [...new Set(drugs.map(drug => drug.target || drug.name))].join("／");
   const { details, body } = evidenceCard({
-    title: info.title,
+    title: displayTitle,
     metadata: [canonicalJournal(info.source_society_or_journal), info.publication_date, info.study_design],
-    conclusion: fallback ? "PubMed 原始摘要 · 尚未擷取臨床結論" : bottomLine(summary.conclusion),
-    metrics: [["Target / MOA · 標題提及", target || "未辨識"], ["樣本數 N", fallback ? "未擷取" : summary.number_of_inclusion]],
+    conclusion: fallback ? "PubMed 原始摘要 · 尚未擷取臨床結論" : bottomLine(DigestDrugInfo.normalize(summary.conclusion)),
+    metrics: [["Target / MOA · 標題提及", target || "未辨識"], ["樣本數 N", fallback ? "未擷取" : DigestDrugInfo.normalize(summary.number_of_inclusion)]],
   });
   details.dataset.pmid = info.pmid_or_id;
   if (state.reading === "saved" && !state.papers.some(p => p.article_metadata.pmid_or_id === info.pmid_or_id)) {
@@ -420,17 +414,17 @@ function paperCard(paper) {
     body.append(element("p", "overview-note", `收藏摘要 · 儲存於 ${savedAt}（UTC）`));
   }
   body.append(actions);
-  if (fallback) {
-    body.append(evidenceFields([["PubMed 原始摘要", summary.methods]]));
-  } else {
-    body.append(evidenceFields(FIELDS.map(([key, label]) => [
-      label,
-      summary[key],
-      key === "participants_feature"
-        ? "查閱重點：研究地點（國家／地區）、參與者國籍、種族／族裔。僅依來源明載資訊呈現；未列項目請查閱原文。"
-        : undefined,
-    ])));
-  }
+  const fields = fallback
+    ? evidenceFields([["PubMed 原始摘要", summary.methods]])
+    : evidenceFields(FIELDS.map(([key, label]) => [
+        label,
+        Array.isArray(summary[key]) ? summary[key].map(DigestDrugInfo.normalize) : DigestDrugInfo.normalize(summary[key]),
+        key === "participants_feature"
+          ? "查閱重點：研究地點（國家／地區）、參與者國籍、種族／族裔。僅依來源明載資訊呈現；未列項目請查閱原文。"
+          : undefined,
+      ]));
+  appendMechanisms(fields, drugs, "依標題提及的藥名查對藥理來源。各藥在研究中的角色請以原文為準。");
+  body.append(fields);
   const pubmed = "https://pubmed.ncbi.nlm.nih.gov/" + encodeURIComponent(info.pmid_or_id) + "/";
   const links = [["PubMed ↗", pubmed]];
   if (info.doi !== "Not reported") links.push(["DOI ↗", "https://doi.org/" + encodeURI(info.doi)]);
@@ -445,7 +439,7 @@ function render({ preserveOpen = false } = {}) {
   if (!state.loaded) return;
   const open = new Set([...byId("paper-list").querySelectorAll(".evidence-card[open]")].map(card => card.dataset.pmid));
   renderReadingFilters();
-  const query = byId("search").value.trim().toLocaleLowerCase();
+  const query = DigestDrugInfo.normalize(byId("search").value.trim()).toLocaleLowerCase();
   const syndrome = byId("syndrome-filter").value;
   const study = byId("study-filter").value;
   const filtered = libraryPapers().filter(
@@ -457,14 +451,10 @@ function render({ preserveOpen = false } = {}) {
       (syndrome === "all" || state.facets.get(paper.article_metadata.pmid_or_id)?.syndromes.has(syndrome)) &&
       (study === "all" || state.facets.get(paper.article_metadata.pmid_or_id)?.studies.has(study)) &&
       (!query ||
-        [
+        DigestDrugInfo.normalize([
           ...Object.values(paper.article_metadata),
           ...Object.values(paper.structured_summary).flat(),
-        ]
-          .filter(Boolean)
-          .join(" ")
-          .toLocaleLowerCase()
-          .includes(query)),
+        ].join(" ")).toLocaleLowerCase().includes(query)),
   );
   const sorted = DigestLibrary.sortPapers(filtered, state.library.read, byId("sort").value);
   byId("paper-list").replaceChildren(
@@ -515,10 +505,11 @@ async function loadPapers() {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 20000);
   try {
-    const [response, metricsResponse] = await Promise.all(
-      ["./data/headache_papers.json", "./data/journal_metrics.json"].map((url) =>
-        fetch(url, { cache: "no-store", signal: controller.signal })),
-    );
+    const [response, metricsResponse] = await Promise.all([
+      fetch("./data/headache_papers.json", { cache: "no-store", signal: controller.signal }),
+      fetch("./data/journal_metrics.json", { cache: "no-store", signal: controller.signal }),
+      DigestDrugInfo.load(),
+    ]);
     if (!response.ok || !metricsResponse.ok)
       throw new Error("文獻或 JIF 資料暫時無法取得，請稍後重試。");
     state.policy = validateJournalPolicy(await metricsResponse.json());

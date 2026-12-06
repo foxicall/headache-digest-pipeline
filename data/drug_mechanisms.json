@@ -1,0 +1,1059 @@
+[
+  {
+    "name": "psilocybin",
+    "aliases": [
+      "賽洛西賓",
+      "赛洛西宾",
+      "賽洛西濱",
+      "赛洛西滨",
+      "西洛西賓",
+      "西洛西宾",
+      "裸蓋菇素",
+      "裸盖菇素",
+      "裸蓋菇鹼",
+      "裸盖菇碱",
+      "裸蓋菇精",
+      "裸盖菇精",
+      "迷幻蘑菇素"
+    ],
+    "target": "5-HT₂A 受體",
+    "mechanism": "Psilocybin 在體內轉化為活性代謝物 psilocin，作用於包括 5-HT₂A 在內的 serotonin 受體。人體 PET 研究顯示，短期主觀迷幻效應與 5-HT₂A 受體占有率相關。探索性叢集性頭痛試驗未確立其頭痛作用機轉。",
+    "sources": [
+      {
+        "label": "Madsen 等，人體 5-HT₂A 受體占有率研究",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30685771/"
+      },
+      {
+        "label": "Schindler 等，叢集性頭痛探索性試驗",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36416492/"
+      }
+    ]
+  },
+  {
+    "name": "erenumab",
+    "aliases": [
+      "Aimovig",
+      "依瑞奈尤單抗",
+      "依瑞奈尤单抗",
+      "伊瑞努單抗",
+      "伊瑞努单抗",
+      "依瑞努單抗",
+      "依瑞努单抗",
+      "艾瑞努單抗",
+      "艾瑞努单抗"
+    ],
+    "target": "CGRP 受體 · mAb",
+    "mechanism": "Erenumab 是結合 CGRP 受體的單株抗體，拮抗該受體的功能。",
+    "sources": [
+      {
+        "label": "DailyMed：AIMOVIG 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b998ed05-94b0-47fd-b28f-cddd1e128fd8"
+      }
+    ]
+  },
+  {
+    "name": "fremanezumab",
+    "aliases": [
+      "Ajovy",
+      "弗瑞曼珠單抗",
+      "弗瑞曼珠单抗",
+      "弗雷曼珠單抗",
+      "弗雷曼珠单抗",
+      "弗瑞曼單抗",
+      "弗瑞曼单抗"
+    ],
+    "target": "CGRP 配體 · mAb",
+    "mechanism": "Fremanezumab 是結合 CGRP 配體的單株抗體，阻止 CGRP 與其受體結合。",
+    "sources": [
+      {
+        "label": "DailyMed：AJOVY 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=98e344ea-5916-4947-b6f2-4a76ccc04b6b"
+      }
+    ]
+  },
+  {
+    "name": "galcanezumab",
+    "aliases": [
+      "Emgality",
+      "加卡奈珠單抗",
+      "加卡奈珠单抗",
+      "加卡奈單抗",
+      "加卡奈单抗",
+      "伽卡奈珠單抗",
+      "伽卡奈珠单抗"
+    ],
+    "target": "CGRP 配體 · mAb",
+    "mechanism": "Galcanezumab 是結合 CGRP 配體的單株抗體，阻止 CGRP 與其受體結合。",
+    "sources": [
+      {
+        "label": "DailyMed：EMGALITY 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33a147be-233a-40e8-a55e-e40936e28db0"
+      }
+    ]
+  },
+  {
+    "name": "eptinezumab",
+    "aliases": [
+      "Vyepti",
+      "依普奈珠單抗",
+      "依普奈珠单抗",
+      "依普奈單抗",
+      "依普奈单抗"
+    ],
+    "target": "CGRP 配體 · mAb",
+    "mechanism": "Eptinezumab 是結合 CGRP 配體的單株抗體，阻止 CGRP 與其受體結合。",
+    "sources": [
+      {
+        "label": "DailyMed：Vyepti 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=79065861-6aa5-4d1f-829f-3a6471286b36"
+      }
+    ]
+  },
+  {
+    "name": "rimegepant",
+    "aliases": [
+      "Nurtec",
+      "Nurtec ODT",
+      "Vydura",
+      "瑞美吉泮",
+      "瑞美吉潘",
+      "瑞米吉泮",
+      "瑞美吉帕",
+      "瑞美吉片"
+    ],
+    "target": "CGRP 受體 · gepant",
+    "mechanism": "Rimegepant 是小分子 CGRP 受體拮抗劑，可抑制 CGRP 訊號傳遞。",
+    "sources": [
+      {
+        "label": "DailyMed：NURTEC ODT 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=86ef19d2-d6dc-4ac1-a793-dc549cc6bb9b"
+      }
+    ]
+  },
+  {
+    "name": "ubrogepant",
+    "aliases": [
+      "Ubrelvy",
+      "烏布吉泮",
+      "乌布吉泮",
+      "烏布吉潘",
+      "乌布吉潘",
+      "烏布羅吉泮",
+      "乌布罗吉泮"
+    ],
+    "target": "CGRP 受體 · gepant",
+    "mechanism": "Ubrogepant 是小分子 CGRP 受體拮抗劑，可抑制 CGRP 訊號傳遞。",
+    "sources": [
+      {
+        "label": "DailyMed：UBRELVY 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=36106b14-d410-4faf-a361-2871de8198c3"
+      }
+    ]
+  },
+  {
+    "name": "atogepant",
+    "aliases": [
+      "Qulipta",
+      "Aquipta",
+      "阿托吉泮",
+      "阿托吉潘",
+      "阿托格潘",
+      "阿托吉帕",
+      "阿托戈潘",
+      "阿托格泮"
+    ],
+    "target": "CGRP 受體 · gepant",
+    "mechanism": "Atogepant 是小分子 CGRP 受體拮抗劑，可抑制 CGRP 訊號傳遞。",
+    "sources": [
+      {
+        "label": "DailyMed：Qulipta 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8c8ab8f4-32bd-497a-befa-70c8a51d8d52"
+      }
+    ]
+  },
+  {
+    "name": "zavegepant",
+    "aliases": [
+      "Zavzpret",
+      "扎維吉泮",
+      "扎维吉泮",
+      "扎維吉潘",
+      "扎维吉潘",
+      "扎維格潘"
+    ],
+    "target": "CGRP 受體 · gepant",
+    "mechanism": "Zavegepant 是小分子 CGRP 受體拮抗劑，可抑制 CGRP 訊號傳遞。",
+    "sources": [
+      {
+        "label": "DailyMed：ZAVZPRET 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1191475f-e999-49f4-a805-93ad08596b1b"
+      }
+    ]
+  },
+  {
+    "name": "lasmiditan",
+    "aliases": [
+      "Reyvow",
+      "拉米地坦",
+      "拉斯米地坦",
+      "拉米迪坦"
+    ],
+    "target": "5-HT₁F 受體",
+    "mechanism": "Lasmiditan 與 5-HT₁F 受體高度親和，推測透過促效作用治療偏頭痛。確切療效機轉仍未完全確立。",
+    "sources": [
+      {
+        "label": "DailyMed：Reyvow 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aea3358c-ff41-4490-9e6d-c7bf7b3de13f"
+      }
+    ]
+  },
+  {
+    "name": "sumatriptan",
+    "aliases": [
+      "Imitrex",
+      "Imigran",
+      "舒馬曲坦",
+      "舒马曲坦",
+      "舒馬普坦",
+      "舒马普坦",
+      "蘇馬曲坦",
+      "苏马曲坦",
+      "蘇馬普坦",
+      "苏马普坦",
+      "舒馬坦",
+      "舒马坦"
+    ],
+    "target": "5-HT₁B/₁D 受體",
+    "mechanism": "Sumatriptan 是 5-HT₁B/₁D 受體促效劑，推測透過作用於顱內血管及三叉神經感覺神經末梢，抑制神經胜肽釋放。",
+    "sources": [
+      {
+        "label": "DailyMed：IMITREX 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=584abe73-8290-4484-ff8e-5890831c095e"
+      }
+    ]
+  },
+  {
+    "name": "zolmitriptan",
+    "aliases": [
+      "Zomig",
+      "佐米曲坦",
+      "佐米普坦"
+    ],
+    "target": "5-HT₁B/₁D 受體",
+    "mechanism": "Zolmitriptan 是 5-HT₁B/₁D 受體促效劑，推測透過作用於顱內血管及三叉神經感覺神經末梢，抑制神經胜肽釋放。",
+    "sources": [
+      {
+        "label": "DailyMed：ZOMIG 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d977430-f494-415d-9daf-3c3163156249"
+      }
+    ]
+  },
+  {
+    "name": "rizatriptan",
+    "aliases": [
+      "Maxalt",
+      "利扎曲坦",
+      "利扎普坦",
+      "利紮曲坦"
+    ],
+    "target": "5-HT₁B/₁D 受體",
+    "mechanism": "Rizatriptan 是 5-HT₁B/₁D 受體促效劑，推測透過作用於顱內血管及三叉神經感覺神經末梢，抑制神經胜肽釋放。",
+    "sources": [
+      {
+        "label": "DailyMed：MAXALT 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=007b4644-e0e7-4863-9ae3-fe09676b3f5f"
+      }
+    ]
+  },
+  {
+    "name": "eletriptan",
+    "aliases": [
+      "Relpax",
+      "依來曲普坦",
+      "依来曲普坦",
+      "依來曲坦",
+      "依来曲坦",
+      "依來普坦",
+      "依来普坦"
+    ],
+    "target": "5-HT₁B/₁D 受體",
+    "mechanism": "Eletriptan 是 5-HT₁B/₁D 受體促效劑，推測透過作用於顱內血管及三叉神經感覺神經末梢，抑制神經胜肽釋放。",
+    "sources": [
+      {
+        "label": "DailyMed：Relpax 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a501dbd-3ea8-47e4-9fcb-07035b8c8c9e"
+      }
+    ]
+  },
+  {
+    "name": "naratriptan",
+    "aliases": [
+      "Amerge",
+      "Naramig",
+      "那拉曲坦",
+      "那拉普坦"
+    ],
+    "target": "5-HT₁B/₁D 受體",
+    "mechanism": "Naratriptan 是 5-HT₁B/₁D 受體促效劑，推測透過作用於顱內血管及三叉神經感覺神經末梢，抑制神經胜肽釋放。",
+    "sources": [
+      {
+        "label": "DailyMed：naratriptan 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=41c29652-32f8-48dc-9038-0e2195aa2084"
+      }
+    ]
+  },
+  {
+    "name": "almotriptan",
+    "aliases": [
+      "Axert",
+      "阿莫曲坦",
+      "阿莫普坦"
+    ],
+    "target": "5-HT₁B/₁D 受體",
+    "mechanism": "Almotriptan 是 5-HT₁B/₁D 受體促效劑，推測透過作用於顱內血管及三叉神經感覺神經末梢，抑制神經胜肽釋放。",
+    "sources": [
+      {
+        "label": "DailyMed：Almotriptan Malate 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=35617039-9f33-401b-bac3-8f85c65fa2c7"
+      }
+    ]
+  },
+  {
+    "name": "frovatriptan",
+    "aliases": [
+      "Frova",
+      "夫羅曲坦",
+      "夫罗曲坦",
+      "氟伐曲坦"
+    ],
+    "target": "5-HT₁B/₁D 受體",
+    "mechanism": "Frovatriptan 是 5-HT₁B/₁D 受體促效劑，推測透過作用於顱內血管及三叉神經感覺神經末梢，抑制神經胜肽釋放。",
+    "sources": [
+      {
+        "label": "DailyMed：frovatriptan succinate 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=03a58215-dba7-4f63-8b98-d74d054a574a"
+      }
+    ]
+  },
+  {
+    "name": "dihydroergotamine",
+    "aliases": [
+      "D.H.E. 45",
+      "Migranal",
+      "Trudhesa",
+      "二氫麥角胺",
+      "二氢麦角胺"
+    ],
+    "target": "5-HT₁D 受體",
+    "mechanism": "Dihydroergotamine 對 5-HT₁D 受體具高度親和力。其偏頭痛療效通常歸因於 5-HT₁D 受體促效作用。",
+    "sources": [
+      {
+        "label": "DailyMed：Trudhesa 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b81397b0-910d-4eb4-8fee-a9a3c9d94d63"
+      }
+    ]
+  },
+  {
+    "name": "onabotulinumtoxinA",
+    "aliases": [
+      "Botox",
+      "保妥適",
+      "保妥适"
+    ],
+    "target": "SNAP-25 切割",
+    "mechanism": "OnabotulinumtoxinA 在神經末梢切割 SNAP-25，抑制神經傳遞物質的囊泡釋放。在慢性偏頭痛中，抑制周邊感覺神經傳遞是提出的解釋之一。",
+    "sources": [
+      {
+        "label": "DailyMed：BOTOX 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33d066a9-34ff-4a1a-b38b-d10983df3300"
+      },
+      {
+        "label": "Burstein 等，慢性偏頭痛作用機轉綜述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/32602955/"
+      }
+    ]
+  },
+  {
+    "name": "botulinum toxin type A",
+    "aliases": [
+      "botulinum neurotoxin type A",
+      "botulinum toxin A",
+      "botulinum neurotoxin A",
+      "BoNT-A",
+      "BoNT/A",
+      "A型肉毒桿菌毒素",
+      "A 型肉毒桿菌毒素",
+      "A型肉毒杆菌毒素",
+      "A 型肉毒杆菌毒素",
+      "肉毒桿菌毒素A",
+      "肉毒桿菌毒素 A",
+      "肉毒杆菌毒素A",
+      "肉毒杆菌毒素 A"
+    ],
+    "target": "SNAP-25 切割",
+    "mechanism": "A 型 botulinum toxin 切割 SNAP-25，抑制神經傳遞物質的囊泡釋放。研究若僅報告類別，無法據此判定使用的製劑。",
+    "sources": [
+      {
+        "label": "DailyMed：BOTOX 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33d066a9-34ff-4a1a-b38b-d10983df3300"
+      }
+    ]
+  },
+  {
+    "name": "topiramate",
+    "aliases": [
+      "Topamax",
+      "托吡酯",
+      "托吡唑",
+      "妥泰"
+    ],
+    "target": "Na⁺ 通道／GABA-A／AMPA",
+    "mechanism": "Topiramate 可抑制電壓依賴型 Na⁺ 通道、增強部分 GABA-A 受體作用、拮抗 AMPA/kainate 受體，並抑制部分 carbonic anhydrase 同工酶。預防偏頭痛的確切機轉尚未確立。",
+    "sources": [
+      {
+        "label": "DailyMed：Topamax 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=21628112-0c47-11df-95b3-498d55d89593"
+      }
+    ]
+  },
+  {
+    "name": "valproate",
+    "aliases": [
+      "Depakote",
+      "divalproex",
+      "divalproex sodium",
+      "valproic acid",
+      "sodium valproate",
+      "丙戊酸",
+      "丙戊酸鈉",
+      "丙戊酸钠",
+      "雙丙戊酸鈉",
+      "双丙戊酸钠"
+    ],
+    "target": "GABA 相關",
+    "mechanism": "Valproate 的治療機轉尚未確立；其抗癲癇作用可能與提高腦內 GABA 濃度有關。這項藥理作用是否解釋偏頭痛預防效果仍待確認。",
+    "sources": [
+      {
+        "label": "DailyMed：Depakote 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=08a65cf4-7749-4ceb-6895-8f4805e2b01f"
+      }
+    ]
+  },
+  {
+    "name": "verapamil",
+    "aliases": [
+      "Calan",
+      "Isoptin",
+      "Verelan",
+      "維拉帕米",
+      "维拉帕米",
+      "維拉帕彌",
+      "维拉帕弥"
+    ],
+    "target": "Ca²⁺ 通道阻斷",
+    "mechanism": "Verapamil 阻斷慢速電壓依賴型 Ca²⁺ 通道，減少 Ca²⁺ 進入心肌及血管平滑肌細胞。其預防叢集性頭痛的確切機轉尚未確立。",
+    "sources": [
+      {
+        "label": "DailyMed：Verapamil Hydrochloride 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=03c5daf8-5399-4d89-a747-9a9d7667b6e4"
+      }
+    ]
+  },
+  {
+    "name": "propranolol",
+    "aliases": [
+      "Inderal",
+      "普萘洛爾",
+      "普萘洛尔",
+      "普奈洛爾",
+      "普奈洛尔",
+      "心得安"
+    ],
+    "target": "β₁／β₂ 受體",
+    "mechanism": "Propranolol 為非選擇性 β₁／β₂ 腎上腺素受體阻斷劑。其對偏頭痛的預防機轉尚未完全確立。",
+    "sources": [
+      {
+        "label": "DailyMed：Propranolol Hydrochloride 仿單（臨床藥理）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=015b5e4f-3228-4259-b419-e0e49694a058"
+      }
+    ]
+  },
+  {
+    "name": "metoprolol",
+    "aliases": [
+      "Toprol",
+      "Lopressor",
+      "美托洛爾",
+      "美托洛尔"
+    ],
+    "target": "β₁ 受體",
+    "mechanism": "Metoprolol 優先阻斷 β₁ 腎上腺素受體，較高濃度時也可能抑制 β₂ 受體。偏頭痛預防機轉未完全確立。",
+    "sources": [
+      {
+        "label": "DailyMed：TOPROL XL 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=496ddfaa-7c9c-4888-b747-a210249b367a"
+      }
+    ]
+  },
+  {
+    "name": "candesartan",
+    "aliases": [
+      "Atacand",
+      "candesartan cilexetil",
+      "坎地沙坦",
+      "坎地沙坦酯"
+    ],
+    "target": "AT₁ 受體",
+    "mechanism": "Candesartan 拮抗 angiotensin II 的 AT₁ 受體，阻斷其血管收縮與醛固酮分泌等訊號。其偏頭痛預防效應的確切機轉未完全確立。",
+    "sources": [
+      {
+        "label": "DailyMed：ATACAND 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=94a59260-d2b6-464a-b5b9-bbc599e57e10"
+      }
+    ]
+  },
+  {
+    "name": "lisinopril",
+    "aliases": [
+      "Prinivil",
+      "Zestril",
+      "賴諾普利",
+      "赖诺普利"
+    ],
+    "target": "ACE 抑制",
+    "mechanism": "Lisinopril 抑制 angiotensin-converting enzyme（ACE），減少 angiotensin II 生成。這項藥理作用如何介導偏頭痛預防仍未確立。",
+    "sources": [
+      {
+        "label": "DailyMed：Lisinopril and Hydrochlorothiazide 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=00b266d9-ac4a-e931-e063-6294a90a6a0b"
+      }
+    ]
+  },
+  {
+    "name": "prednisone",
+    "aliases": [
+      "Rayos",
+      "潑尼松",
+      "泼尼松",
+      "強的松",
+      "强的松"
+    ],
+    "target": "Glucocorticoid · 抗發炎",
+    "mechanism": "Prednisone 是合成 glucocorticoid，透過調節發炎及免疫反應產生抗發炎作用。這項藥理作用本身未確立其對研究所涉頭痛的臨床機轉。",
+    "sources": [
+      {
+        "label": "DailyMed：Prednisone delayed release 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01bdc479-1f1f-af94-837c-12e7e861321a"
+      }
+    ]
+  },
+  {
+    "name": "methylprednisolone",
+    "aliases": [
+      "Medrol",
+      "Solu-Medrol",
+      "甲基潑尼松龍",
+      "甲基泼尼松龙",
+      "甲基強的松龍",
+      "甲基强的松龙",
+      "甲潑尼龍",
+      "甲泼尼龙"
+    ],
+    "target": "Glucocorticoid · 抗發炎",
+    "mechanism": "Methylprednisolone 是合成 glucocorticoid，透過調節發炎及免疫反應產生抗發炎作用。這項藥理作用本身未確立其對研究所涉頭痛的臨床機轉。",
+    "sources": [
+      {
+        "label": "DailyMed：Methylprednisolone 仿單（ACTIONS）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=97256c7e-5694-4148-926f-594b9d5c34f4"
+      }
+    ]
+  },
+  {
+    "name": "dexamethasone",
+    "aliases": [
+      "Decadron",
+      "Hemady",
+      "地塞米松",
+      "地塞米鬆"
+    ],
+    "target": "Glucocorticoid · 抗發炎",
+    "mechanism": "Dexamethasone 是合成 glucocorticoid，透過調節發炎及免疫反應產生抗發炎作用。這項藥理作用本身未確立其對研究所涉頭痛的臨床機轉。",
+    "sources": [
+      {
+        "label": "DailyMed：Hemady 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=6b9cf32c-6d60-4853-bbfd-2304ffc2c129"
+      }
+    ]
+  },
+  {
+    "name": "lidocaine",
+    "aliases": [
+      "Xylocaine",
+      "lignocaine",
+      "利多卡因",
+      "利度卡因"
+    ],
+    "target": "Na⁺ 通道阻斷",
+    "mechanism": "Lidocaine 抑制神經動作電位所需的離子流，阻斷神經衝動的起始與傳導。",
+    "sources": [
+      {
+        "label": "DailyMed：Xylocaine 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14b55cf9-f7cd-4bb4-a7c5-aba61abadef1"
+      }
+    ]
+  },
+  {
+    "name": "bupivacaine",
+    "aliases": [
+      "Marcaine",
+      "布比卡因"
+    ],
+    "target": "Na⁺ 通道阻斷",
+    "mechanism": "Bupivacaine 抑制神經衝動的產生與傳導，造成局部麻醉。",
+    "sources": [
+      {
+        "label": "DailyMed：Marcaine 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=67578b56-7540-487e-1fba-481255620e78"
+      }
+    ]
+  },
+  {
+    "name": "naproxen",
+    "aliases": [
+      "Naprosyn",
+      "Aleve",
+      "naproxen sodium",
+      "納普羅辛",
+      "纳普罗辛",
+      "萘普生",
+      "萘普生鈉",
+      "萘普生钠"
+    ],
+    "target": "COX‑1／COX‑2 抑制",
+    "mechanism": "Naproxen 為 NSAID，抑制 COX‑1／COX‑2，減少前列腺素合成。",
+    "sources": [
+      {
+        "label": "DailyMed：Naproxen 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=000155a8-709c-44e5-a75f-cd890f3a7caf"
+      }
+    ]
+  },
+  {
+    "name": "ibuprofen",
+    "aliases": [
+      "Advil",
+      "Motrin",
+      "布洛芬"
+    ],
+    "target": "COX‑1／COX‑2 抑制",
+    "mechanism": "Ibuprofen 為 NSAID，抑制 COX‑1／COX‑2，減少前列腺素合成。",
+    "sources": [
+      {
+        "label": "DailyMed：Ibuprofen and famotidine 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1d625438-34dc-fbba-e063-6294a90afd2f"
+      }
+    ]
+  },
+  {
+    "name": "indomethacin",
+    "aliases": [
+      "Indocin",
+      "吲哚美辛",
+      "消炎痛"
+    ],
+    "target": "COX‑1／COX‑2 抑制",
+    "mechanism": "Indomethacin 為 NSAID，抑制 COX‑1／COX‑2，減少前列腺素合成。",
+    "sources": [
+      {
+        "label": "DailyMed：INDOCIN 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b36645c-de5e-4263-ae06-2f6ff6a9add2"
+      }
+    ]
+  },
+  {
+    "name": "diclofenac",
+    "aliases": [
+      "Cambia",
+      "Voltaren",
+      "diclofenac potassium",
+      "雙氯芬酸",
+      "双氯芬酸",
+      "雙氯芬酸鉀",
+      "双氯芬酸钾",
+      "雙氯酚酸",
+      "双氯酚酸"
+    ],
+    "target": "COX‑1／COX‑2 抑制",
+    "mechanism": "Diclofenac 為 NSAID，抑制 COX‑1／COX‑2，減少前列腺素合成。",
+    "sources": [
+      {
+        "label": "DailyMed：Cambia 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d249ced1-4ca0-4f57-adcb-23440f58f659"
+      }
+    ]
+  },
+  {
+    "name": "ketorolac",
+    "aliases": [
+      "Toradol",
+      "ketorolac tromethamine",
+      "ketorolac trometamol",
+      "酮咯酸",
+      "酮洛克"
+    ],
+    "target": "前列腺素合成抑制",
+    "mechanism": "Ketorolac 為 NSAID，鎮痛作用推測與抑制前列腺素合成有關。",
+    "sources": [
+      {
+        "label": "DailyMed：Ketorolac Tromethamine 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=007a4da5-d794-416c-94b3-6ee9e7842c52"
+      }
+    ]
+  },
+  {
+    "name": "celecoxib",
+    "aliases": [
+      "Elyxyb",
+      "Celebrex",
+      "塞來昔布",
+      "塞来昔布"
+    ],
+    "target": "COX‑2 抑制",
+    "mechanism": "Celecoxib 主要抑制 COX‑2，減少前列腺素生成。其治療偏頭痛的完整機轉尚未確立。",
+    "sources": [
+      {
+        "label": "DailyMed：ELYXYB - celecoxib 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c8a5de07-9f27-4a54-a885-8089f0307bd7"
+      }
+    ]
+  },
+  {
+    "name": "ketamine",
+    "aliases": [
+      "Ketalar",
+      "氯胺酮",
+      "克他命"
+    ],
+    "target": "NMDA 受體拮抗",
+    "mechanism": "Ketamine 是 NMDA 型 glutamate 受體的非選擇性、非競爭性拮抗劑。",
+    "sources": [
+      {
+        "label": "DailyMed：Ketalar 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14e8f864-8b8a-4e7e-8439-e510d3107063"
+      }
+    ]
+  },
+  {
+    "name": "esketamine",
+    "aliases": [
+      "Spravato",
+      "艾司氯胺酮",
+      "艾氯胺酮"
+    ],
+    "target": "NMDA 受體拮抗",
+    "mechanism": "Esketamine 是 ketamine 的 S-異構物，具有非選擇性、非競爭性的 NMDA 受體拮抗作用。",
+    "sources": [
+      {
+        "label": "DailyMed：Spravato 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d81a6a79-a74a-44b7-822c-0dfa3036eaed"
+      }
+    ]
+  },
+  {
+    "name": "gabapentin",
+    "aliases": [
+      "Neurontin",
+      "加巴噴丁",
+      "加巴喷丁",
+      "加巴本丁"
+    ],
+    "target": "Ca²⁺ 通道 α₂δ 亞基",
+    "mechanism": "Gabapentin 與電壓依賴型 Ca²⁺ 通道的 α₂δ 亞基結合。這項靶點如何轉化為臨床鎮痛效果尚未完全確立。",
+    "sources": [
+      {
+        "label": "DailyMed：Neurontin 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee9ad9ed-6d9f-4ee1-9d7f-cfad438df388"
+      }
+    ]
+  },
+  {
+    "name": "pregabalin",
+    "aliases": [
+      "Lyrica",
+      "普瑞巴林"
+    ],
+    "target": "Ca²⁺ 通道 α₂δ 亞基",
+    "mechanism": "Pregabalin 與電壓依賴型 Ca²⁺ 通道的 α₂δ 亞基結合。這項靶點如何轉化為臨床鎮痛效果尚未完全確立。",
+    "sources": [
+      {
+        "label": "DailyMed：Lyrica 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=60185c88-ecfd-46f9-adb9-b97c6b00a553"
+      }
+    ]
+  },
+  {
+    "name": "lamotrigine",
+    "aliases": [
+      "Lamictal",
+      "拉莫三嗪",
+      "拉莫三秦"
+    ],
+    "target": "Na⁺ 通道調節",
+    "mechanism": "Lamotrigine 在臨床前研究中抑制電壓敏感型 Na⁺ 通道，並調節興奮性神經傳遞物質的釋放。特定頭痛疾病的療效機轉尚未確立。",
+    "sources": [
+      {
+        "label": "DailyMed：LAMICTAL XR 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3e2c9a35-6a39-41d7-ad84-3c0bb8894b09"
+      }
+    ]
+  },
+  {
+    "name": "oxcarbazepine",
+    "aliases": [
+      "Trileptal",
+      "奧卡西平",
+      "奥卡西平"
+    ],
+    "target": "Na⁺ 通道阻斷",
+    "mechanism": "Oxcarbazepine 的藥理作用主要由其活性代謝物 MHD 介導。體外研究顯示兩者能阻斷電壓敏感型 Na⁺ 通道。",
+    "sources": [
+      {
+        "label": "DailyMed：Trileptal 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4c5c86c8-ab7f-4fcf-bc1b-5a0b1fd0691b"
+      }
+    ]
+  },
+  {
+    "name": "venlafaxine",
+    "aliases": [
+      "Effexor",
+      "文拉法辛",
+      "萬拉法辛"
+    ],
+    "target": "Serotonin／NE 再攝取抑制",
+    "mechanism": "Venlafaxine 抑制 serotonin 及 norepinephrine 再攝取。此藥理作用如何介導偏頭痛預防仍未完全確立。",
+    "sources": [
+      {
+        "label": "DailyMed：Effexor XR 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c848a5d8-ba94-4c84-80e3-0bf35fb8e32e"
+      }
+    ]
+  },
+  {
+    "name": "amitriptyline",
+    "aliases": [
+      "Elavil",
+      "阿米替林",
+      "阿米替琳"
+    ],
+    "target": "Serotonin／NE 再攝取抑制",
+    "mechanism": "Amitriptyline 抑制 serotonin 和 norepinephrine 的再攝取，也作用於 histamine 與 muscarinic 等受體。偏頭痛預防的確切機轉尚未完全確立。",
+    "sources": [
+      {
+        "label": "Amitriptyline 神經藥理綜述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33438398/"
+      }
+    ]
+  },
+  {
+    "name": "flunarizine",
+    "aliases": [
+      "Sibelium",
+      "氟桂利嗪",
+      "氟桂嗪",
+      "氟那嗪"
+    ],
+    "target": "Ca²⁺ 通道調節",
+    "mechanism": "Flunarizine 在實驗研究中可抑制部分神經元的 Ca²⁺ 與 Na⁺ 電流。預防偏頭痛的確切臨床機轉尚未完全確立。",
+    "sources": [
+      {
+        "label": "Flunarizine 藥理與偏頭痛預防系統性回顧",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43090734/"
+      }
+    ]
+  },
+  {
+    "name": "acetaminophen",
+    "aliases": [
+      "paracetamol",
+      "Tylenol",
+      "Panadol",
+      "普拿疼",
+      "對乙醯氨基酚",
+      "對乙醯胺基酚",
+      "乙醯胺酚",
+      "乙醯胺基酚",
+      "对乙酰氨基酚",
+      "對乙酰氨基酚",
+      "撲熱息痛",
+      "扑热息痛"
+    ],
+    "target": "中樞鎮痛機轉未明",
+    "mechanism": "Acetaminophen 具有止痛和退燒作用。中樞前列腺素合成調節等路徑已被提出，但確切作用機轉仍未完全確立。",
+    "sources": [
+      {
+        "label": "Acetaminophen 作用機轉綜述",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/34901318/"
+      }
+    ]
+  },
+  {
+    "name": "sildenafil",
+    "aliases": [
+      "Viagra",
+      "Revatio",
+      "西地那非",
+      "威而剛",
+      "伟哥"
+    ],
+    "target": "PDE5 抑制",
+    "mechanism": "Sildenafil 抑制 PDE5，減少 cGMP 分解，增強 nitric oxide（NO）下游訊號。",
+    "sources": [
+      {
+        "label": "DailyMed：Viagra 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0b0be196-0c62-461c-94f4-9a35339b4501"
+      }
+    ]
+  },
+  {
+    "name": "timolol",
+    "aliases": [
+      "Timoptic",
+      "噻莫洛",
+      "噻嗎洛爾",
+      "噻吗洛尔"
+    ],
+    "target": "β₁／β₂ 受體",
+    "mechanism": "Timolol 是非選擇性 β₁／β₂ 腎上腺素受體阻斷劑。其 β 受體作用如何介導頭痛效果尚未確立。",
+    "sources": [
+      {
+        "label": "DailyMed：Timoptic 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=45ac65b3-19f7-4f33-aebf-cadd3daa4bf1"
+      }
+    ]
+  },
+  {
+    "name": "cilostazol",
+    "aliases": [
+      "Pletal",
+      "西洛他唑"
+    ],
+    "target": "PDE3 抑制",
+    "mechanism": "Cilostazol 及部分代謝物抑制 PDE3，減少 cAMP 分解，產生抗血小板凝集及血管擴張作用。",
+    "sources": [
+      {
+        "label": "DailyMed：Cilostazol 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=53486382-eee0-4cbe-bc4a-a57484e0d5a7"
+      }
+    ]
+  },
+  {
+    "name": "nitroglycerin",
+    "aliases": [
+      "glyceryl trinitrate",
+      "Nitrostat",
+      "硝酸甘油"
+    ],
+    "target": "NO／cGMP 訊號",
+    "mechanism": "Nitroglycerin 生成 nitric oxide（NO），活化 guanylate cyclase 並提高 cGMP，導致血管舒張。研究可利用它作為頭痛誘發物。",
+    "sources": [
+      {
+        "label": "DailyMed：Nitrostat 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9a52da75-d0af-4237-96c0-0b12adfa8636"
+      }
+    ]
+  },
+  {
+    "name": "levcromakalim",
+    "aliases": [
+      "(-)-cromakalim",
+      "來克莫卡林",
+      "来克莫卡林"
+    ],
+    "target": "KATP 通道開啟",
+    "mechanism": "Levcromakalim 是 ATP 敏感性 K⁺ 通道（KATP）開啟劑，用於研究誘發頭痛與偏頭痛的機轉。",
+    "sources": [
+      {
+        "label": "Levcromakalim 誘發頭痛與 glibenclamide 對照試驗",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36763326/"
+      }
+    ]
+  },
+  {
+    "name": "glibenclamide",
+    "aliases": [
+      "glyburide",
+      "格列本脲"
+    ],
+    "target": "KATP 通道阻斷",
+    "mechanism": "Glibenclamide 是 ATP 敏感性 K⁺ 通道（KATP）阻斷劑。其通道效應不能直接推論為可阻止誘發性頭痛。",
+    "sources": [
+      {
+        "label": "Levcromakalim 誘發頭痛與 glibenclamide 對照試驗",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36763326/"
+      }
+    ]
+  },
+  {
+    "name": "clopidogrel",
+    "aliases": [
+      "Plavix",
+      "氯吡格雷"
+    ],
+    "target": "P2Y₁₂ 受體",
+    "mechanism": "Clopidogrel 的活性代謝物不可逆地與血小板 P2Y₁₂ 受體結合，抑制 ADP 介導的血小板活化及凝集。",
+    "sources": [
+      {
+        "label": "DailyMed：Plavix 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227"
+      }
+    ]
+  },
+  {
+    "name": "rivaroxaban",
+    "aliases": [
+      "Xarelto",
+      "利伐沙班"
+    ],
+    "target": "Factor Xa 抑制",
+    "mechanism": "Rivaroxaban 選擇性抑制 factor Xa，減少 thrombin 生成而產生抗凝血作用。",
+    "sources": [
+      {
+        "label": "DailyMed：Xarelto 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610"
+      }
+    ]
+  },
+  {
+    "name": "hydromorphone",
+    "aliases": [
+      "Dilaudid",
+      "氫嗎啡酮",
+      "氢吗啡酮"
+    ],
+    "target": "μ-opioid 受體",
+    "mechanism": "Hydromorphone 是相對偏向 μ-opioid 受體的完全促效劑，主要藥理作用為鎮痛。",
+    "sources": [
+      {
+        "label": "DailyMed：Dilaudid 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9eebd88a-5632-460f-b7b6-26c8a180540d"
+      }
+    ]
+  },
+  {
+    "name": "prednisolone",
+    "aliases": [
+      "Orapred",
+      "潑尼松龍",
+      "泼尼松龙"
+    ],
+    "target": "Glucocorticoid · 抗發炎",
+    "mechanism": "Prednisolone 是以 glucocorticoid 活性為主的合成皮質類固醇，具有抗發炎作用。",
+    "sources": [
+      {
+        "label": "DailyMed：Orapred ODT 仿單（作用機轉）",
+        "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1"
+      }
+    ]
+  }
+]

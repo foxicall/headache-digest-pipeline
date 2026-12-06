@@ -21,7 +21,7 @@
     inclusion_criteria: "Inclusion Criteria · 納入條件",
     exclusion_criteria: "Exclusion Criteria · 排除條件",
     number_of_inclusion: "Number of Inclusion · 納入人數",
-    moa: "MOA · 作用機轉",
+    moa: "Target · 靶點",
     conclusion: "Conclusion · 研究結論",
     pitfalls_and_limitations: "Pitfalls & Limitations · 研究限制",
   };
@@ -75,7 +75,7 @@
 
   const byId = id => document.getElementById(id);
   if (!byId("clinical-search")) return;
-  const { node, card, fields, sources } = root.DigestEvidence;
+  const { node, card, fields, appendMechanisms, sources } = root.DigestEvidence;
   const search = byId("clinical-search");
   const society = byId("society-filter");
   const domain = byId("domain-filter");
@@ -110,12 +110,16 @@
       conclusion: s.conclusion,
       metrics: [["Target / MOA", s.moa], ["樣本數 N", s.number_of_inclusion]],
     });
-    body.append(fields([
+    const detailsList = fields([
       ["原文標題", t.title],
       ["Primary Endpoint · 主要終點", t.primary_endpoint_result],
-      ...Object.entries(trialFields).map(([key, label]) => [label, s[key]]),
+      ...Object.entries(trialFields)
+        .filter(([key]) => key !== "moa")
+        .map(([key, label]) => [label, s[key]]),
       ["資料來源", t.source_depth],
-    ]), sources([
+    ]);
+    appendMechanisms(detailsList, root.DigestDrugInfo.lookup(t.intervention), "依試驗的介入藥物查對藥理來源。");
+    body.append(detailsList, sources([
       ["PubMed ↗", `https://pubmed.ncbi.nlm.nih.gov/${t.pmid}/`],
       ["DOI ↗", `https://doi.org/${encodeURI(t.doi)}`],
       ["試驗登錄 ↗", `https://clinicaltrials.gov/study/${t.registry_id}`],
@@ -151,7 +155,10 @@
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 20000);
     try {
-      const response = await fetch("./data/clinical_library.json", { cache: "no-store", signal: controller.signal });
+      const [response] = await Promise.all([
+        fetch("./data/clinical_library.json", { cache: "no-store", signal: controller.signal }),
+        root.DigestDrugInfo.load(),
+      ]);
       if (!response.ok) throw new Error("Clinical library unavailable");
       data = validate(await response.json());
       addOptions(society, Object.entries(societies));

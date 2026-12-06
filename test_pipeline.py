@@ -311,6 +311,18 @@ def test_gemini_model_override_prefers_explicit_option(monkeypatch):
     assert Summarizer(client=Mock()).model == DEFAULT_MODEL
 
 
+def test_gemini_normalizes_chinese_drug_names_across_clinical_fields():
+    client = mock_ai(parsed=summary(
+        methods="比較賽洛西賓與安慰劑。",
+        inclusion_criteria=["未曾使用維拉帕米或萘普生鈉"],
+        conclusion="賽洛西賓的臨床效果仍待確認。",
+    ))
+    result = Summarizer(client=client).summarize(article()).structured_summary
+    assert result.methods == "比較 psilocybin 與安慰劑。"
+    assert result.inclusion_criteria == ["未曾使用 verapamil 或 naproxen sodium"]
+    assert result.conclusion == "psilocybin 的臨床效果仍待確認。"
+
+
 def test_mocked_ai_extracts_participant_features_and_preserves_missing_information_rules():
     source = article("67890", abstract="Adults with episodic migraine had a mean age of 42 years; 80% were women.")
     features = "成人陣發性偏頭痛患者；平均年齡 42 歲，女性占 80%。"

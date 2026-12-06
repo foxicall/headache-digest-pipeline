@@ -68,6 +68,27 @@ window.DigestEvidence = (() => {
     return link;
   }
 
+  function appendMechanisms(list, drugs, scope) {
+    const field = node("div", "mechanism-field");
+    const value = node("dd");
+    if (drugs.length) {
+      for (const drug of drugs) {
+        const paragraph = node("p");
+        paragraph.append(node("strong", "", drug.name + " "), document.createTextNode(drug.mechanism));
+        const links = node("div", "evidence-links");
+        drug.sources.forEach(({ url, label }) => links.append(sourceLink(label + " ↗", url)));
+        value.append(paragraph, links);
+      }
+      value.append(node("p", "overview-note", scope));
+    } else {
+      value.textContent = DigestDrugInfo.hasMechanisms()
+        ? "未找到可核對的藥物作用機轉。"
+        : "目前無法載入藥物作用機轉資料。";
+    }
+    field.append(node("dt", "", "Mechanism of action · 作用機轉"), value);
+    list.append(field);
+  }
+
   function sources(links, citation) {
     const actions = node("div", "evidence-links");
     for (const [name, url] of links) actions.append(sourceLink(name, url));
@@ -128,5 +149,5 @@ window.DigestEvidence = (() => {
     }
   }
 
-  return { node, bottomLine, card, fields, sources, registerWorker };
+  return { node, bottomLine, card, fields, appendMechanisms, sources, registerWorker };
 })();

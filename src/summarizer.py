@@ -7,6 +7,7 @@ import os
 from google import genai
 from google.genai import types
 
+from src.drug_names import normalize_summary_drug_names
 from src.models import Article, PaperRecord, StructuredSummary
 
 LOGGER = logging.getLogger(__name__)
@@ -144,7 +145,7 @@ class Summarizer:
         if response.candidates[0].finish_reason != types.FinishReason.STOP or not response.text:
             raise SummaryError("Gemini returned an incomplete structured summary")
         extracted = PaperRecord.model_validate_json(response.text)
-        return self._record(article, extracted.structured_summary)
+        return self._record(article, normalize_summary_drug_names(extracted.structured_summary))
 
     def _record(self, article, summary):
         return PaperRecord(

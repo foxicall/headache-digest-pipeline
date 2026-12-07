@@ -1,6 +1,31 @@
 [
   {
     "article_metadata": {
+      "pmid_or_id": "43140089",
+      "doi": "10.1186/s10194-026-02571-0",
+      "title": "Erenumab versus topiramate for the prevention of migraine - analysis of acute medication use and super-responders.",
+      "source_society_or_journal": "The journal of headache and pain | European Headache Federation",
+      "publication_date": "2026-12-03",
+      "study_design": "Randomized Controlled Trial; Comparative Study"
+    },
+    "structured_summary": {
+      "methods": "本研究為隨機、雙盲 HER-MES試驗的事後分析，比較了 erenumab與 topiramate在急性抗偏頭痛藥物（acute anti-migraine medication, AAMM）使用上的差異，特別著重於有藥物過度使用風險的參與者。評估了超級反應者（super-responders）並檢視超級反應與 AAMM攝取量變化的關係。在雙盲試驗階段的最後三個月，評估了每個月偏頭痛天數減少 ≥ 75%的超級反應者。分析了從基準期到 6個月內使用急性專一性抗偏頭痛藥物（ASMM：triptans/ergotamins）之參與者比例的變化，以及使用 ASMM的平均天數變化。次群組分析則聚焦於有藥物過度使用（頭痛）風險的患者。",
+      "inclusion_criteria": [
+        "Not reported"
+      ],
+      "exclusion_criteria": [
+        "Not reported"
+      ],
+      "number_of_inclusion": "成年偏頭痛患者中，隨機分配至皮下注射 erenumab組有 389名患者（每 4週一次），每日口服 topiramate組有 388名患者；在每個試驗組中，各有 388名患者接受了治療。",
+      "participants_feature": "成年偏頭痛患者；研究國家/地區：Not reported；參與者國籍：Not reported；參與者種族/族群：Not reported；此處描述之人口統計特徵適用於所有隨機分配/接受治療的參與者。基準期時 erenumab組與 topiramate組中有藥物過度使用（MO）風險的患者比例分別為 18.0%與 21.9%。baseline ASMM use在 erenumab組的超級反應者與非超級反應者之間相似（80.4%對 79.7%），但在 topiramate組則不同（超級反應者為 52.7%，非超級反應者為 87.3%）。其餘年齡、性別或性別比例、基準期偏頭痛頻率/嚴重程度及先前治療等詳細特徵在摘要中未報告。",
+      "conclusion": "以 erenumab和 topiramate進行偏頭痛預防皆能減少 AAMM和 ASMM的攝取量。Erenumab與較低比例被歸類為有 MO/MOH風險的患者相關，並引發更多超級反應者（27.0%對 14.8%；OR 2.12 [95% CI 1.48, 3.08]，p<0.001）。這些結果與先前 HER-MES試驗的報告一致，顯示在治療偏頭痛的多項臨床相關結果中，erenumab優於非專一性口服偏頭痛預防藥物。",
+      "pitfalls_and_limitations": [
+        "Not reported"
+      ]
+    }
+  },
+  {
+    "article_metadata": {
       "pmid_or_id": "43100057",
       "doi": "10.1177/03331024261500983",
       "title": "Three-year safety, tolerability, clinical efficacy, and functional outcomes of atogepant for the preventive treatment of migraine: Final results from a phase 3, open-label extension study.",

@@ -1,6 +1,83 @@
 [
   {
     "article_metadata": {
+      "pmid_or_id": "43154169",
+      "doi": "10.1016/s1474-4422(26)00320-0",
+      "title": "Diagnosis and management of migraine in children and adolescents.",
+      "source_society_or_journal": "The Lancet. Neurology",
+      "publication_date": "2026-12-08",
+      "study_design": "Review"
+    },
+    "structured_summary": {
+      "methods": "本研究為一項針對兒童與青少年偏頭痛診斷與管理的文獻回顧。文中探討了流行病學資料、病因、預防策略，以及急性與預防性藥物治療證據，並強調整合藥物與非藥物介入的全面性多專科方法。",
+      "inclusion_criteria": [
+        "Not applicable (本文為文獻回顧，未招募新研究世代)"
+      ],
+      "exclusion_criteria": [
+        "Not applicable (本文為文獻回顧，未招募新研究世代)"
+      ],
+      "number_of_inclusion": "Not applicable",
+      "participants_feature": "所審視的族群為兒童與青少年偏頭痛患者。研究國家／地區：Not reported；參與者國籍：Not reported；參與者種族／族裔：Not reported。此人口特徵描述屬於回顧性證據。",
+      "conclusion": "偏頭痛對兒童與青少年的生活品質造成多面向的影響。儘管急性與預防性藥物治療的證據仍顯不足，反映出兒童隨機對照試驗數量少且安慰劑反應高，但透過整合生活方式優化、行為介入及心理方法的全面性多專科方法，有助於降低偏頭痛相關失能並改善生活品質。",
+      "pitfalls_and_limitations": [
+        "兒童隨機對照試驗數量少且安慰劑反應高",
+        "支持急性與預防性藥物治療的證據仍然不足",
+        "需要進一步的前瞻性證據來確立可調控因素的因果角色"
+      ]
+    }
+  },
+  {
+    "article_metadata": {
+      "pmid_or_id": "41885191",
+      "doi": "10.1093/brain/awag109",
+      "title": "SCN2A variants are associated with familial and sporadic hemiplegic migraine.",
+      "source_society_or_journal": "Brain : a journal of neurology",
+      "publication_date": "2026-12-08",
+      "study_design": "Not reported"
+    },
+    "structured_summary": {
+      "methods": "本研究對一個四代譜系進行了全基因體連鎖分析與部分外顯子定序，並在另外六個有多位受影響成員的譜系以及594名無已知FHM基因突變之不相關家族性或偶發性半側癱瘓型偏頭痛先證者世代中，篩檢候選離子通道基因 (SCN2A)。利用異源表現法與自動膜片鉗記錄評估所識別變異的功能後果，並透過計算神經元模型探討SCN2A功能障礙的神經生理學影響。",
+      "inclusion_criteria": [
+        "Not reported"
+      ],
+      "exclusion_criteria": [
+        "Not reported"
+      ],
+      "number_of_inclusion": "594個無已知FHM基因突變之不相關家族性或偶發性半側癱瘓型偏頭痛先證者世代（另包含一個四代譜系、六個額外譜系及帶有SCN2A變異的10個個體）",
+      "participants_feature": "demographics_description: 描述實際帶有SCN2A變異及參與基因篩檢的個體與世代。population/diagnosis: 家族性或偶發性半側癱瘓型偏頭痛，所有10名攜帶SCN2A變異的個體均有自童年開始的典型半側癱瘓型偏頭痛發作，其中兩名帶有p.Phe257Ile的兒童在生命第一年亦有自限性嬰兒期癲癇發作；受影響個體均無永久性小腦共濟失調、智力障礙或反覆性熱性昏迷。age: Not reported。sex or gender: Not reported。baseline disease burden: Not reported。prior treatment: Not reported。relevant comorbidities: 兩名兒童有自限性嬰兒期癲癇發作。study_country/region: Not reported。participant_nationality: Not reported。participant_race/ethnicity: Not reported。",
+      "conclusion": "研究人員在SCN2A中識別出雜合錯義突變（c.4438A>G、c.769T>A及c.3955C>G），這些突變與家族性及偶發性半側癱瘓型偏頭痛相關。功能性研究顯示所有三個變異皆具有改變的電壓依賴性與動力學特性，並在神經元電腦模型中引發異常的動作電位放電，支持其致病性，這擴大了偏頭痛的基因圖譜及與SCN2A變異相關的表型譜。",
+      "pitfalls_and_limitations": [
+        "Not reported"
+      ]
+    }
+  },
+  {
+    "article_metadata": {
+      "pmid_or_id": "43150013",
+      "doi": "10.1186/s10194-026-02582-x",
+      "title": "Migraine induction via CGRP across the menstrual cycle: a randomised placebo-controlled double-blind human provocation trial.",
+      "source_society_or_journal": "The journal of headache and pain | European Headache Federation",
+      "publication_date": "2026-12-06",
+      "study_design": "Randomized Controlled Trial"
+    },
+    "structured_summary": {
+      "methods": "本研究為隨機、安慰劑對照、雙盲人體激發試驗。38名無預兆偏頭痛女性在經前期（perimenstrual phase）或排卵期（periovulatory phase）接受靜脈注射 CGRP，並在另一個週期階段接受安慰劑。月經週期階段係使用生育監測器進行前瞻性識別，並以血清荷爾蒙濃度來表徵。主要終點是注射 CGRP 後 12 小時內，經前期與排卵期相比之偏頭痛樣發作發生率。同時評估了頭痛特徵以及血管、血流動力學和面部灌注反應。",
+      "inclusion_criteria": [
+        "Not reported"
+      ],
+      "exclusion_criteria": [
+        "Not reported"
+      ],
+      "number_of_inclusion": "38名女性（分析了 38 名參與者）",
+      "participants_feature": "納入 38 名患有無預兆偏頭痛的女性。參與者的平均年齡為 29.0 ± 6.4 歲。經前訪視時的雌二醇（estradiol）低於排卵期訪視（中位數 182 對 452 pmol/L，P < 0.001）。關於研究國家/地區、參與者國籍以及參與者種族/族裔：Not reported。這些人口統計學特徵描述了所有已納入並分析的參與者。",
+      "conclusion": "儘管 CGRP 誘發的偏頭痛樣發作在經前期的發生率和嚴重程度在數值上較高，但差異並無統計學顯著性。經前期偏頭痛易感性的增加可能無法僅由 CGRP 敏感性改變來解釋，很可能涉及其他荷爾蒙敏感的機制。",
+      "pitfalls_and_limitations": [
+        "Not reported"
+      ]
+    }
+  },
+  {
+    "article_metadata": {
       "pmid_or_id": "43140089",
       "doi": "10.1186/s10194-026-02571-0",
       "title": "Erenumab versus topiramate for the prevention of migraine - analysis of acute medication use and super-responders.",

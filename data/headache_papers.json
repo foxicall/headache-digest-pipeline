@@ -1,6 +1,31 @@
 [
   {
     "article_metadata": {
+      "pmid_or_id": "43156265",
+      "doi": "10.1001/jamaneurol.2026.4622",
+      "title": "OnabotulinumtoxinA Injections Targeting the Sphenopalatine Ganglion for Chronic Migraine: A Randomized Clinical Trial.",
+      "source_society_or_journal": "JAMA neurology",
+      "publication_date": "2026-12-09",
+      "study_design": "Not reported"
+    },
+    "structured_summary": {
+      "methods": "這是一項多中心、隨機、安慰劑對照、四盲、平行組別的臨床試驗，包含4週的篩選期與12週的盲性追蹤期。參與者以1:1的比例隨機分組，在單次治療中接受雙側注射 25 units 的 onabotulinumtoxinA（懸浮於生理食鹽水中，總劑量 50 units）或僅生理食鹽水（安慰剂）。",
+      "inclusion_criteria": [
+        "Not reported"
+      ],
+      "exclusion_criteria": [
+        "Not reported"
+      ],
+      "number_of_inclusion": "評估資格者共 222 人，接受治療的分析參與者共 170 人",
+      "participants_feature": "對象為患有難治性慢性偏頭痛的成人（描述治療/分析子集之人口統計資料）。平均 (SD) 年齡為 40.6 (11.2) 歲；女性 150 人 (88.2%)，男性 20 人 (11.8%)。基準期中等至重度頭痛天數（MSHDs）在 onabotulinumtoxinA 組為 17.2 天（95% CI, 15.8 至 18.7），安慰劑組為 17.1 天（95% CI, 15.7 至 18.4）。研究國家/地區：挪威；參與者國籍：Not reported；參與者種族/族群：Not reported。",
+      "conclusion": "在這項隨機臨床試驗中，針對蝶腭神經節（SPG）靶向注射 onabotulinumtoxinA 並未顯著減少中等至重度頭痛天數（MSHDs），且與較多不良事件相關。這些發現不支持將其用於治療難治性慢性偏頭痛成人的預防。",
+      "pitfalls_and_limitations": [
+        "Not reported"
+      ]
+    }
+  },
+  {
+    "article_metadata": {
       "pmid_or_id": "43154169",
       "doi": "10.1016/s1474-4422(26)00320-0",
       "title": "Diagnosis and management of migraine in children and adolescents.",

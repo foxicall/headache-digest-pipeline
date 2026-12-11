@@ -1,6 +1,32 @@
 [
   {
     "article_metadata": {
+      "pmid_or_id": "43165175",
+      "doi": "10.1001/jamanetworkopen.2026.48229",
+      "title": "Smartphone Use and Risk of Musculoskeletal Pain and Headache.",
+      "source_society_or_journal": "JAMA network open",
+      "publication_date": "2026-12-01",
+      "study_design": "Not reported"
+    },
+    "structured_summary": {
+      "methods": "本研究為一項全國性縱向研究，使用來自日本社會與新型菸草網路調查及日本COVID-19與社會網路調查共5個波次的資料（於2022年9月至2025年1月間進行）。暴露因素為智慧型手機以及PC或平板的使用時間，分為每日小於或等於1小時、每日2至3小時，或每日4小時或以上。主要評估指標與測量方法為3個症狀類別（背痛、四肢或關節痛、頭痛）中發生輕度與重度疼痛的事件，疼痛透過每次調查波次中自我報告過去一週的症狀嚴重程度進行評估。",
+      "inclusion_criteria": [
+        "Not reported"
+      ],
+      "exclusion_criteria": [
+        "Not reported"
+      ],
+      "number_of_inclusion": "基準期有 28,611 名參與者，其中 13,919 名被納入縱向世代（patients）。",
+      "participants_feature": "本研究基準期的參與者特徵（描述對象為所有基準期參與者）：納入 28,611 名參與者（中位數 [四分位距] 年齡為 46 [34-63] 歲；女性 14,616 名 [51.1%]）。基線疾病負擔、先前治療以及相關共病皆未報告。研究國家/地區：日本。參與者國籍：Not reported。參與者種族/族群：Not reported。",
+      "conclusion": "在此世代研究中，延長智慧型手機的使用時間（特別是每日 4 小時或以上）與發生肌肉骨骼疼痛和頭痛風險增加相關。相比之下，經過多變數調整後，PC 或平板的使用與事件疼痛風險增加無關。這些發現顯示延長智慧型手機使用可能是疼痛的可調控危險因子。",
+      "pitfalls_and_limitations": [
+        "Not reported",
+        "本摘要未提供作者所報告的限制，此為僅閱讀摘要之限制。"
+      ]
+    }
+  },
+  {
+    "article_metadata": {
       "pmid_or_id": "43156265",
       "doi": "10.1001/jamaneurol.2026.4622",
       "title": "OnabotulinumtoxinA Injections Targeting the Sphenopalatine Ganglion for Chronic Migraine: A Randomized Clinical Trial.",

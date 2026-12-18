@@ -1,6 +1,31 @@
 [
   {
     "article_metadata": {
+      "pmid_or_id": "43182853",
+      "doi": "10.1177/03331024261508446",
+      "title": "Association between eptinezumab treatment and the proportion of participants experiencing status migrainosus episodes: A post hoc analysis of the DELIVER trial.",
+      "source_society_or_journal": "Cephalalgia : an international journal of headache | International Headache Society",
+      "publication_date": "2026-12-14",
+      "study_design": "Randomized Controlled Trial"
+    },
+    "structured_summary": {
+      "methods": "本研究為DELIVER試驗24週安慰劑對照期的事後分析（post hoc analysis）。在此試驗中，先前有2至4種偏頭痛預防性治療失敗的成人被隨機分配接受 eptinezumab 100 mg、300 mg或安慰劑治療。",
+      "inclusion_criteria": [
+        "Not reported"
+      ],
+      "exclusion_criteria": [
+        "Not reported"
+      ],
+      "number_of_inclusion": "844名參與者（analyzed / randomized populations）",
+      "participants_feature": "研究納入先前有2至4種偏頭痛預防性治療失敗的成人患者。研究國家/地區：Not reported；參與者國籍：Not reported；參與者種族/族裔：Not reported。其他年齡、性別或性別特質、基準線偏頭痛頻率/嚴重度及相關共病皆未報告。",
+      "conclusion": "Eptinezumab 與經歷嚴重且持續超過72小時之偏頭痛發作（status migrainosus 的替代指標）之參與者比例降低有關，並且患者自評結果也有意義地改善。",
+      "pitfalls_and_limitations": [
+        "Not reported"
+      ]
+    }
+  },
+  {
+    "article_metadata": {
       "pmid_or_id": "43165175",
       "doi": "10.1001/jamanetworkopen.2026.48229",
       "title": "Smartphone Use and Risk of Musculoskeletal Pain and Headache.",

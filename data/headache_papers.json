@@ -1,6 +1,31 @@
 [
   {
     "article_metadata": {
+      "pmid_or_id": "43251477",
+      "doi": "10.1177/03331024261511848",
+      "title": "Eptinezumab treatment is associated with longer interictal periods and improvements in migraine-related quality of life: Post hoc analysis of the DELIVER trial.",
+      "source_society_or_journal": "Cephalalgia : an international journal of headache | International Headache Society",
+      "publication_date": "2026-12-28",
+      "study_design": "Randomized Controlled Trial; Clinical Trial, Phase III; Multicenter Study"
+    },
+    "structured_summary": {
+      "methods": "本研究為 DELIVER 試驗為期 24 週、雙盲、安慰劑對照期間的事後分析（post hoc analysis）。符合條件的成人以 1:1:1 的比例隨機分配至每 12 週接受靜脈注射 eptinezumab 100 mg、eptinezumab 300 mg 或 placebo。利用參與者記錄的每日電子頭痛日誌來測定最長的發作間期無頭痛期（longest interictal headache-free periods）。在第 24 週時，依據發作間期無頭痛期類別（1-4、5-9、10-14、>14 及 >21 天）評估達到 Patient Global Impression of Change（PGIC，「顯著/非常顯著改善」）或 6-item Headache Impact Test（HIT-6，減少 ≥5 分）具臨床意義反應的參與者比例。",
+      "inclusion_criteria": [
+        "Not reported"
+      ],
+      "exclusion_criteria": [
+        "Not reported"
+      ],
+      "number_of_inclusion": "Not reported",
+      "participants_feature": "患有慢性偏頭痛或陣发性偏頭痛且先前 2 至 4 種預防性治療失敗的成人。研究國家/地區：Not reported。參與者國籍：Not reported。參與者種族/族裔：Not reported。此特徵描述分析的亞群（eptinezumab 100 mg [n = 273]、eptinezumab 300 mg [n = 276]、placebo [n = 283]）。",
+      "conclusion": "在先前 2 至 4 種預防性治療失敗的慢性或陣發性偏頭痛成人中，與 placebo 相比，eptinezumab 治療與更長的發作間期無頭痛期以及在各個發作間期無頭痛期類別中更高的 PROs 具臨床意義改善率相關。這些發現支持 eptinezumab 治療對發作間期無頭痛期持續時間與品質的影響。",
+      "pitfalls_and_limitations": [
+        "Not reported"
+      ]
+    }
+  },
+  {
+    "article_metadata": {
       "pmid_or_id": "43182853",
       "doi": "10.1177/03331024261508446",
       "title": "Association between eptinezumab treatment and the proportion of participants experiencing status migrainosus episodes: A post hoc analysis of the DELIVER trial.",
